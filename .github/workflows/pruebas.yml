@@ -1,0 +1,73 @@
+name: Pruebas y cobertura
+
+on:
+  pull_request:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pruebas:
+    name: Pruebas unitarias e integración
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    # Mismo motor que Aurora PostgreSQL. La suite aplica las migraciones y se
+    # conecta con el rol siepric_app para que las políticas RLS se ejerciten.
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    env:
+      PYTHONWARNINGS: ignore
+      SIEPRIC_TEST_POSTGRES_URL: postgresql://postgres@127.0.0.1:5432/postgres
+
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: python -m pip install --disable-pip-version-check -r requirements-dev.txt
+
+      - name: Comprobar sintaxis
+        run: python -m compileall -q app src tools ml
+
+      - name: Ejecutar pruebas con cobertura (meta 85 %)
+        run: ./scripts/cobertura.sh
+
+      - name: Publicar resumen de cobertura
+        if: always()
+        run: |
+          {
+            echo "## Cobertura del backend"
+            echo '```'
+            python -m coverage report --skip-covered || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Guardar reporte de cobertura
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cobertura-backend
+          path: |
+            coverage.xml
+            htmlcov/
+          retention-days: 30

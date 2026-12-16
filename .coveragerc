@@ -1,0 +1,23 @@
+# Cobertura del backend (meta 85 % de líneas y ramas sobre app/).
+# src/siepric_nlp se mide en la misma corrida y se informa por separado.
+[run]
+branch = True
+source =
+    app
+    src/siepric_nlp
+relative_files = True
+
+[report]
+include = app/*
+fail_under = 85
+precision = 1
+show_missing = True
+skip_covered = True
+exclude_also =
+    if __name__ == .__main__.:
+
+[html]
+directory = htmlcov
+
+[xml]
+output = coverage.xml

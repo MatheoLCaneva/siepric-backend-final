@@ -1,0 +1,24 @@
+# SIEPRIC-NLP v0.9.0 (pipeline y modelo estadístico). El joblib se serializó con
+# scikit-learn 1.8.0, numpy 2.3.5 y scipy 1.17.0: no cambiar sin reentrenar.
+joblib==1.5.3
+numpy==2.3.5
+pdfplumber>=0.11.8,<0.12
+PyMuPDF>=1.26,<1.27
+scikit-learn==1.8.0
+scipy>=1.17,<1.18
+threadpoolctl>=3.6,<4
+
+# Priorización de brechas (modelo v1: XGBoost; Random Forest como alternativa evaluada)
+xgboost>=3.0,<4
+
+# API
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.34,<1.0
+python-multipart>=0.0.20,<1.0
+httpx>=0.28,<1.0
+PyJWT[crypto]>=2.10,<3.0
+email-validator>=2.2,<3.0
+
+# PostgreSQL / AWS
+psycopg[binary]>=3.2,<4
+boto3>=1.35,<2

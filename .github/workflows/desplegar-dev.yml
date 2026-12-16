@@ -1,0 +1,215 @@
+name: Desplegar backend en dev
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "app/**"
+      - "src/**"
+      - "tools/**"
+      - "migrations/**"
+      - "tests/**"
+      - "requirements-dev.txt"
+      - ".coveragerc"
+      - "scripts/cobertura.sh"
+      - ".github/workflows/pruebas.yml"
+      - "Dockerfile"
+      - "requirements.txt"
+      - "artifacts/prioritization-*"
+      - ".dockerignore"
+      - ".github/workflows/desplegar-dev.yml"
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: siepric-backend-dev
+  cancel-in-progress: false
+
+jobs:
+  pruebas:
+    name: Pruebas y cobertura
+    uses: ./.github/workflows/pruebas.yml
+
+  desplegar:
+    needs: pruebas
+    name: Publicar API
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+
+    env:
+      PYTHONPATH: src
+      AWS_REGION: ${{ vars.AWS_REGION }}
+      IMAGE_URI: ${{ vars.ECR_REPOSITORY_URL }}:${{ github.sha }}-${{ github.run_attempt }}
+      SIEPRIC_DB_CLUSTER_ARN: ${{ vars.DB_CLUSTER_ARN }}
+      SIEPRIC_DB_SECRET_ARN: ${{ vars.DB_SECRET_ARN }}
+      SIEPRIC_DATABASE_NAME: ${{ vars.DB_NAME }}
+
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: python -m pip install --disable-pip-version-check -r requirements.txt
+
+      - name: Comprobar sintaxis
+        run: python -m compileall -q app src tools ml
+
+      - name: Auditar dependencias
+        run: |
+          python -m pip install --disable-pip-version-check pip-audit
+          python -m pip_audit -r requirements.txt --progress-spinner off
+
+      - name: Obtener credenciales temporales
+        uses: aws-actions/configure-aws-credentials@e6de054238d6b7531b4efff3b6587d9aade6a06c # v6.2.3
+        with:
+          role-to-assume: ${{ vars.AWS_BACKEND_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+          allowed-account-ids: ${{ vars.AWS_ACCOUNT_ID }}
+          role-session-name: siepric-backend-${{ github.run_id }}
+
+      - name: Comprobar modelo publicado
+        run: |
+          aws s3api head-object \
+            --bucket "${{ vars.MODEL_BUCKET }}" \
+            --key "${{ vars.MODEL_KEY }}" \
+            --query '[ContentLength,ServerSideEncryption]' \
+            --output text
+
+      # Modelo de priorización de brechas (separado del NLP). El artefacto vive
+      # versionado en artifacts/ del repo; se publica una sola vez por versión y
+      # el checksum se verifica contra el .sha256 versionado. El rol de GitHub
+      # ya tiene s3:PutObject sobre models/*.
+      - name: Publicar modelo de priorización
+        env:
+          PRIORITY_MODEL_VERSION: ${{ vars.PRIORITY_MODEL_VERSION || '1.0.0' }}
+        run: |
+          artifact="artifacts/prioritization-v${PRIORITY_MODEL_VERSION}.joblib"
+          expected="$(cut -d' ' -f1 "artifacts/prioritization-v${PRIORITY_MODEL_VERSION}.sha256")"
+          actual="$(sha256sum "$artifact" | cut -d' ' -f1)"
+          [ "$expected" = "$actual" ] || { echo "checksum del artefacto no coincide"; exit 1; }
+          key="models/prioritization/v${PRIORITY_MODEL_VERSION}/prioritization.joblib"
+          if aws s3api head-object --bucket "${{ vars.MODEL_BUCKET }}" --key "$key" > /dev/null 2>&1; then
+            echo "$key ya publicado"
+          else
+            aws s3 cp "$artifact" "s3://${{ vars.MODEL_BUCKET }}/$key" --metadata "sha256=$actual"
+            aws s3 cp "artifacts/prioritization-v${PRIORITY_MODEL_VERSION}.MODEL_CARD.json" \
+              "s3://${{ vars.MODEL_BUCKET }}/models/prioritization/v${PRIORITY_MODEL_VERSION}/prioritization.MODEL_CARD.json" \
+              --content-type application/json
+          fi
+          aws s3api head-object --bucket "${{ vars.MODEL_BUCKET }}" --key "$key" \
+            --query '[ContentLength,ServerSideEncryption]' --output text
+
+      - name: Aplicar migraciones
+        run: python -m tools.apply_migrations
+
+      - name: Preparar emulación ARM
+        uses: docker/setup-qemu-action@v3
+
+      - name: Preparar Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Iniciar sesión en ECR
+        run: |
+          registry="${{ vars.ECR_REPOSITORY_URL }}"
+          registry="${registry%%/*}"
+          aws ecr get-login-password --region "$AWS_REGION" \
+            | docker login --username AWS --password-stdin "$registry"
+
+      - name: Construir y publicar imagen
+        id: build
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/arm64
+          push: true
+          tags: ${{ env.IMAGE_URI }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+          provenance: false
+
+      - name: Crear revisión de la tarea
+        id: task
+        shell: bash
+        run: |
+          container_name="${{ vars.ECS_CONTAINER_NAME }}"
+          container_name="${container_name:-api}"
+          deploy_image="${{ vars.ECR_REPOSITORY_URL }}@${{ steps.build.outputs.digest }}"
+
+          aws ecs describe-task-definition \
+            --task-definition "${{ vars.ECS_TASK_FAMILY }}" \
+            --query taskDefinition > task-definition.json
+
+          jq -e --arg name "$container_name" \
+            '.containerDefinitions | any(.name == $name)' \
+            task-definition.json > /dev/null \
+            || { echo "No existe el contenedor $container_name en la tarea"; exit 1; }
+
+          jq --arg image "$deploy_image" --arg name "$container_name" '
+            del(
+              .taskDefinitionArn,
+              .revision,
+              .status,
+              .requiresAttributes,
+              .compatibilities,
+              .registeredAt,
+              .registeredBy,
+              .deregisteredAt
+            )
+            | .containerDefinitions |= map(
+                if .name == $name
+                then .image = $image
+                else .
+                end
+              )
+          ' task-definition.json > task-definition-next.json
+
+          task_definition_arn="$(
+            aws ecs register-task-definition \
+              --cli-input-json file://task-definition-next.json \
+              --query 'taskDefinition.taskDefinitionArn' \
+              --output text
+          )"
+
+          echo "arn=$task_definition_arn" >> "$GITHUB_OUTPUT"
+
+      - name: Actualizar servicio
+        run: |
+          aws ecs update-service \
+            --cluster "${{ vars.ECS_CLUSTER }}" \
+            --service "${{ vars.ECS_SERVICE }}" \
+            --task-definition "${{ steps.task.outputs.arn }}" \
+            --deployment-configuration \
+              'deploymentCircuitBreaker={enable=true,rollback=true},maximumPercent=150,minimumHealthyPercent=100' \
+            --query 'service.[serviceName,desiredCount,taskDefinition]' \
+            --output table
+
+          if ! aws ecs wait services-stable \
+              --cluster "${{ vars.ECS_CLUSTER }}" \
+              --services "${{ vars.ECS_SERVICE }}"; then
+            aws ecs describe-services \
+              --cluster "${{ vars.ECS_CLUSTER }}" \
+              --services "${{ vars.ECS_SERVICE }}" \
+              --query 'services[0].{Deployments:deployments[*].{Status:status,Rollout:rolloutState,Reason:rolloutStateReason,Running:runningCount,Pending:pendingCount},Events:events[0:10].[createdAt,message]}' \
+              --output json
+            exit 1
+          fi
+
+      - name: Probar API publicada
+        run: |
+          curl \
+            --fail \
+            --silent \
+            --show-error \
+            --retry 12 \
+            --retry-delay 10 \
+            --retry-all-errors \
+            "${{ vars.APPLICATION_URL }}/api/health/live"

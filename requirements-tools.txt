@@ -1,0 +1,5 @@
+-r requirements.txt
+
+# Herramientas locales: auditoría y credenciales AWS del perfil `login`.
+botocore[crt]>=1.35,<2
+pip-audit>=2.10,<3

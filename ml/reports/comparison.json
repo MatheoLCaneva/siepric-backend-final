@@ -1,0 +1,25 @@
+{
+  "ranking": [
+    {
+      "tag": "xgb",
+      "algorithm": "XGBoost",
+      "macro_f1": 0.8793,
+      "balanced_accuracy": 0.8784,
+      "precision_macro": 0.8813,
+      "recall_macro": 0.8784
+    },
+    {
+      "tag": "rf",
+      "algorithm": "RandomForest",
+      "macro_f1": 0.8514,
+      "balanced_accuracy": 0.8478,
+      "precision_macro": 0.8586,
+      "recall_macro": 0.8478
+    }
+  ],
+  "selected": {
+    "tag": "xgb",
+    "algorithm": "XGBoost",
+    "macro_f1": 0.8793
+  }
+}

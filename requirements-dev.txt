@@ -1,0 +1,5 @@
+-r requirements.txt
+
+# Pruebas: cobertura y emulación de S3/SQS para la suite de integración.
+coverage[toml]>=7.10,<8
+moto[s3,sqs]>=5.1,<6

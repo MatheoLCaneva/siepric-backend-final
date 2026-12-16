@@ -1,0 +1,43 @@
+{
+  "model_version": "1.2.0",
+  "algorithm": "XGBoost",
+  "feature_schema": "1.0",
+  "features": [
+    "E",
+    "C",
+    "D",
+    "O",
+    "N",
+    "Q"
+  ],
+  "classes": [
+    "critical",
+    "high",
+    "low",
+    "medium"
+  ],
+  "artifact_sha256": "6dabd99b5d7a98a046246ad0943254fa551e64d882dea75751b529f4e8c4ae01",
+  "artifact_bytes": 83375,
+  "trained_at": "2026-10-12T21:42:12.562258+00:00",
+  "dataset_version": "expert-labels-v1",
+  "dataset_sha256": "9d028486d3000ca88f904b4b37208933534814ed1adfcacbfed7d512fba7a616",
+  "train_size": 240,
+  "test_size": 80,
+  "macro_f1": 0.8793,
+  "balanced_accuracy": 0.8784,
+  "best_params": {
+    "learning_rate": 0.05,
+    "max_depth": 4,
+    "n_estimators": 100
+  },
+  "test_set": "split-25%",
+  "labels_are_expert": true,
+  "per_class_f1": {
+    "low": 0.75,
+    "medium": 0.8571,
+    "high": 0.9259,
+    "critical": 0.9841,
+    "macro avg": 0.8793,
+    "weighted avg": 0.9249
+  }
+}

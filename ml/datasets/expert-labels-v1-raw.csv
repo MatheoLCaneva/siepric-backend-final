@@ -1,0 +1,321 @@
+﻿ID,Activo,Tipo,Ambiente,Área,Exposición (1-5),Criticidad (1-5),Sensibilidad (1-5),C,I,A,Severidad normativa,Calidad de la evidencia,Prioridad
+C00022,DB-MSSQL-007,Base de datos SQL Server,Produccion,Canales Digitales,3,5,5,5,5,5,Media,Completa,Alta
+C00030,DB-MSSQL-010,Base de datos SQL Server,Produccion,Canales Digitales,1,5,4,5,5,5,Alta,Observaciones menores,Alta
+C00041,DB-MSSQL-016,Base de datos SQL Server,Produccion,Bases de Datos,2,5,5,5,5,5,Media,Insuficiente,Alta
+C00043,DB-MSSQL-018,Base de datos SQL Server,Produccion,Core Bancario,2,5,4,5,5,5,Crítica,Completa,Crítica
+C00066,DB-MSSQL-028,Base de datos SQL Server,Produccion,Bases de Datos,1,5,4,5,5,5,Baja,Observaciones menores,Media
+C00068,DB-MSSQL-028,Base de datos SQL Server,Produccion,Bases de Datos,1,5,4,5,5,5,Alta,Completa,Alta
+C00089,DB-MSSQL-040,Base de datos SQL Server,Produccion,Datos y Analitica,1,5,5,5,5,5,Baja,Observaciones menores,Alta
+C00101,DB-ORA-018,Base de datos Oracle,Produccion,Bases de Datos,2,5,4,5,5,5,Baja,Insuficiente,Alta
+C00119,DB-ORA-049,Base de datos Oracle,Produccion,Datos y Analitica,3,5,5,5,5,5,Baja,Insuficiente,Alta
+C00132,NET-FW-002,Firewall,Produccion,Redes y Telecomunicaciones,5,4,4,4,5,5,Media,No válida / inexistente,Crítica
+C00134,NET-FW-002,Firewall,Produccion,Redes y Telecomunicaciones,5,4,4,4,5,5,Baja,No válida / inexistente,Alta
+C00135,NET-FW-003,Firewall,Produccion,Redes y Telecomunicaciones,4,5,4,4,5,5,Alta,No válida / inexistente,Crítica
+C00139,NET-FW-004,Firewall,Produccion,Redes y Telecomunicaciones,5,5,5,4,5,5,Alta,Completa,Crítica
+C00149,NET-FW-007,Firewall,Produccion,Redes y Telecomunicaciones,5,5,4,4,5,5,Media,No válida / inexistente,Crítica
+C00153,NET-FW-008,Firewall,Produccion,Redes y Telecomunicaciones,5,5,5,4,5,5,Baja,No válida / inexistente,Alta
+C00155,NET-FW-009,Firewall,Produccion,Redes y Telecomunicaciones,5,5,4,4,5,5,Media,Completa,Crítica
+C00156,NET-FW-010,Firewall,Produccion,Redes y Telecomunicaciones,4,5,4,4,5,5,Alta,Insuficiente,Crítica
+C00158,NET-FW-011,Firewall,Produccion,Redes y Telecomunicaciones,5,5,5,4,5,5,Crítica,Insuficiente,Crítica
+C00159,NET-FW-012,Firewall,Produccion,Redes y Telecomunicaciones,4,4,5,4,5,5,Baja,Observaciones menores,Alta
+C00160,NET-FW-012,Firewall,Produccion,Redes y Telecomunicaciones,4,4,5,4,5,5,Alta,No válida / inexistente,Crítica
+C00162,NET-FW-012,Firewall,Produccion,Redes y Telecomunicaciones,4,4,5,4,5,5,Baja,Insuficiente,Alta
+C00163,NET-FW-013,Firewall,Produccion,Redes y Telecomunicaciones,4,5,5,4,5,5,Baja,No válida / inexistente,Alta
+C00169,NET-FW-014,Firewall,Produccion,Redes y Telecomunicaciones,5,4,5,4,5,5,Media,Insuficiente,Crítica
+C00172,NET-FW-015,Firewall,Produccion,Redes y Telecomunicaciones,5,5,5,4,5,5,Media,Insuficiente,Crítica
+C00177,NET-FW-017,Firewall,Produccion,Redes y Telecomunicaciones,4,4,4,4,5,5,Media,No válida / inexistente,Crítica
+C00178,NET-FW-017,Firewall,Produccion,Redes y Telecomunicaciones,4,4,4,4,5,5,Alta,Insuficiente,Crítica
+C00192,NET-FW-024,Firewall,Produccion,Redes y Telecomunicaciones,5,5,4,4,5,5,Baja,No válida / inexistente,Alta
+C00193,NET-FW-025,Firewall,Produccion,Redes y Telecomunicaciones,5,5,4,4,5,5,Baja,Observaciones menores,Alta
+C00194,NET-FW-026,Firewall,Produccion,Redes y Telecomunicaciones,5,5,4,4,5,5,Alta,No válida / inexistente,Crítica
+C00195,NET-FW-028,Firewall,Produccion,Redes y Telecomunicaciones,5,5,4,4,5,5,Media,Observaciones menores,Crítica
+C00197,NET-FW-030,Firewall,Produccion,Redes y Telecomunicaciones,4,5,4,4,5,5,Media,No válida / inexistente,Crítica
+C00200,NET-IPS-001,IDS/IPS,Produccion,Seguridad Informatica,5,3,3,3,4,4,Alta,No válida / inexistente,Crítica
+C00205,NET-IPS-002,IDS/IPS,Produccion,Seguridad Informatica,5,4,3,3,4,4,Alta,No válida / inexistente,Crítica
+C00213,NET-IPS-004,IDS/IPS,Produccion,Seguridad Informatica,4,3,4,3,4,4,Crítica,Insuficiente,Crítica
+C00245,NET-RTR-010,Router,Produccion,Redes y Telecomunicaciones,4,3,3,3,4,4,Media,Insuficiente,Alta
+C00246,NET-RTR-010,Router,Produccion,Redes y Telecomunicaciones,4,3,3,3,4,4,Baja,No válida / inexistente,Media
+C00249,NET-RTR-011,Router,Produccion,Redes y Telecomunicaciones,4,4,4,3,4,4,Baja,Observaciones menores,Alta
+C00255,NET-RTR-014,Router,Produccion,Redes y Telecomunicaciones,4,4,3,3,4,4,Baja,Insuficiente,Alta
+C00256,NET-RTR-015,Router,Produccion,Redes y Telecomunicaciones,3,3,3,3,4,4,Alta,No válida / inexistente,Alta
+C00259,NET-RTR-016,Router,Produccion,Redes y Telecomunicaciones,3,4,3,3,4,4,Crítica,Observaciones menores,Crítica
+C00263,NET-RTR-017,Router,Produccion,Redes y Telecomunicaciones,3,3,3,3,4,4,Media,No válida / inexistente,Alta
+C00287,NET-SW-001,Switch,Produccion,Redes y Telecomunicaciones,1,3,3,3,4,4,Media,Completa,Media
+C00289,NET-SW-001,Switch,Produccion,Redes y Telecomunicaciones,1,3,3,3,4,4,Crítica,Completa,Crítica
+C00290,NET-SW-001,Switch,Produccion,Redes y Telecomunicaciones,1,3,3,3,4,4,Alta,Insuficiente,Alta
+C00293,NET-SW-001,Switch,Produccion,Redes y Telecomunicaciones,1,3,3,3,4,4,Baja,Observaciones menores,Media
+C00307,NET-SW-002,Switch,Produccion,Redes y Telecomunicaciones,2,3,3,3,4,4,Baja,Insuficiente,Media
+C00308,NET-SW-002,Switch,Produccion,Redes y Telecomunicaciones,2,3,3,3,4,4,Crítica,No válida / inexistente,Crítica
+C00314,NET-SW-002,Switch,Produccion,Redes y Telecomunicaciones,2,3,3,3,4,4,Alta,Completa,Alta
+C00322,NET-SW-005,Switch,Produccion,Redes y Telecomunicaciones,1,4,3,3,4,4,Media,No válida / inexistente,Media
+C00323,NET-SW-005,Switch,Produccion,Redes y Telecomunicaciones,1,4,3,3,4,4,Media,Insuficiente,Media
+C00324,NET-SW-005,Switch,Produccion,Redes y Telecomunicaciones,1,4,3,3,4,4,Alta,No válida / inexistente,Alta
+C00325,NET-SW-006,Switch,Produccion,Redes y Telecomunicaciones,1,4,4,3,4,4,Crítica,Observaciones menores,Crítica
+C00336,NET-SW-009,Switch,Produccion,Redes y Telecomunicaciones,1,4,4,3,4,4,Media,Completa,Media
+C00349,NET-SW-018,Switch,Produccion,Redes y Telecomunicaciones,1,4,3,3,4,4,Alta,Insuficiente,Alta
+C00350,NET-SW-018,Switch,Produccion,Redes y Telecomunicaciones,1,4,3,3,4,4,Baja,Insuficiente,Media
+C00361,NET-SW-028,Switch,Produccion,Redes y Telecomunicaciones,2,3,4,3,4,4,Media,Completa,Media
+C00365,NET-SW-028,Switch,Produccion,Redes y Telecomunicaciones,2,3,4,3,4,4,Baja,Insuficiente,Media
+C00367,NET-SW-028,Switch,Produccion,Redes y Telecomunicaciones,2,3,4,3,4,4,Baja,Observaciones menores,Media
+C00378,NET-VPN-003,Concentrador VPN,Produccion,Redes y Telecomunicaciones,5,4,5,4,5,5,Media,Observaciones menores,Crítica
+C00382,NET-VPN-004,Concentrador VPN,Produccion,Redes y Telecomunicaciones,5,4,5,4,5,5,Media,No válida / inexistente,Crítica
+C00396,PLT-AD-003,Directorio corporativo,Produccion,Infraestructura,2,5,4,4,5,5,Crítica,Completa,Crítica
+C00411,PLT-API-001,API Gateway,Produccion,Plataformas y Middleware,5,4,4,4,4,4,Media,Insuficiente,Crítica
+C00413,PLT-API-001,API Gateway,Produccion,Plataformas y Middleware,5,4,4,4,4,4,Baja,Insuficiente,Alta
+C00420,PLT-API-005,API Gateway,Produccion,Plataformas y Middleware,5,5,3,4,5,5,Crítica,Insuficiente,Crítica
+C00427,PLT-API-011,API Gateway,Produccion,Plataformas y Middleware,5,5,3,4,5,5,Media,Insuficiente,Crítica
+C00440,PLT-API-026,API Gateway,Produccion,Plataformas y Middleware,5,5,4,4,5,5,Alta,Completa,Crítica
+C00457,PLT-BKP-013,Appliance de backup,Produccion,Infraestructura,1,4,5,5,4,4,Alta,Observaciones menores,Alta
+C00474,PLT-BKP-023,Appliance de backup,Produccion,Infraestructura,1,4,5,5,4,4,Baja,Observaciones menores,Media
+C00480,PLT-BKP-026,Appliance de backup,Produccion,Infraestructura,1,4,5,5,4,4,Media,Completa,Alta
+C00486,PLT-DNS-002,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,3,5,3,4,5,5,Media,Insuficiente,Alta
+C00487,PLT-DNS-003,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,4,5,2,4,5,5,Alta,Observaciones menores,Crítica
+C00513,PLT-DNS-011,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,2,5,2,4,5,5,Alta,No válida / inexistente,Crítica
+C00515,PLT-DNS-012,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,2,5,2,4,5,5,Baja,No válida / inexistente,Alta
+C00520,PLT-DNS-015,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,3,5,3,4,5,5,Media,No válida / inexistente,Alta
+C00526,PLT-DNS-018,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,4,5,3,4,5,5,Alta,Insuficiente,Crítica
+C00536,PLT-ESB-003,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,3,4,5,5,Media,Observaciones menores,Alta
+C00584,PLT-HSM-007,HSM,Produccion,Seguridad Informatica,1,5,4,4,5,5,Crítica,No válida / inexistente,Crítica
+C00591,PLT-HSM-028,HSM,Produccion,Seguridad Informatica,2,4,5,5,4,4,Media,No válida / inexistente,Alta
+C00597,PLT-IAM-016,Plataforma IAM,Produccion,Seguridad Informatica,3,4,5,5,4,4,Alta,No válida / inexistente,Crítica
+C00599,PLT-IAM-020,Plataforma IAM,Produccion,Seguridad Informatica,4,4,5,5,4,4,Crítica,Completa,Crítica
+C00601,PLT-IAM-020,Plataforma IAM,Produccion,Seguridad Informatica,4,4,5,5,4,4,Baja,Insuficiente,Alta
+C00625,PLT-LB-001,Balanceador de carga,Produccion,Redes y Telecomunicaciones,4,4,2,3,4,4,Baja,Completa,Media
+C00627,PLT-LB-006,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,2,4,5,5,Media,No válida / inexistente,Crítica
+C00638,PLT-LB-011,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,2,3,4,4,Baja,Insuficiente,Alta
+C00643,PLT-LB-020,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,2,3,4,4,Alta,No válida / inexistente,Crítica
+C00648,PLT-LB-030,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,2,3,4,4,Baja,Observaciones menores,Media
+C00657,PLT-MFT-001,Plataforma MFT/SFTP,Produccion,Operaciones TI,4,5,5,5,5,5,Crítica,Observaciones menores,Crítica
+C00659,PLT-MFT-001,Plataforma MFT/SFTP,Produccion,Operaciones TI,4,5,5,5,5,5,Baja,No válida / inexistente,Alta
+C00666,PLT-MFT-006,Plataforma MFT/SFTP,Produccion,Operaciones TI,4,4,5,5,4,4,Media,No válida / inexistente,Crítica
+C00671,PLT-MFT-008,Plataforma MFT/SFTP,Produccion,Operaciones TI,4,5,5,5,5,5,Media,Insuficiente,Crítica
+C00672,PLT-MFT-009,Plataforma MFT/SFTP,Produccion,Operaciones TI,5,4,5,5,4,4,Media,Observaciones menores,Crítica
+C00674,PLT-MFT-009,Plataforma MFT/SFTP,Produccion,Operaciones TI,5,4,5,5,4,4,Baja,No válida / inexistente,Alta
+C00676,PLT-MFT-010,Plataforma MFT/SFTP,Produccion,Operaciones TI,4,5,5,5,5,5,Media,No válida / inexistente,Crítica
+C00681,PLT-MFT-012,Plataforma MFT/SFTP,Produccion,Operaciones TI,5,4,5,5,4,4,Baja,Insuficiente,Alta
+C00683,PLT-MFT-013,Plataforma MFT/SFTP,Produccion,Operaciones TI,5,5,5,5,5,5,Media,Insuficiente,Crítica
+C00684,PLT-MFT-013,Plataforma MFT/SFTP,Produccion,Operaciones TI,5,5,5,5,5,5,Media,Completa,Crítica
+C00689,PLT-MON-002,Plataforma de monitoreo,Produccion,Operaciones TI,2,3,3,3,3,3,Media,No válida / inexistente,Media
+C00697,PLT-MON-002,Plataforma de monitoreo,Produccion,Operaciones TI,2,3,3,3,3,3,Baja,Completa,Media
+C00698,PLT-MON-002,Plataforma de monitoreo,Produccion,Operaciones TI,2,3,3,3,3,3,Alta,Observaciones menores,Alta
+C00707,PLT-MON-004,Plataforma de monitoreo,Produccion,Operaciones TI,3,3,2,2,3,3,Alta,Completa,Alta
+C00711,PLT-MON-009,Plataforma de monitoreo,Produccion,Operaciones TI,1,3,3,3,3,3,Crítica,Observaciones menores,Crítica
+C00712,PLT-MON-009,Plataforma de monitoreo,Produccion,Operaciones TI,1,3,3,3,3,3,Media,Completa,Media
+C00716,PLT-MON-009,Plataforma de monitoreo,Produccion,Operaciones TI,1,3,3,3,3,3,Baja,Insuficiente,Baja
+C00723,PLT-MON-009,Plataforma de monitoreo,Produccion,Operaciones TI,1,3,3,3,3,3,Alta,Completa,Alta
+C00725,PLT-MON-009,Plataforma de monitoreo,Produccion,Operaciones TI,1,3,3,3,3,3,Media,Insuficiente,Media
+C00740,PLT-MQ-030,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,4,4,4,4,4,Media,No válida / inexistente,Alta
+C00750,PLT-REG-001,Registro de contenedores,Produccion,Plataformas y Middleware,3,3,3,3,3,3,Media,Insuficiente,Media
+C00751,PLT-REG-001,Registro de contenedores,Produccion,Plataformas y Middleware,3,3,3,3,3,3,Baja,Insuficiente,Media
+C00757,PLT-REG-009,Registro de contenedores,Produccion,Plataformas y Middleware,3,4,2,3,4,4,Crítica,No válida / inexistente,Crítica
+C00786,PLT-SIEM-008,Plataforma SIEM,Produccion,Seguridad Informatica,1,3,5,5,3,3,Baja,No válida / inexistente,Media
+C00787,PLT-SIEM-008,Plataforma SIEM,Produccion,Seguridad Informatica,1,3,5,5,3,3,Baja,Completa,Media
+C00796,PLT-SIEM-020,Plataforma SIEM,Produccion,Seguridad Informatica,3,3,4,4,3,3,Media,Observaciones menores,Alta
+C00802,PLT-WAF-009,WAF,Produccion,Seguridad Informatica,5,4,2,3,4,4,Alta,Completa,Crítica
+C00803,PLT-WAF-010,WAF,Produccion,Seguridad Informatica,5,5,2,4,5,5,Alta,Insuficiente,Crítica
+C00804,PLT-WAF-012,WAF,Produccion,Seguridad Informatica,4,5,2,4,5,5,Media,No válida / inexistente,Crítica
+C00805,PLT-WAF-015,WAF,Produccion,Seguridad Informatica,5,5,2,4,5,5,Media,Insuficiente,Crítica
+C00810,SRV-AIX-0001,Servidor AIX,Produccion,Core Bancario,2,5,5,5,5,4,Baja,Insuficiente,Alta
+C00826,SRV-AIX-0012,Servidor AIX,Produccion,Core Bancario,3,5,5,5,4,5,Baja,Insuficiente,Alta
+C00881,SRV-AIX-0042,Servidor AIX,Produccion,Core Bancario,2,4,5,5,4,3,Media,No válida / inexistente,Alta
+C00890,SRV-APP-0003,Servidor Linux,Produccion,Plataformas y Middleware,2,4,2,2,4,4,Alta,Completa,Alta
+C00891,SRV-APP-0003,Servidor Linux,Produccion,Plataformas y Middleware,2,4,2,2,4,4,Media,Insuficiente,Media
+C00904,SRV-APP-0010,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,4,3,Media,No válida / inexistente,Alta
+C00917,SRV-APP-0012,Servidor Linux,Produccion,Plataformas y Middleware,2,3,3,3,3,2,Crítica,No válida / inexistente,Crítica
+C00918,SRV-APP-0012,Servidor Linux,Produccion,Plataformas y Middleware,2,3,3,3,3,2,Baja,Observaciones menores,Media
+C00922,SRV-APP-0012,Servidor Linux,Produccion,Plataformas y Middleware,2,3,3,3,3,2,Alta,Observaciones menores,Alta
+C00926,SRV-APP-0013,Servidor Linux,Produccion,Plataformas y Middleware,3,3,3,3,2,3,Crítica,Completa,Crítica
+C00939,SRV-APP-0019,Servidor Linux,Produccion,Plataformas y Middleware,3,3,2,2,3,3,Baja,Completa,Media
+C00967,SRV-APP-0030,Servidor Linux,Produccion,Plataformas y Middleware,4,4,2,3,3,4,Media,Completa,Alta
+C00970,SRV-APP-0032,Servidor Linux,Produccion,Plataformas y Middleware,2,3,4,4,2,3,Media,Observaciones menores,Media
+C00979,SRV-APP-0032,Servidor Linux,Produccion,Plataformas y Middleware,2,3,4,4,2,3,Crítica,Insuficiente,Crítica
+C00983,SRV-APP-0032,Servidor Linux,Produccion,Plataformas y Middleware,2,3,4,4,2,3,Alta,Completa,Alta
+C00990,SRV-APP-0035,Servidor Linux,Produccion,Plataformas y Middleware,2,4,3,3,3,4,Baja,Observaciones menores,Media
+C01000,SRV-APP-0037,Servidor Linux,Produccion,Plataformas y Middleware,3,3,4,3,3,3,Alta,Insuficiente,Alta
+C01015,SRV-APP-0043,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,3,4,4,Baja,Insuficiente,Media
+C01018,SRV-APP-0045,Servidor Linux,Produccion,Plataformas y Middleware,2,3,2,2,3,3,Crítica,Observaciones menores,Crítica
+C01019,SRV-APP-0045,Servidor Linux,Produccion,Plataformas y Middleware,2,3,2,2,3,3,Media,Completa,Media
+C01021,SRV-APP-0045,Servidor Linux,Produccion,Plataformas y Middleware,2,3,2,2,3,3,Crítica,Completa,Crítica
+C01025,SRV-APP-0045,Servidor Linux,Produccion,Plataformas y Middleware,2,3,2,2,3,3,Baja,Observaciones menores,Baja
+C01029,SRV-APP-0045,Servidor Linux,Produccion,Plataformas y Middleware,2,3,2,2,3,3,Alta,Observaciones menores,Alta
+C01031,SRV-APP-0045,Servidor Linux,Produccion,Plataformas y Middleware,2,3,2,2,3,3,Alta,No válida / inexistente,Alta
+C01045,SRV-APP-0054,Servidor Linux,Produccion,Plataformas y Middleware,3,5,4,3,5,5,Crítica,Observaciones menores,Crítica
+C01049,SRV-APP-0055,Servidor Linux,Produccion,Plataformas y Middleware,2,4,3,3,3,4,Alta,Completa,Alta
+C01055,SRV-APP-0057,Servidor Linux,Produccion,Plataformas y Middleware,2,5,3,3,5,5,Baja,Observaciones menores,Media
+C01063,SRV-APP-0060,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,2,3,4,Alta,Completa,Alta
+C01066,SRV-APP-0061,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,2,4,4,Baja,Insuficiente,Media
+C01069,SRV-APP-0062,Servidor Linux,Produccion,Plataformas y Middleware,3,5,4,3,4,5,Baja,Insuficiente,Alta
+C01070,SRV-APP-0064,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,2,3,3,Media,Observaciones menores,Alta
+C01072,SRV-APP-0064,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,2,3,3,Crítica,No válida / inexistente,Crítica
+C01082,SRV-APP-0070,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,2,4,4,Crítica,Observaciones menores,Crítica
+C01089,SRV-APP-0073,Servidor Linux,Produccion,Plataformas y Middleware,4,4,3,3,4,3,Crítica,Observaciones menores,Crítica
+C01091,SRV-APP-0073,Servidor Linux,Produccion,Plataformas y Middleware,4,4,3,3,4,3,Baja,Insuficiente,Media
+C01094,SRV-APP-0074,Servidor Linux,Produccion,Plataformas y Middleware,4,5,3,3,5,4,Alta,No válida / inexistente,Crítica
+C01098,SRV-APP-0077,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,4,4,Alta,Observaciones menores,Alta
+C01121,SRV-APP-0091,Servidor Linux,Produccion,Plataformas y Middleware,4,3,2,1,3,3,Baja,Completa,Media
+C01122,SRV-APP-0091,Servidor Linux,Produccion,Plataformas y Middleware,4,3,2,1,3,3,Baja,Insuficiente,Media
+C01131,SRV-APP-0097,Servidor Linux,Produccion,Plataformas y Middleware,3,3,2,2,3,2,Crítica,Insuficiente,Crítica
+C01139,SRV-APP-0101,Servidor Linux,Produccion,Plataformas y Middleware,3,3,2,1,3,3,Crítica,No válida / inexistente,Crítica
+C01145,SRV-APP-0103,Servidor Linux,Produccion,Plataformas y Middleware,3,3,4,4,2,3,Crítica,No válida / inexistente,Crítica
+C01150,SRV-APP-0105,Servidor Linux,Produccion,Plataformas y Middleware,3,4,4,4,4,3,Crítica,Observaciones menores,Crítica
+C01155,SRV-APP-0107,Servidor Linux,Produccion,Plataformas y Middleware,2,3,3,2,3,2,Media,No válida / inexistente,Media
+C01156,SRV-APP-0107,Servidor Linux,Produccion,Plataformas y Middleware,2,3,3,2,3,2,Crítica,Completa,Crítica
+C01159,SRV-APP-0107,Servidor Linux,Produccion,Plataformas y Middleware,2,3,3,2,3,2,Crítica,No válida / inexistente,Crítica
+C01163,SRV-APP-0107,Servidor Linux,Produccion,Plataformas y Middleware,2,3,3,2,3,2,Baja,Completa,Baja
+C01167,SRV-APP-0107,Servidor Linux,Produccion,Plataformas y Middleware,2,3,3,2,3,2,Media,Insuficiente,Media
+C01175,SRV-APP-0110,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,2,4,4,Alta,Completa,Alta
+C01187,SRV-APP-0118,Servidor Linux,Produccion,Plataformas y Middleware,3,5,2,4,5,5,Alta,Insuficiente,Crítica
+C01188,SRV-APP-0119,Servidor Linux,Produccion,Plataformas y Middleware,4,5,2,4,4,4,Media,Observaciones menores,Alta
+C01193,SRV-APP-0123,Servidor Linux,Produccion,Plataformas y Middleware,3,5,3,3,5,5,Alta,Completa,Crítica
+C01219,SRV-APP-0139,Servidor Linux,Produccion,Plataformas y Middleware,3,4,4,3,3,3,Baja,Insuficiente,Media
+C01309,SRV-BATCH-0035,Servidor Linux,Produccion,Operaciones TI,2,3,5,4,3,2,Media,Observaciones menores,Media
+C01313,SRV-BATCH-0035,Servidor Linux,Produccion,Operaciones TI,2,3,5,4,3,2,Crítica,Completa,Crítica
+C01318,SRV-BATCH-0035,Servidor Linux,Produccion,Operaciones TI,2,3,5,4,3,2,Crítica,Insuficiente,Crítica
+C01342,SRV-BATCH-0037,Servidor Linux,Produccion,Operaciones TI,1,3,5,5,2,3,Alta,Completa,Alta
+C01347,SRV-BATCH-0038,Servidor Linux,Produccion,Operaciones TI,1,4,4,3,3,4,Alta,Completa,Alta
+C01353,SRV-BATCH-0046,Servidor Linux,Produccion,Operaciones TI,1,3,4,4,3,2,Media,Observaciones menores,Media
+C01359,SRV-BATCH-0046,Servidor Linux,Produccion,Operaciones TI,1,3,4,4,3,2,Baja,Insuficiente,Media
+C01387,SRV-BATCH-0064,Servidor Linux,Produccion,Operaciones TI,3,3,4,4,2,3,Crítica,Completa,Crítica
+C01388,SRV-BATCH-0066,Servidor Linux,Produccion,Operaciones TI,2,3,5,4,3,3,Media,Observaciones menores,Alta
+C01404,SRV-BATCH-0067,Servidor Linux,Produccion,Operaciones TI,3,4,4,3,3,3,Alta,Completa,Alta
+C01410,SRV-BATCH-0069,Servidor Linux,Produccion,Operaciones TI,1,3,4,3,2,3,Crítica,Completa,Crítica
+C01411,SRV-BATCH-0069,Servidor Linux,Produccion,Operaciones TI,1,3,4,3,2,3,Alta,Insuficiente,Alta
+C01428,SRV-CORE-0006,Servidor Linux,Produccion,Core Bancario,2,4,5,5,3,3,Baja,Observaciones menores,Media
+C01452,SRV-CORE-0020,Servidor Linux,Produccion,Core Bancario,2,4,5,4,3,4,Alta,Completa,Alta
+C01453,SRV-CORE-0022,Servidor Linux,Produccion,Core Bancario,1,4,5,5,3,4,Alta,Observaciones menores,Alta
+C01484,SRV-CORE-0066,Servidor Linux,Produccion,Core Bancario,2,4,5,4,3,4,Crítica,Completa,Crítica
+C01494,SRV-CORE-0079,Servidor Linux,Produccion,Core Bancario,3,5,4,3,4,4,Media,No válida / inexistente,Alta
+C01506,SRV-CORE-0107,Servidor Linux,Produccion,Core Bancario,3,5,4,4,5,4,Alta,Insuficiente,Crítica
+C01511,SRV-CORE-0111,Servidor Linux,Produccion,Core Bancario,2,5,5,5,4,4,Alta,Completa,Crítica
+C01514,SRV-CORE-0115,Servidor Linux,Produccion,Core Bancario,3,5,4,4,4,5,Baja,No válida / inexistente,Alta
+C01516,SRV-CORE-0126,Servidor Linux,Produccion,Core Bancario,2,5,5,4,4,4,Baja,Observaciones menores,Alta
+C01517,SRV-CORE-0126,Servidor Linux,Produccion,Core Bancario,2,5,5,4,4,4,Media,Insuficiente,Alta
+C01530,SRV-DATA-0018,Servidor Linux,Produccion,Datos y Analitica,2,5,4,3,5,4,Crítica,Observaciones menores,Crítica
+C01534,SRV-DATA-0019,Servidor Linux,Produccion,Datos y Analitica,3,3,5,5,3,3,Alta,Observaciones menores,Alta
+C01536,SRV-DATA-0019,Servidor Linux,Produccion,Datos y Analitica,3,3,5,5,3,3,Alta,No válida / inexistente,Crítica
+C01543,SRV-DATA-0021,Servidor Linux,Produccion,Datos y Analitica,2,3,5,5,3,3,Alta,Insuficiente,Alta
+C01553,SRV-DATA-0021,Servidor Linux,Produccion,Datos y Analitica,2,3,5,5,3,3,Media,Insuficiente,Alta
+C01558,SRV-MF-0004,Servidor Mainframe,Produccion,Core Bancario,1,5,4,3,5,5,Crítica,No válida / inexistente,Crítica
+C01564,SRV-PAY-0001,Servidor Linux,Produccion,Medios de Pago,3,5,4,4,4,4,Alta,Insuficiente,Crítica
+C01572,SRV-PAY-0010,Servidor Linux,Produccion,Medios de Pago,4,5,5,4,5,4,Baja,No válida / inexistente,Alta
+C01574,SRV-PAY-0013,Servidor Linux,Produccion,Medios de Pago,3,5,4,4,4,5,Crítica,Completa,Crítica
+C01577,SRV-PAY-0015,Servidor Linux,Produccion,Medios de Pago,4,5,5,5,4,4,Crítica,Completa,Crítica
+C01584,SRV-PAY-0018,Servidor Linux,Produccion,Medios de Pago,4,5,4,3,5,5,Media,Insuficiente,Crítica
+C01596,SRV-PAY-0033,Servidor Linux,Produccion,Medios de Pago,4,5,5,4,4,5,Media,No válida / inexistente,Crítica
+C01604,SRV-PAY-0038,Servidor Linux,Produccion,Medios de Pago,3,5,5,4,5,5,Alta,Observaciones menores,Crítica
+C01618,SRV-PAY-0066,Servidor Linux,Produccion,Medios de Pago,4,5,5,4,4,5,Crítica,Observaciones menores,Crítica
+C01620,SRV-PAY-0066,Servidor Linux,Produccion,Medios de Pago,4,5,5,4,4,5,Media,Insuficiente,Crítica
+C01624,SRV-PAY-0071,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,4,4,Baja,Completa,Alta
+C01641,SRV-WEB-0002,Servidor Windows,Produccion,Canales Digitales,4,5,3,3,4,4,Crítica,Insuficiente,Crítica
+C01684,SRV-WEB-0026,Servidor Windows,Produccion,Canales Digitales,4,5,3,3,4,5,Media,No válida / inexistente,Alta
+C01688,SRV-WEB-0027,Servidor Windows,Produccion,Canales Digitales,4,3,4,4,2,3,Crítica,Completa,Crítica
+C01692,SRV-WEB-0030,Servidor Windows,Produccion,Canales Digitales,5,4,2,3,4,4,Alta,Insuficiente,Crítica
+C01695,SRV-WEB-0033,Servidor Windows,Produccion,Canales Digitales,5,3,3,3,3,3,Alta,Observaciones menores,Alta
+C01709,SRV-WEB-0038,Servidor Windows,Produccion,Canales Digitales,4,5,3,4,5,4,Crítica,Observaciones menores,Crítica
+C01711,SRV-WEB-0038,Servidor Windows,Produccion,Canales Digitales,4,5,3,4,5,4,Media,Observaciones menores,Alta
+C01715,SRV-WEB-0039,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,3,3,Alta,Insuficiente,Alta
+C01716,SRV-WEB-0040,Servidor Windows,Produccion,Canales Digitales,4,5,3,3,5,5,Crítica,Insuficiente,Crítica
+C01738,SRV-WEB-0051,Servidor Windows,Produccion,Canales Digitales,5,5,3,4,5,4,Media,Completa,Alta
+C01740,SRV-WEB-0054,Servidor Windows,Produccion,Canales Digitales,4,5,3,4,4,5,Baja,No válida / inexistente,Alta
+C01741,SRV-WEB-0055,Servidor Windows,Produccion,Canales Digitales,4,3,2,1,3,3,Crítica,Observaciones menores,Crítica
+C01747,SRV-WEB-0056,Servidor Windows,Produccion,Canales Digitales,5,3,4,3,3,2,Baja,Insuficiente,Media
+C01751,SRV-WEB-0059,Servidor Windows,Produccion,Canales Digitales,4,4,3,2,4,4,Alta,Insuficiente,Crítica
+C01755,SRV-WEB-0060,Servidor Windows,Produccion,Canales Digitales,3,5,2,3,4,4,Baja,Completa,Media
+C01770,SRV-WEB-0068,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,3,3,Crítica,Observaciones menores,Crítica
+C01772,SRV-WEB-0069,Servidor Windows,Produccion,Canales Digitales,5,4,4,3,4,4,Baja,Insuficiente,Alta
+C01777,SRV-WEB-0072,Servidor Windows,Produccion,Canales Digitales,4,3,4,4,3,2,Crítica,Observaciones menores,Crítica
+C01801,SRV-WEB-0085,Servidor Windows,Produccion,Canales Digitales,5,3,3,3,2,3,Baja,No válida / inexistente,Media
+C01807,SRV-WEB-0092,Servidor Windows,Produccion,Canales Digitales,5,3,2,2,3,3,Media,Completa,Alta
+C01816,SRV-WEB-0098,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,4,4,Crítica,No válida / inexistente,Crítica
+C01826,SRV-WEB-0109,Servidor Windows,Produccion,Canales Digitales,3,5,2,3,5,5,Crítica,Observaciones menores,Crítica
+C01827,SRV-WEB-0109,Servidor Windows,Produccion,Canales Digitales,3,5,2,3,5,5,Crítica,Completa,Crítica
+C01835,SRV-WEB-0113,Servidor Windows,Produccion,Canales Digitales,4,3,4,4,3,3,Crítica,Insuficiente,Crítica
+C01837,SRV-WEB-0115,Servidor Windows,Produccion,Canales Digitales,5,3,4,4,3,3,Media,Observaciones menores,Alta
+C01841,SRV-WEB-0116,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,4,3,Media,Insuficiente,Alta
+C01846,SRV-WEB-0121,Servidor Windows,Produccion,Canales Digitales,5,3,3,2,3,3,Media,No válida / inexistente,Alta
+C01847,SRV-WEB-0121,Servidor Windows,Produccion,Canales Digitales,5,3,3,2,3,3,Alta,Insuficiente,Alta
+C01856,SRV-WEB-0128,Servidor Windows,Produccion,Canales Digitales,4,5,2,4,5,4,Alta,Completa,Crítica
+C01859,SRV-WEB-0131,Servidor Windows,Produccion,Canales Digitales,4,3,2,2,2,3,Media,Insuficiente,Media
+C01869,SRV-WEB-0140,Servidor Windows,Produccion,Canales Digitales,4,4,3,3,3,4,Crítica,Insuficiente,Crítica
+C01876,SRV-WEB-0147,Servidor Windows,Produccion,Canales Digitales,5,5,2,3,4,5,Alta,Completa,Crítica
+C01877,SRV-WEB-0147,Servidor Windows,Produccion,Canales Digitales,5,5,2,3,4,5,Alta,Insuficiente,Crítica
+C01884,SRV-WEB-0154,Servidor Windows,Produccion,Canales Digitales,4,5,4,3,5,4,Alta,Insuficiente,Crítica
+C01888,SRV-WEB-0157,Servidor Windows,Produccion,Canales Digitales,4,5,4,4,4,4,Media,Insuficiente,Alta
+C01906,SRV-WEB-0163,Servidor Windows,Produccion,Canales Digitales,4,4,4,3,3,4,Baja,Observaciones menores,Media
+C01912,SRV-WEB-0174,Servidor Windows,Produccion,Canales Digitales,5,4,2,3,4,4,Baja,Completa,Media
+C01913,SRV-WEB-0175,Servidor Windows,Produccion,Canales Digitales,4,5,3,3,5,5,Media,No válida / inexistente,Alta
+C01921,SRV-WIN-0001,Servidor Windows,Produccion,Infraestructura,2,2,3,2,1,2,Media,Observaciones menores,Media
+C01922,SRV-WIN-0001,Servidor Windows,Produccion,Infraestructura,2,2,3,2,1,2,Crítica,Observaciones menores,Crítica
+C01923,SRV-WIN-0001,Servidor Windows,Produccion,Infraestructura,2,2,3,2,1,2,Media,Completa,Media
+C01927,SRV-WIN-0001,Servidor Windows,Produccion,Infraestructura,2,2,3,2,1,2,Baja,Insuficiente,Baja
+C01930,SRV-WIN-0001,Servidor Windows,Produccion,Infraestructura,2,2,3,2,1,2,Crítica,Insuficiente,Crítica
+C01932,SRV-WIN-0001,Servidor Windows,Produccion,Infraestructura,2,2,3,2,1,2,Baja,Completa,Baja
+C01933,SRV-WIN-0001,Servidor Windows,Produccion,Infraestructura,2,2,3,2,1,2,Alta,Observaciones menores,Alta
+C01938,SRV-WIN-0002,Servidor Windows,Produccion,Infraestructura,1,3,3,2,3,3,Crítica,Observaciones menores,Crítica
+C01939,SRV-WIN-0002,Servidor Windows,Produccion,Infraestructura,1,3,3,2,3,3,Media,Completa,Media
+C01940,SRV-WIN-0002,Servidor Windows,Produccion,Infraestructura,1,3,3,2,3,3,Media,No válida / inexistente,Media
+C01941,SRV-WIN-0002,Servidor Windows,Produccion,Infraestructura,1,3,3,2,3,3,Crítica,Completa,Crítica
+C01945,SRV-WIN-0002,Servidor Windows,Produccion,Infraestructura,1,3,3,2,3,3,Baja,Observaciones menores,Baja
+C01948,SRV-WIN-0002,Servidor Windows,Produccion,Infraestructura,1,3,3,2,3,3,Baja,Completa,Baja
+C01951,SRV-WIN-0002,Servidor Windows,Produccion,Infraestructura,1,3,3,2,3,3,Alta,No válida / inexistente,Alta
+C01954,SRV-WIN-0003,Servidor Windows,Produccion,Infraestructura,3,2,3,3,2,2,Baja,Observaciones menores,Baja
+C01956,SRV-WIN-0003,Servidor Windows,Produccion,Infraestructura,3,2,3,3,2,2,Baja,Insuficiente,Media
+C01957,SRV-WIN-0004,Servidor Windows,Produccion,Infraestructura,1,2,4,3,2,2,Media,Observaciones menores,Media
+C01959,SRV-WIN-0004,Servidor Windows,Produccion,Infraestructura,1,2,4,3,2,2,Media,Completa,Media
+C01961,SRV-WIN-0004,Servidor Windows,Produccion,Infraestructura,1,2,4,3,2,2,Crítica,Completa,Crítica
+C01968,SRV-WIN-0004,Servidor Windows,Produccion,Infraestructura,1,2,4,3,2,2,Baja,Completa,Baja
+C01974,SRV-WIN-0010,Servidor Windows,Produccion,Infraestructura,3,3,2,2,3,2,Crítica,Completa,Crítica
+C01976,SRV-WIN-0013,Servidor Windows,Produccion,Infraestructura,2,3,2,2,2,2,Crítica,Observaciones menores,Crítica
+C01977,SRV-WIN-0013,Servidor Windows,Produccion,Infraestructura,2,3,2,2,2,2,Media,Completa,Media
+C01987,SRV-WIN-0013,Servidor Windows,Produccion,Infraestructura,2,3,2,2,2,2,Alta,Observaciones menores,Alta
+C01990,SRV-WIN-0013,Servidor Windows,Produccion,Infraestructura,2,3,2,2,2,2,Media,Insuficiente,Media
+C01994,SRV-WIN-0015,Servidor Windows,Produccion,Infraestructura,2,2,4,3,2,2,Media,Completa,Media
+C01996,SRV-WIN-0015,Servidor Windows,Produccion,Infraestructura,2,2,4,3,2,2,Crítica,Completa,Crítica
+C01997,SRV-WIN-0015,Servidor Windows,Produccion,Infraestructura,2,2,4,3,2,2,Alta,Insuficiente,Alta
+C02003,SRV-WIN-0015,Servidor Windows,Produccion,Infraestructura,2,2,4,3,2,2,Baja,Completa,Baja
+C02005,SRV-WIN-0015,Servidor Windows,Produccion,Infraestructura,2,2,4,3,2,2,Alta,Completa,Alta
+C02008,SRV-WIN-0016,Servidor Windows,Produccion,Infraestructura,2,2,3,3,2,1,Media,Observaciones menores,Media
+C02010,SRV-WIN-0016,Servidor Windows,Produccion,Infraestructura,2,2,3,3,2,1,Media,Completa,Media
+C02012,SRV-WIN-0016,Servidor Windows,Produccion,Infraestructura,2,2,3,3,2,1,Crítica,Completa,Crítica
+C02013,SRV-WIN-0016,Servidor Windows,Produccion,Infraestructura,2,2,3,3,2,1,Alta,Insuficiente,Alta
+C02014,SRV-WIN-0016,Servidor Windows,Produccion,Infraestructura,2,2,3,3,2,1,Baja,Insuficiente,Baja
+C02019,SRV-WIN-0016,Servidor Windows,Produccion,Infraestructura,2,2,3,3,2,1,Baja,Completa,Baja
+C02024,SRV-WIN-0018,Servidor Windows,Produccion,Infraestructura,2,2,2,1,2,2,Media,Observaciones menores,Media
+C02026,SRV-WIN-0018,Servidor Windows,Produccion,Infraestructura,2,2,2,1,2,2,Media,Completa,Media
+C02029,SRV-WIN-0018,Servidor Windows,Produccion,Infraestructura,2,2,2,1,2,2,Alta,Insuficiente,Alta
+C02031,SRV-WIN-0018,Servidor Windows,Produccion,Infraestructura,2,2,2,1,2,2,Crítica,No válida / inexistente,Crítica
+C02032,SRV-WIN-0018,Servidor Windows,Produccion,Infraestructura,2,2,2,1,2,2,Baja,Observaciones menores,Baja
+C02033,SRV-WIN-0018,Servidor Windows,Produccion,Infraestructura,2,2,2,1,2,2,Crítica,Insuficiente,Crítica
+C02034,SRV-WIN-0018,Servidor Windows,Produccion,Infraestructura,2,2,2,1,2,2,Baja,No válida / inexistente,Baja
+C02037,SRV-WIN-0018,Servidor Windows,Produccion,Infraestructura,2,2,2,1,2,2,Alta,Completa,Alta
+C02039,SRV-WIN-0018,Servidor Windows,Produccion,Infraestructura,2,2,2,1,2,2,Media,Insuficiente,Media
+C02052,SRV-WIN-0032,Servidor Windows,Produccion,Infraestructura,2,3,4,4,3,3,Media,No válida / inexistente,Alta
+C02056,SRV-WIN-0032,Servidor Windows,Produccion,Infraestructura,2,3,4,4,3,3,Crítica,No válida / inexistente,Crítica
+C02064,SRV-WIN-0032,Servidor Windows,Produccion,Infraestructura,2,3,4,4,3,3,Media,Insuficiente,Media
+C02067,SRV-WIN-0036,Servidor Windows,Produccion,Infraestructura,3,2,4,3,1,2,Alta,Completa,Alta
+C02069,SRV-WIN-0036,Servidor Windows,Produccion,Infraestructura,3,2,4,3,1,2,Baja,Completa,Baja
+C02074,SRV-WIN-0039,Servidor Windows,Produccion,Infraestructura,2,2,2,2,2,2,Media,Observaciones menores,Media
+C02075,SRV-WIN-0039,Servidor Windows,Produccion,Infraestructura,2,2,2,2,2,2,Crítica,Observaciones menores,Crítica
+C02076,SRV-WIN-0039,Servidor Windows,Produccion,Infraestructura,2,2,2,2,2,2,Media,Completa,Media
+C02078,SRV-WIN-0039,Servidor Windows,Produccion,Infraestructura,2,2,2,2,2,2,Crítica,Completa,Crítica
+C02080,SRV-WIN-0039,Servidor Windows,Produccion,Infraestructura,2,2,2,2,2,2,Baja,Insuficiente,Baja
+C02083,SRV-WIN-0039,Servidor Windows,Produccion,Infraestructura,2,2,2,2,2,2,Crítica,Insuficiente,Crítica
+C02085,SRV-WIN-0039,Servidor Windows,Produccion,Infraestructura,2,2,2,2,2,2,Baja,Completa,Baja
+C02087,SRV-WIN-0039,Servidor Windows,Produccion,Infraestructura,2,2,2,2,2,2,Alta,Completa,Alta
+C02090,SRV-WIN-0040,Servidor Windows,Produccion,Infraestructura,1,2,3,2,1,2,Media,Observaciones menores,Media
+C02092,SRV-WIN-0040,Servidor Windows,Produccion,Infraestructura,1,2,3,2,1,2,Media,Completa,Media
+C02097,SRV-WIN-0040,Servidor Windows,Produccion,Infraestructura,1,2,3,2,1,2,Crítica,No válida / inexistente,Crítica
+C02100,SRV-WIN-0040,Servidor Windows,Produccion,Infraestructura,1,2,3,2,1,2,Baja,No válida / inexistente,Baja
+C02102,SRV-WIN-0040,Servidor Windows,Produccion,Infraestructura,1,2,3,2,1,2,Alta,Observaciones menores,Alta
+C02103,SRV-WIN-0040,Servidor Windows,Produccion,Infraestructura,1,2,3,2,1,2,Alta,Completa,Alta
+C02105,SRV-WIN-0040,Servidor Windows,Produccion,Infraestructura,1,2,3,2,1,2,Media,Insuficiente,Media
+C02110,SRV-WIN-0047,Servidor Windows,Produccion,Infraestructura,1,3,2,2,3,2,Media,Observaciones menores,Media
+C02111,SRV-WIN-0047,Servidor Windows,Produccion,Infraestructura,1,3,2,2,3,2,Crítica,Observaciones menores,Crítica
+C02112,SRV-WIN-0047,Servidor Windows,Produccion,Infraestructura,1,3,2,2,3,2,Media,Completa,Media
+C02114,SRV-WIN-0047,Servidor Windows,Produccion,Infraestructura,1,3,2,2,3,2,Crítica,Completa,Crítica
+C02126,SRV-WIN-0051,Servidor Windows,Produccion,Infraestructura,1,3,2,2,3,3,Media,Observaciones menores,Media
+C02128,SRV-WIN-0051,Servidor Windows,Produccion,Infraestructura,1,3,2,2,3,3,Media,Completa,Media
+C02130,SRV-WIN-0051,Servidor Windows,Produccion,Infraestructura,1,3,2,2,3,3,Crítica,Completa,Crítica
+C02135,SRV-WIN-0051,Servidor Windows,Produccion,Infraestructura,1,3,2,2,3,3,Crítica,Insuficiente,Crítica
+C02138,SRV-WIN-0051,Servidor Windows,Produccion,Infraestructura,1,3,2,2,3,3,Alta,Observaciones menores,Alta
+C02142,SRV-WIN-0052,Servidor Windows,Produccion,Infraestructura,3,3,2,2,2,3,Crítica,Observaciones menores,Crítica

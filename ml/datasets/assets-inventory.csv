@@ -1,0 +1,1505 @@
+tenant,asset_code,asset_type,environment,owner_area,exposure_level,business_criticality,data_sensitivity,confidentiality,integrity,availability,context_score,context_level
+banco-de-prueba,DB-MSSQL-001,Base de datos SQL Server,Produccion,Core Bancario,1,4,5,5,5,4,68.21,medium
+banco-de-prueba,DB-MSSQL-002,Base de datos SQL Server,Produccion,Bases de Datos,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,DB-MSSQL-003,Base de datos SQL Server,Produccion,Medios de Pago,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-MSSQL-004,Base de datos SQL Server,Produccion,Bases de Datos,3,4,4,5,5,4,75.90,high
+banco-de-prueba,DB-MSSQL-005,Base de datos SQL Server,Produccion,Canales Digitales,1,5,5,5,5,5,75.38,high
+banco-de-prueba,DB-MSSQL-006,Base de datos SQL Server,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-MSSQL-007,Base de datos SQL Server,Produccion,Canales Digitales,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,DB-MSSQL-008,Base de datos SQL Server,Produccion,Medios de Pago,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-MSSQL-009,Base de datos SQL Server,Produccion,Bases de Datos,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-MSSQL-010,Base de datos SQL Server,Produccion,Canales Digitales,1,5,4,5,5,5,70.77,medium
+banco-de-prueba,DB-MSSQL-011,Base de datos SQL Server,Produccion,Bases de Datos,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-MSSQL-012,Base de datos SQL Server,Produccion,Bases de Datos,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-MSSQL-013,Base de datos SQL Server,Produccion,Bases de Datos,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-MSSQL-014,Base de datos SQL Server,Produccion,Canales Digitales,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-MSSQL-015,Base de datos SQL Server,Produccion,Bases de Datos,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-MSSQL-016,Base de datos SQL Server,Produccion,Bases de Datos,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-MSSQL-017,Base de datos SQL Server,Produccion,Canales Digitales,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-MSSQL-018,Base de datos SQL Server,Produccion,Core Bancario,2,5,4,5,5,5,76.92,high
+banco-de-prueba,DB-MSSQL-019,Base de datos SQL Server,Produccion,Bases de Datos,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-MSSQL-020,Base de datos SQL Server,Produccion,Bases de Datos,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-MSSQL-021,Base de datos SQL Server,Produccion,Bases de Datos,1,5,5,5,5,5,75.38,high
+banco-de-prueba,DB-MSSQL-022,Base de datos SQL Server,Produccion,Bases de Datos,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,DB-MSSQL-023,Base de datos SQL Server,Produccion,Datos y Analitica,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,DB-MSSQL-024,Base de datos SQL Server,Produccion,Medios de Pago,2,5,4,5,5,5,76.92,high
+banco-de-prueba,DB-MSSQL-025,Base de datos SQL Server,Produccion,Bases de Datos,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,DB-MSSQL-026,Base de datos SQL Server,Produccion,Medios de Pago,3,4,5,5,5,4,80.51,high
+banco-de-prueba,DB-MSSQL-027,Base de datos SQL Server,Produccion,Bases de Datos,3,4,4,5,5,4,75.90,high
+banco-de-prueba,DB-MSSQL-028,Base de datos SQL Server,Produccion,Bases de Datos,1,5,4,5,5,5,70.77,medium
+banco-de-prueba,DB-MSSQL-029,Base de datos SQL Server,Produccion,Bases de Datos,2,5,4,5,5,5,76.92,high
+banco-de-prueba,DB-MSSQL-030,Base de datos SQL Server,Produccion,Canales Digitales,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-MSSQL-031,Base de datos SQL Server,Produccion,Bases de Datos,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-MSSQL-032,Base de datos SQL Server,Produccion,Bases de Datos,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-MSSQL-033,Base de datos SQL Server,Produccion,Datos y Analitica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-MSSQL-034,Base de datos SQL Server,Produccion,Bases de Datos,3,5,4,5,5,5,83.08,critical
+banco-de-prueba,DB-MSSQL-035,Base de datos SQL Server,Produccion,Canales Digitales,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,DB-MSSQL-036,Base de datos SQL Server,Produccion,Canales Digitales,2,4,4,5,5,4,69.74,medium
+banco-de-prueba,DB-MSSQL-037,Base de datos SQL Server,Produccion,Core Bancario,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-MSSQL-038,Base de datos SQL Server,Produccion,Core Bancario,3,4,5,5,5,4,80.51,high
+banco-de-prueba,DB-MSSQL-039,Base de datos SQL Server,Produccion,Canales Digitales,2,5,4,5,5,5,76.92,high
+banco-de-prueba,DB-MSSQL-040,Base de datos SQL Server,Produccion,Datos y Analitica,1,5,5,5,5,5,75.38,high
+banco-de-prueba,DB-ORA-001,Base de datos Oracle,Produccion,Medios de Pago,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-002,Base de datos Oracle,Produccion,Bases de Datos,2,4,4,5,5,4,69.74,medium
+banco-de-prueba,DB-ORA-003,Base de datos Oracle,Produccion,Core Bancario,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-ORA-004,Base de datos Oracle,Produccion,Canales Digitales,1,5,5,5,5,5,75.38,high
+banco-de-prueba,DB-ORA-005,Base de datos Oracle,Produccion,Bases de Datos,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-006,Base de datos Oracle,Produccion,Canales Digitales,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-007,Base de datos Oracle,Produccion,Bases de Datos,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,DB-ORA-008,Base de datos Oracle,Produccion,Bases de Datos,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-009,Base de datos Oracle,Produccion,Core Bancario,1,4,5,5,5,4,68.21,medium
+banco-de-prueba,DB-ORA-010,Base de datos Oracle,Produccion,Bases de Datos,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-ORA-011,Base de datos Oracle,Produccion,Medios de Pago,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-012,Base de datos Oracle,Produccion,Canales Digitales,1,5,5,5,5,5,75.38,high
+banco-de-prueba,DB-ORA-013,Base de datos Oracle,Produccion,Bases de Datos,1,5,5,5,5,5,75.38,high
+banco-de-prueba,DB-ORA-014,Base de datos Oracle,Produccion,Bases de Datos,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-015,Base de datos Oracle,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-016,Base de datos Oracle,Produccion,Datos y Analitica,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-ORA-017,Base de datos Oracle,Produccion,Bases de Datos,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-018,Base de datos Oracle,Produccion,Bases de Datos,2,5,4,5,5,5,76.92,high
+banco-de-prueba,DB-ORA-019,Base de datos Oracle,Produccion,Bases de Datos,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-ORA-020,Base de datos Oracle,Produccion,Bases de Datos,1,5,5,5,5,5,75.38,high
+banco-de-prueba,DB-ORA-021,Base de datos Oracle,Produccion,Bases de Datos,1,4,5,5,5,4,68.21,medium
+banco-de-prueba,DB-ORA-022,Base de datos Oracle,Produccion,Core Bancario,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,DB-ORA-023,Base de datos Oracle,Produccion,Bases de Datos,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-ORA-024,Base de datos Oracle,Produccion,Core Bancario,3,4,5,5,5,4,80.51,high
+banco-de-prueba,DB-ORA-025,Base de datos Oracle,Produccion,Bases de Datos,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-ORA-026,Base de datos Oracle,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-027,Base de datos Oracle,Produccion,Canales Digitales,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-028,Base de datos Oracle,Produccion,Datos y Analitica,2,4,4,5,5,4,69.74,medium
+banco-de-prueba,DB-ORA-029,Base de datos Oracle,Produccion,Bases de Datos,1,5,5,5,5,5,75.38,high
+banco-de-prueba,DB-ORA-030,Base de datos Oracle,Produccion,Medios de Pago,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-ORA-031,Base de datos Oracle,Produccion,Bases de Datos,1,4,5,5,5,4,68.21,medium
+banco-de-prueba,DB-ORA-032,Base de datos Oracle,Produccion,Medios de Pago,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-033,Base de datos Oracle,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-034,Base de datos Oracle,Produccion,Medios de Pago,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-035,Base de datos Oracle,Produccion,Medios de Pago,1,5,5,5,5,5,75.38,high
+banco-de-prueba,DB-ORA-036,Base de datos Oracle,Produccion,Bases de Datos,1,5,5,5,5,5,75.38,high
+banco-de-prueba,DB-ORA-037,Base de datos Oracle,Produccion,Medios de Pago,2,5,4,5,5,5,76.92,high
+banco-de-prueba,DB-ORA-038,Base de datos Oracle,Produccion,Canales Digitales,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,DB-ORA-039,Base de datos Oracle,Produccion,Datos y Analitica,2,5,4,5,5,5,76.92,high
+banco-de-prueba,DB-ORA-040,Base de datos Oracle,Produccion,Bases de Datos,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-041,Base de datos Oracle,Produccion,Bases de Datos,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-ORA-042,Base de datos Oracle,Produccion,Medios de Pago,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-ORA-043,Base de datos Oracle,Produccion,Core Bancario,1,5,5,5,5,5,75.38,high
+banco-de-prueba,DB-ORA-044,Base de datos Oracle,Produccion,Bases de Datos,1,5,4,5,5,5,70.77,medium
+banco-de-prueba,DB-ORA-045,Base de datos Oracle,Produccion,Bases de Datos,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-046,Base de datos Oracle,Produccion,Datos y Analitica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-047,Base de datos Oracle,Produccion,Core Bancario,1,5,5,5,5,5,75.38,high
+banco-de-prueba,DB-ORA-048,Base de datos Oracle,Produccion,Bases de Datos,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-049,Base de datos Oracle,Produccion,Datos y Analitica,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,DB-ORA-050,Base de datos Oracle,Produccion,Medios de Pago,2,5,4,5,5,5,76.92,high
+banco-de-prueba,DB-ORA-051,Base de datos Oracle,Produccion,Medios de Pago,1,5,4,5,5,5,70.77,medium
+banco-de-prueba,DB-ORA-052,Base de datos Oracle,Produccion,Bases de Datos,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-ORA-053,Base de datos Oracle,Produccion,Bases de Datos,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-054,Base de datos Oracle,Produccion,Medios de Pago,1,5,4,5,5,5,70.77,medium
+banco-de-prueba,DB-ORA-055,Base de datos Oracle,Produccion,Datos y Analitica,1,4,4,5,5,4,63.59,low
+banco-de-prueba,DB-ORA-056,Base de datos Oracle,Produccion,Canales Digitales,2,5,5,5,5,5,81.54,high
+banco-de-prueba,DB-ORA-057,Base de datos Oracle,Produccion,Datos y Analitica,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,DB-ORA-058,Base de datos Oracle,Produccion,Core Bancario,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,DB-ORA-059,Base de datos Oracle,Produccion,Datos y Analitica,1,5,4,5,5,5,70.77,medium
+banco-de-prueba,DB-ORA-060,Base de datos Oracle,Produccion,Datos y Analitica,2,4,5,5,5,4,74.36,medium
+banco-de-prueba,NET-FW-001,Firewall,Produccion,Redes y Telecomunicaciones,5,4,4,4,5,5,88.21,critical
+banco-de-prueba,NET-FW-002,Firewall,Produccion,Redes y Telecomunicaciones,5,4,4,4,5,5,88.21,critical
+banco-de-prueba,NET-FW-003,Firewall,Produccion,Redes y Telecomunicaciones,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,NET-FW-004,Firewall,Produccion,Redes y Telecomunicaciones,5,5,5,4,5,5,98.97,critical
+banco-de-prueba,NET-FW-005,Firewall,Produccion,Redes y Telecomunicaciones,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,NET-FW-006,Firewall,Produccion,Redes y Telecomunicaciones,4,4,4,4,5,5,82.05,critical
+banco-de-prueba,NET-FW-007,Firewall,Produccion,Redes y Telecomunicaciones,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,NET-FW-008,Firewall,Produccion,Redes y Telecomunicaciones,5,5,5,4,5,5,98.97,critical
+banco-de-prueba,NET-FW-009,Firewall,Produccion,Redes y Telecomunicaciones,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,NET-FW-010,Firewall,Produccion,Redes y Telecomunicaciones,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,NET-FW-011,Firewall,Produccion,Redes y Telecomunicaciones,5,5,5,4,5,5,98.97,critical
+banco-de-prueba,NET-FW-012,Firewall,Produccion,Redes y Telecomunicaciones,4,4,5,4,5,5,86.67,critical
+banco-de-prueba,NET-FW-013,Firewall,Produccion,Redes y Telecomunicaciones,4,5,5,4,5,5,92.82,critical
+banco-de-prueba,NET-FW-014,Firewall,Produccion,Redes y Telecomunicaciones,5,4,5,4,5,5,92.82,critical
+banco-de-prueba,NET-FW-015,Firewall,Produccion,Redes y Telecomunicaciones,5,5,5,4,5,5,98.97,critical
+banco-de-prueba,NET-FW-016,Firewall,Produccion,Redes y Telecomunicaciones,4,4,4,4,5,5,82.05,critical
+banco-de-prueba,NET-FW-017,Firewall,Produccion,Redes y Telecomunicaciones,4,4,4,4,5,5,82.05,critical
+banco-de-prueba,NET-FW-018,Firewall,Produccion,Redes y Telecomunicaciones,4,5,5,4,5,5,92.82,critical
+banco-de-prueba,NET-FW-019,Firewall,Produccion,Redes y Telecomunicaciones,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,NET-FW-020,Firewall,Produccion,Redes y Telecomunicaciones,4,4,4,4,5,5,82.05,critical
+banco-de-prueba,NET-FW-021,Firewall,Produccion,Redes y Telecomunicaciones,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,NET-FW-022,Firewall,Produccion,Redes y Telecomunicaciones,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,NET-FW-023,Firewall,Produccion,Redes y Telecomunicaciones,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,NET-FW-024,Firewall,Produccion,Redes y Telecomunicaciones,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,NET-FW-025,Firewall,Produccion,Redes y Telecomunicaciones,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,NET-FW-026,Firewall,Produccion,Redes y Telecomunicaciones,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,NET-FW-027,Firewall,Produccion,Redes y Telecomunicaciones,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,NET-FW-028,Firewall,Produccion,Redes y Telecomunicaciones,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,NET-FW-029,Firewall,Produccion,Redes y Telecomunicaciones,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,NET-FW-030,Firewall,Produccion,Redes y Telecomunicaciones,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,NET-IPS-001,IDS/IPS,Produccion,Seguridad Informatica,5,3,3,3,4,4,74.36,medium
+banco-de-prueba,NET-IPS-002,IDS/IPS,Produccion,Seguridad Informatica,5,4,3,3,4,4,80.51,high
+banco-de-prueba,NET-IPS-003,IDS/IPS,Produccion,Seguridad Informatica,4,3,3,3,4,4,68.21,medium
+banco-de-prueba,NET-IPS-004,IDS/IPS,Produccion,Seguridad Informatica,4,3,4,3,4,4,72.82,medium
+banco-de-prueba,NET-IPS-005,IDS/IPS,Produccion,Seguridad Informatica,5,3,4,3,4,4,78.97,high
+banco-de-prueba,NET-RTR-001,Router,Produccion,Redes y Telecomunicaciones,3,4,4,3,4,4,72.82,medium
+banco-de-prueba,NET-RTR-002,Router,Produccion,Redes y Telecomunicaciones,4,3,3,3,4,4,68.21,medium
+banco-de-prueba,NET-RTR-003,Router,Produccion,Redes y Telecomunicaciones,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,NET-RTR-004,Router,Produccion,Redes y Telecomunicaciones,4,3,4,3,4,4,72.82,medium
+banco-de-prueba,NET-RTR-005,Router,Produccion,Redes y Telecomunicaciones,4,3,3,3,4,4,68.21,medium
+banco-de-prueba,NET-RTR-006,Router,Produccion,Redes y Telecomunicaciones,3,3,3,3,4,4,62.05,low
+banco-de-prueba,NET-RTR-007,Router,Produccion,Redes y Telecomunicaciones,3,4,4,3,4,4,72.82,medium
+banco-de-prueba,NET-RTR-008,Router,Produccion,Redes y Telecomunicaciones,4,3,4,3,4,4,72.82,medium
+banco-de-prueba,NET-RTR-009,Router,Produccion,Redes y Telecomunicaciones,3,3,4,3,4,4,66.67,low
+banco-de-prueba,NET-RTR-010,Router,Produccion,Redes y Telecomunicaciones,4,3,3,3,4,4,68.21,medium
+banco-de-prueba,NET-RTR-011,Router,Produccion,Redes y Telecomunicaciones,4,4,4,3,4,4,78.97,high
+banco-de-prueba,NET-RTR-012,Router,Produccion,Redes y Telecomunicaciones,4,3,3,3,4,4,68.21,medium
+banco-de-prueba,NET-RTR-013,Router,Produccion,Redes y Telecomunicaciones,4,3,4,3,4,4,72.82,medium
+banco-de-prueba,NET-RTR-014,Router,Produccion,Redes y Telecomunicaciones,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,NET-RTR-015,Router,Produccion,Redes y Telecomunicaciones,3,3,3,3,4,4,62.05,low
+banco-de-prueba,NET-RTR-016,Router,Produccion,Redes y Telecomunicaciones,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,NET-RTR-017,Router,Produccion,Redes y Telecomunicaciones,3,3,3,3,4,4,62.05,low
+banco-de-prueba,NET-RTR-018,Router,Produccion,Redes y Telecomunicaciones,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,NET-RTR-019,Router,Produccion,Redes y Telecomunicaciones,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,NET-RTR-020,Router,Produccion,Redes y Telecomunicaciones,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,NET-RTR-021,Router,Produccion,Redes y Telecomunicaciones,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,NET-RTR-022,Router,Produccion,Redes y Telecomunicaciones,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,NET-RTR-023,Router,Produccion,Redes y Telecomunicaciones,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,NET-RTR-024,Router,Produccion,Redes y Telecomunicaciones,4,3,4,3,4,4,72.82,medium
+banco-de-prueba,NET-RTR-025,Router,Produccion,Redes y Telecomunicaciones,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,NET-SDWAN-001,Dispositivo SD-WAN,Produccion,Redes y Telecomunicaciones,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,NET-SDWAN-002,Dispositivo SD-WAN,Produccion,Redes y Telecomunicaciones,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,NET-SDWAN-003,Dispositivo SD-WAN,Produccion,Redes y Telecomunicaciones,4,3,4,3,4,4,72.82,medium
+banco-de-prueba,NET-SDWAN-004,Dispositivo SD-WAN,Produccion,Redes y Telecomunicaciones,4,4,4,3,4,4,78.97,high
+banco-de-prueba,NET-SDWAN-005,Dispositivo SD-WAN,Produccion,Redes y Telecomunicaciones,4,3,3,3,4,4,68.21,medium
+banco-de-prueba,NET-SW-001,Switch,Produccion,Redes y Telecomunicaciones,1,3,3,3,4,4,49.74,low
+banco-de-prueba,NET-SW-002,Switch,Produccion,Redes y Telecomunicaciones,2,3,3,3,4,4,55.90,low
+banco-de-prueba,NET-SW-003,Switch,Produccion,Redes y Telecomunicaciones,2,4,3,3,4,4,62.05,low
+banco-de-prueba,NET-SW-004,Switch,Produccion,Redes y Telecomunicaciones,1,3,3,3,4,4,49.74,low
+banco-de-prueba,NET-SW-005,Switch,Produccion,Redes y Telecomunicaciones,1,4,3,3,4,4,55.90,low
+banco-de-prueba,NET-SW-006,Switch,Produccion,Redes y Telecomunicaciones,1,4,4,3,4,4,60.51,low
+banco-de-prueba,NET-SW-007,Switch,Produccion,Redes y Telecomunicaciones,2,4,4,3,4,4,66.67,low
+banco-de-prueba,NET-SW-008,Switch,Produccion,Redes y Telecomunicaciones,2,4,3,3,4,4,62.05,low
+banco-de-prueba,NET-SW-009,Switch,Produccion,Redes y Telecomunicaciones,1,4,4,3,4,4,60.51,low
+banco-de-prueba,NET-SW-010,Switch,Produccion,Redes y Telecomunicaciones,2,4,3,3,4,4,62.05,low
+banco-de-prueba,NET-SW-011,Switch,Produccion,Redes y Telecomunicaciones,2,3,3,3,4,4,55.90,low
+banco-de-prueba,NET-SW-012,Switch,Produccion,Redes y Telecomunicaciones,2,4,4,3,4,4,66.67,low
+banco-de-prueba,NET-SW-013,Switch,Produccion,Redes y Telecomunicaciones,2,3,3,3,4,4,55.90,low
+banco-de-prueba,NET-SW-014,Switch,Produccion,Redes y Telecomunicaciones,2,4,3,3,4,4,62.05,low
+banco-de-prueba,NET-SW-015,Switch,Produccion,Redes y Telecomunicaciones,2,3,3,3,4,4,55.90,low
+banco-de-prueba,NET-SW-016,Switch,Produccion,Redes y Telecomunicaciones,2,3,3,3,4,4,55.90,low
+banco-de-prueba,NET-SW-017,Switch,Produccion,Redes y Telecomunicaciones,2,3,3,3,4,4,55.90,low
+banco-de-prueba,NET-SW-018,Switch,Produccion,Redes y Telecomunicaciones,1,4,3,3,4,4,55.90,low
+banco-de-prueba,NET-SW-019,Switch,Produccion,Redes y Telecomunicaciones,2,4,3,3,4,4,62.05,low
+banco-de-prueba,NET-SW-020,Switch,Produccion,Redes y Telecomunicaciones,1,4,3,3,4,4,55.90,low
+banco-de-prueba,NET-SW-021,Switch,Produccion,Redes y Telecomunicaciones,1,4,3,3,4,4,55.90,low
+banco-de-prueba,NET-SW-022,Switch,Produccion,Redes y Telecomunicaciones,1,4,4,3,4,4,60.51,low
+banco-de-prueba,NET-SW-023,Switch,Produccion,Redes y Telecomunicaciones,2,4,4,3,4,4,66.67,low
+banco-de-prueba,NET-SW-024,Switch,Produccion,Redes y Telecomunicaciones,1,3,3,3,4,4,49.74,low
+banco-de-prueba,NET-SW-025,Switch,Produccion,Redes y Telecomunicaciones,1,3,3,3,4,4,49.74,low
+banco-de-prueba,NET-SW-026,Switch,Produccion,Redes y Telecomunicaciones,2,4,3,3,4,4,62.05,low
+banco-de-prueba,NET-SW-027,Switch,Produccion,Redes y Telecomunicaciones,1,4,4,3,4,4,60.51,low
+banco-de-prueba,NET-SW-028,Switch,Produccion,Redes y Telecomunicaciones,2,3,4,3,4,4,60.51,low
+banco-de-prueba,NET-SW-029,Switch,Produccion,Redes y Telecomunicaciones,2,4,3,3,4,4,62.05,low
+banco-de-prueba,NET-SW-030,Switch,Produccion,Redes y Telecomunicaciones,2,4,3,3,4,4,62.05,low
+banco-de-prueba,NET-VPN-001,Concentrador VPN,Produccion,Redes y Telecomunicaciones,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,NET-VPN-002,Concentrador VPN,Produccion,Redes y Telecomunicaciones,4,5,5,4,5,5,92.82,critical
+banco-de-prueba,NET-VPN-003,Concentrador VPN,Produccion,Redes y Telecomunicaciones,5,4,5,4,5,5,92.82,critical
+banco-de-prueba,NET-VPN-004,Concentrador VPN,Produccion,Redes y Telecomunicaciones,5,4,5,4,5,5,92.82,critical
+banco-de-prueba,NET-VPN-005,Concentrador VPN,Produccion,Redes y Telecomunicaciones,5,4,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-AD-001,Directorio corporativo,Produccion,Infraestructura,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-AD-002,Directorio corporativo,Produccion,Infraestructura,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,PLT-AD-003,Directorio corporativo,Produccion,Infraestructura,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-AD-004,Directorio corporativo,Produccion,Infraestructura,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-AD-005,Directorio corporativo,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-AD-006,Directorio corporativo,Produccion,Infraestructura,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,PLT-AD-007,Directorio corporativo,Produccion,Infraestructura,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,PLT-AD-008,Directorio corporativo,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-AD-009,Directorio corporativo,Produccion,Infraestructura,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-AD-010,Directorio corporativo,Produccion,Infraestructura,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-AD-011,Directorio corporativo,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-AD-012,Directorio corporativo,Produccion,Infraestructura,3,4,5,5,4,4,79.49,high
+banco-de-prueba,PLT-AD-013,Directorio corporativo,Produccion,Infraestructura,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,PLT-AD-014,Directorio corporativo,Produccion,Infraestructura,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-AD-015,Directorio corporativo,Produccion,Infraestructura,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-API-001,API Gateway,Produccion,Plataformas y Middleware,5,4,4,4,4,4,86.15,critical
+banco-de-prueba,PLT-API-002,API Gateway,Produccion,Plataformas y Middleware,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,PLT-API-003,API Gateway,Produccion,Plataformas y Middleware,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,PLT-API-004,API Gateway,Produccion,Plataformas y Middleware,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-API-005,API Gateway,Produccion,Plataformas y Middleware,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-API-006,API Gateway,Produccion,Plataformas y Middleware,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,PLT-API-007,API Gateway,Produccion,Plataformas y Middleware,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,PLT-API-008,API Gateway,Produccion,Plataformas y Middleware,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,PLT-API-009,API Gateway,Produccion,Plataformas y Middleware,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-API-010,API Gateway,Produccion,Plataformas y Middleware,5,4,4,4,4,4,86.15,critical
+banco-de-prueba,PLT-API-011,API Gateway,Produccion,Plataformas y Middleware,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-API-012,API Gateway,Produccion,Plataformas y Middleware,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,PLT-API-013,API Gateway,Produccion,Plataformas y Middleware,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,PLT-API-014,API Gateway,Produccion,Plataformas y Middleware,5,4,4,4,4,4,86.15,critical
+banco-de-prueba,PLT-API-015,API Gateway,Produccion,Plataformas y Middleware,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-API-016,API Gateway,Produccion,Plataformas y Middleware,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,PLT-API-017,API Gateway,Produccion,Plataformas y Middleware,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,PLT-API-018,API Gateway,Produccion,Plataformas y Middleware,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-API-019,API Gateway,Produccion,Plataformas y Middleware,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,PLT-API-020,API Gateway,Produccion,Plataformas y Middleware,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-API-021,API Gateway,Produccion,Plataformas y Middleware,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-API-022,API Gateway,Produccion,Plataformas y Middleware,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,PLT-API-023,API Gateway,Produccion,Plataformas y Middleware,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,PLT-API-024,API Gateway,Produccion,Plataformas y Middleware,5,4,4,4,4,4,86.15,critical
+banco-de-prueba,PLT-API-025,API Gateway,Produccion,Plataformas y Middleware,5,4,4,4,4,4,86.15,critical
+banco-de-prueba,PLT-API-026,API Gateway,Produccion,Plataformas y Middleware,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,PLT-API-027,API Gateway,Produccion,Plataformas y Middleware,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,PLT-API-028,API Gateway,Produccion,Plataformas y Middleware,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-API-029,API Gateway,Produccion,Plataformas y Middleware,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-API-030,API Gateway,Produccion,Plataformas y Middleware,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-BKP-001,Appliance de backup,Produccion,Infraestructura,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-BKP-002,Appliance de backup,Produccion,Infraestructura,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-BKP-003,Appliance de backup,Produccion,Infraestructura,1,5,4,4,5,5,69.74,medium
+banco-de-prueba,PLT-BKP-004,Appliance de backup,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-BKP-005,Appliance de backup,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-BKP-006,Appliance de backup,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-BKP-007,Appliance de backup,Produccion,Infraestructura,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,PLT-BKP-008,Appliance de backup,Produccion,Infraestructura,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,PLT-BKP-009,Appliance de backup,Produccion,Infraestructura,1,5,4,4,5,5,69.74,medium
+banco-de-prueba,PLT-BKP-010,Appliance de backup,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-BKP-011,Appliance de backup,Produccion,Infraestructura,1,5,4,4,5,5,69.74,medium
+banco-de-prueba,PLT-BKP-012,Appliance de backup,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-BKP-013,Appliance de backup,Produccion,Infraestructura,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-BKP-014,Appliance de backup,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-BKP-015,Appliance de backup,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-BKP-016,Appliance de backup,Produccion,Infraestructura,1,4,4,4,4,4,61.54,low
+banco-de-prueba,PLT-BKP-017,Appliance de backup,Produccion,Infraestructura,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-BKP-018,Appliance de backup,Produccion,Infraestructura,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-BKP-019,Appliance de backup,Produccion,Infraestructura,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-BKP-020,Appliance de backup,Produccion,Infraestructura,1,4,4,4,4,4,61.54,low
+banco-de-prueba,PLT-BKP-021,Appliance de backup,Produccion,Infraestructura,1,4,4,4,4,4,61.54,low
+banco-de-prueba,PLT-BKP-022,Appliance de backup,Produccion,Infraestructura,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-BKP-023,Appliance de backup,Produccion,Infraestructura,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-BKP-024,Appliance de backup,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-BKP-025,Appliance de backup,Produccion,Infraestructura,1,5,4,4,5,5,69.74,medium
+banco-de-prueba,PLT-BKP-026,Appliance de backup,Produccion,Infraestructura,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-BKP-027,Appliance de backup,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-BKP-028,Appliance de backup,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-BKP-029,Appliance de backup,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-BKP-030,Appliance de backup,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-DNS-001,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,3,5,3,4,5,5,77.44,high
+banco-de-prueba,PLT-DNS-002,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,3,5,3,4,5,5,77.44,high
+banco-de-prueba,PLT-DNS-003,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,4,5,2,4,5,5,78.97,high
+banco-de-prueba,PLT-DNS-004,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,3,4,2,3,4,4,63.59,low
+banco-de-prueba,PLT-DNS-005,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,4,5,2,4,5,5,78.97,high
+banco-de-prueba,PLT-DNS-006,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,3,4,2,3,4,4,63.59,low
+banco-de-prueba,PLT-DNS-007,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,2,5,2,4,5,5,66.67,low
+banco-de-prueba,PLT-DNS-008,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-DNS-009,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,4,5,2,4,5,5,78.97,high
+banco-de-prueba,PLT-DNS-010,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,2,5,3,4,5,5,71.28,medium
+banco-de-prueba,PLT-DNS-011,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,2,5,2,4,5,5,66.67,low
+banco-de-prueba,PLT-DNS-012,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,2,5,2,4,5,5,66.67,low
+banco-de-prueba,PLT-DNS-013,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,3,5,2,4,5,5,72.82,medium
+banco-de-prueba,PLT-DNS-014,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,2,4,3,3,4,4,62.05,low
+banco-de-prueba,PLT-DNS-015,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,3,5,3,4,5,5,77.44,high
+banco-de-prueba,PLT-DNS-016,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,3,5,2,4,5,5,72.82,medium
+banco-de-prueba,PLT-DNS-017,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,PLT-DNS-018,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-DNS-019,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,3,5,3,4,5,5,77.44,high
+banco-de-prueba,PLT-DNS-020,DNS/DHCP/IPAM,Produccion,Redes y Telecomunicaciones,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-ESB-001,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,PLT-ESB-002,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,3,4,5,5,77.44,high
+banco-de-prueba,PLT-ESB-003,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,3,4,5,5,77.44,high
+banco-de-prueba,PLT-ESB-004,Bus de servicios / ESB,Produccion,Plataformas y Middleware,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-ESB-005,Bus de servicios / ESB,Produccion,Plataformas y Middleware,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-ESB-006,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-ESB-007,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,PLT-ESB-008,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-ESB-009,Bus de servicios / ESB,Produccion,Plataformas y Middleware,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-ESB-010,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-ESB-011,Bus de servicios / ESB,Produccion,Plataformas y Middleware,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-ESB-012,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-ESB-013,Bus de servicios / ESB,Produccion,Plataformas y Middleware,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-ESB-014,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-ESB-015,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-ESB-016,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,3,4,5,5,77.44,high
+banco-de-prueba,PLT-ESB-017,Bus de servicios / ESB,Produccion,Plataformas y Middleware,2,5,3,4,5,5,71.28,medium
+banco-de-prueba,PLT-ESB-018,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,PLT-ESB-019,Bus de servicios / ESB,Produccion,Plataformas y Middleware,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-ESB-020,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-ESB-021,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,3,4,5,5,77.44,high
+banco-de-prueba,PLT-ESB-022,Bus de servicios / ESB,Produccion,Plataformas y Middleware,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,PLT-ESB-023,Bus de servicios / ESB,Produccion,Plataformas y Middleware,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-ESB-024,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-ESB-025,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-ESB-026,Bus de servicios / ESB,Produccion,Plataformas y Middleware,2,4,3,3,4,4,62.05,low
+banco-de-prueba,PLT-ESB-027,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-ESB-028,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-ESB-029,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,PLT-ESB-030,Bus de servicios / ESB,Produccion,Plataformas y Middleware,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,PLT-ESB-031,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,3,4,5,5,77.44,high
+banco-de-prueba,PLT-ESB-032,Bus de servicios / ESB,Produccion,Plataformas y Middleware,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-ESB-033,Bus de servicios / ESB,Produccion,Plataformas y Middleware,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-ESB-034,Bus de servicios / ESB,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-ESB-035,Bus de servicios / ESB,Produccion,Plataformas y Middleware,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-HSM-001,HSM,Produccion,Seguridad Informatica,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-HSM-002,HSM,Produccion,Seguridad Informatica,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-HSM-003,HSM,Produccion,Seguridad Informatica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-HSM-004,HSM,Produccion,Seguridad Informatica,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-HSM-005,HSM,Produccion,Seguridad Informatica,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-HSM-006,HSM,Produccion,Seguridad Informatica,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-HSM-007,HSM,Produccion,Seguridad Informatica,1,5,4,4,5,5,69.74,medium
+banco-de-prueba,PLT-HSM-008,HSM,Produccion,Seguridad Informatica,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-HSM-009,HSM,Produccion,Seguridad Informatica,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-HSM-010,HSM,Produccion,Seguridad Informatica,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-HSM-011,HSM,Produccion,Seguridad Informatica,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,PLT-HSM-012,HSM,Produccion,Seguridad Informatica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-HSM-013,HSM,Produccion,Seguridad Informatica,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,PLT-HSM-014,HSM,Produccion,Seguridad Informatica,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-HSM-015,HSM,Produccion,Seguridad Informatica,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-HSM-016,HSM,Produccion,Seguridad Informatica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-HSM-017,HSM,Produccion,Seguridad Informatica,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-HSM-018,HSM,Produccion,Seguridad Informatica,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-HSM-019,HSM,Produccion,Seguridad Informatica,1,5,4,4,5,5,69.74,medium
+banco-de-prueba,PLT-HSM-020,HSM,Produccion,Seguridad Informatica,1,5,4,4,5,5,69.74,medium
+banco-de-prueba,PLT-HSM-021,HSM,Produccion,Seguridad Informatica,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-HSM-022,HSM,Produccion,Seguridad Informatica,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-HSM-023,HSM,Produccion,Seguridad Informatica,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-HSM-024,HSM,Produccion,Seguridad Informatica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-HSM-025,HSM,Produccion,Seguridad Informatica,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-HSM-026,HSM,Produccion,Seguridad Informatica,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-HSM-027,HSM,Produccion,Seguridad Informatica,1,5,4,4,5,5,69.74,medium
+banco-de-prueba,PLT-HSM-028,HSM,Produccion,Seguridad Informatica,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,PLT-HSM-029,HSM,Produccion,Seguridad Informatica,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-HSM-030,HSM,Produccion,Seguridad Informatica,1,5,4,4,5,5,69.74,medium
+banco-de-prueba,PLT-IAM-001,Plataforma IAM,Produccion,Seguridad Informatica,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,PLT-IAM-002,Plataforma IAM,Produccion,Seguridad Informatica,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-IAM-003,Plataforma IAM,Produccion,Seguridad Informatica,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,PLT-IAM-004,Plataforma IAM,Produccion,Seguridad Informatica,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,PLT-IAM-005,Plataforma IAM,Produccion,Seguridad Informatica,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-IAM-006,Plataforma IAM,Produccion,Seguridad Informatica,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,PLT-IAM-007,Plataforma IAM,Produccion,Seguridad Informatica,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-IAM-008,Plataforma IAM,Produccion,Seguridad Informatica,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,PLT-IAM-009,Plataforma IAM,Produccion,Seguridad Informatica,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,PLT-IAM-010,Plataforma IAM,Produccion,Seguridad Informatica,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-IAM-011,Plataforma IAM,Produccion,Seguridad Informatica,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-IAM-012,Plataforma IAM,Produccion,Seguridad Informatica,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,PLT-IAM-013,Plataforma IAM,Produccion,Seguridad Informatica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-IAM-014,Plataforma IAM,Produccion,Seguridad Informatica,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,PLT-IAM-015,Plataforma IAM,Produccion,Seguridad Informatica,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-IAM-016,Plataforma IAM,Produccion,Seguridad Informatica,3,4,5,5,4,4,79.49,high
+banco-de-prueba,PLT-IAM-017,Plataforma IAM,Produccion,Seguridad Informatica,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,PLT-IAM-018,Plataforma IAM,Produccion,Seguridad Informatica,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,PLT-IAM-019,Plataforma IAM,Produccion,Seguridad Informatica,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,PLT-IAM-020,Plataforma IAM,Produccion,Seguridad Informatica,4,4,5,5,4,4,85.64,critical
+banco-de-prueba,PLT-K8S-001,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,PLT-K8S-002,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-K8S-003,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,4,4,4,4,4,80.00,high
+banco-de-prueba,PLT-K8S-004,Cluster Kubernetes,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-K8S-005,Cluster Kubernetes,Produccion,Plataformas y Middleware,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,PLT-K8S-006,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,PLT-K8S-007,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-K8S-008,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,4,4,4,4,4,80.00,high
+banco-de-prueba,PLT-K8S-009,Cluster Kubernetes,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,PLT-K8S-010,Cluster Kubernetes,Produccion,Plataformas y Middleware,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-K8S-011,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-K8S-012,Cluster Kubernetes,Produccion,Plataformas y Middleware,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-K8S-013,Cluster Kubernetes,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-K8S-014,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-K8S-015,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,4,4,4,4,4,80.00,high
+banco-de-prueba,PLT-K8S-016,Cluster Kubernetes,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-K8S-017,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-K8S-018,Cluster Kubernetes,Produccion,Plataformas y Middleware,5,4,4,4,4,4,86.15,critical
+banco-de-prueba,PLT-K8S-019,Cluster Kubernetes,Produccion,Plataformas y Middleware,5,5,4,4,5,5,94.36,critical
+banco-de-prueba,PLT-K8S-020,Cluster Kubernetes,Produccion,Plataformas y Middleware,3,5,3,4,5,5,77.44,high
+banco-de-prueba,PLT-K8S-021,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-K8S-022,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-K8S-023,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,4,4,4,4,4,80.00,high
+banco-de-prueba,PLT-K8S-024,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-K8S-025,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,4,4,4,4,4,80.00,high
+banco-de-prueba,PLT-K8S-026,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-K8S-027,Cluster Kubernetes,Produccion,Plataformas y Middleware,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,PLT-K8S-028,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-K8S-029,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-K8S-030,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,PLT-K8S-031,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,PLT-K8S-032,Cluster Kubernetes,Produccion,Plataformas y Middleware,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-K8S-033,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-K8S-034,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-K8S-035,Cluster Kubernetes,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-K8S-036,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-K8S-037,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-K8S-038,Cluster Kubernetes,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,PLT-K8S-039,Cluster Kubernetes,Produccion,Plataformas y Middleware,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,PLT-K8S-040,Cluster Kubernetes,Produccion,Plataformas y Middleware,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-LB-001,Balanceador de carga,Produccion,Redes y Telecomunicaciones,4,4,2,3,4,4,69.74,medium
+banco-de-prueba,PLT-LB-002,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-003,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-004,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-LB-005,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-006,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,2,4,5,5,85.13,critical
+banco-de-prueba,PLT-LB-007,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-LB-008,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-009,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,2,4,5,5,85.13,critical
+banco-de-prueba,PLT-LB-010,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-011,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,2,3,4,4,75.90,high
+banco-de-prueba,PLT-LB-012,Balanceador de carga,Produccion,Redes y Telecomunicaciones,4,5,2,4,5,5,78.97,high
+banco-de-prueba,PLT-LB-013,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-LB-014,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-015,Balanceador de carga,Produccion,Redes y Telecomunicaciones,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,PLT-LB-016,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,2,4,5,5,85.13,critical
+banco-de-prueba,PLT-LB-017,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-018,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-019,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-020,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,2,3,4,4,75.90,high
+banco-de-prueba,PLT-LB-021,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-022,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,2,3,4,4,75.90,high
+banco-de-prueba,PLT-LB-023,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-024,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,2,3,4,4,75.90,high
+banco-de-prueba,PLT-LB-025,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-LB-026,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-027,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-028,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,2,3,4,4,75.90,high
+banco-de-prueba,PLT-LB-029,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-030,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,2,3,4,4,75.90,high
+banco-de-prueba,PLT-LB-031,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-032,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,2,4,5,5,85.13,critical
+banco-de-prueba,PLT-LB-033,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-034,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-LB-035,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,2,3,4,4,75.90,high
+banco-de-prueba,PLT-LB-036,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-LB-037,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-LB-038,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-LB-039,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,2,4,5,5,85.13,critical
+banco-de-prueba,PLT-LB-040,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-041,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-042,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,4,2,3,4,4,75.90,high
+banco-de-prueba,PLT-LB-043,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-LB-044,Balanceador de carga,Produccion,Redes y Telecomunicaciones,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-LB-045,Balanceador de carga,Produccion,Redes y Telecomunicaciones,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-MFT-001,Plataforma MFT/SFTP,Produccion,Operaciones TI,4,5,5,5,5,5,93.85,critical
+banco-de-prueba,PLT-MFT-002,Plataforma MFT/SFTP,Produccion,Operaciones TI,4,4,5,5,4,4,85.64,critical
+banco-de-prueba,PLT-MFT-003,Plataforma MFT/SFTP,Produccion,Operaciones TI,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,PLT-MFT-004,Plataforma MFT/SFTP,Produccion,Operaciones TI,4,4,5,5,4,4,85.64,critical
+banco-de-prueba,PLT-MFT-005,Plataforma MFT/SFTP,Produccion,Operaciones TI,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-MFT-006,Plataforma MFT/SFTP,Produccion,Operaciones TI,4,4,5,5,4,4,85.64,critical
+banco-de-prueba,PLT-MFT-007,Plataforma MFT/SFTP,Produccion,Operaciones TI,4,4,4,4,4,4,80.00,high
+banco-de-prueba,PLT-MFT-008,Plataforma MFT/SFTP,Produccion,Operaciones TI,4,5,5,5,5,5,93.85,critical
+banco-de-prueba,PLT-MFT-009,Plataforma MFT/SFTP,Produccion,Operaciones TI,5,4,5,5,4,4,91.79,critical
+banco-de-prueba,PLT-MFT-010,Plataforma MFT/SFTP,Produccion,Operaciones TI,4,5,5,5,5,5,93.85,critical
+banco-de-prueba,PLT-MFT-011,Plataforma MFT/SFTP,Produccion,Operaciones TI,4,5,5,5,5,5,93.85,critical
+banco-de-prueba,PLT-MFT-012,Plataforma MFT/SFTP,Produccion,Operaciones TI,5,4,5,5,4,4,91.79,critical
+banco-de-prueba,PLT-MFT-013,Plataforma MFT/SFTP,Produccion,Operaciones TI,5,5,5,5,5,5,100.00,critical
+banco-de-prueba,PLT-MFT-014,Plataforma MFT/SFTP,Produccion,Operaciones TI,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-MFT-015,Plataforma MFT/SFTP,Produccion,Operaciones TI,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,PLT-MON-001,Plataforma de monitoreo,Produccion,Operaciones TI,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,PLT-MON-002,Plataforma de monitoreo,Produccion,Operaciones TI,2,3,3,3,3,3,53.85,low
+banco-de-prueba,PLT-MON-003,Plataforma de monitoreo,Produccion,Operaciones TI,2,4,2,3,4,4,57.44,low
+banco-de-prueba,PLT-MON-004,Plataforma de monitoreo,Produccion,Operaciones TI,3,3,2,2,3,3,54.36,low
+banco-de-prueba,PLT-MON-005,Plataforma de monitoreo,Produccion,Operaciones TI,2,4,3,3,4,4,62.05,low
+banco-de-prueba,PLT-MON-006,Plataforma de monitoreo,Produccion,Operaciones TI,2,4,3,3,4,4,62.05,low
+banco-de-prueba,PLT-MON-007,Plataforma de monitoreo,Produccion,Operaciones TI,2,4,3,3,4,4,62.05,low
+banco-de-prueba,PLT-MON-008,Plataforma de monitoreo,Produccion,Operaciones TI,2,3,3,3,3,3,53.85,low
+banco-de-prueba,PLT-MON-009,Plataforma de monitoreo,Produccion,Operaciones TI,1,3,3,3,3,3,47.69,low
+banco-de-prueba,PLT-MON-010,Plataforma de monitoreo,Produccion,Operaciones TI,2,4,3,3,4,4,62.05,low
+banco-de-prueba,PLT-MON-011,Plataforma de monitoreo,Produccion,Operaciones TI,3,3,3,3,3,3,60.00,low
+banco-de-prueba,PLT-MON-012,Plataforma de monitoreo,Produccion,Operaciones TI,3,4,2,3,4,4,63.59,low
+banco-de-prueba,PLT-MON-013,Plataforma de monitoreo,Produccion,Operaciones TI,3,4,2,3,4,4,63.59,low
+banco-de-prueba,PLT-MON-014,Plataforma de monitoreo,Produccion,Operaciones TI,2,4,3,3,4,4,62.05,low
+banco-de-prueba,PLT-MON-015,Plataforma de monitoreo,Produccion,Operaciones TI,2,4,3,3,4,4,62.05,low
+banco-de-prueba,PLT-MQ-001,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-MQ-002,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-MQ-003,Middleware de mensajeria,Produccion,Plataformas y Middleware,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-MQ-004,Middleware de mensajeria,Produccion,Plataformas y Middleware,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-MQ-005,Middleware de mensajeria,Produccion,Plataformas y Middleware,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-MQ-006,Middleware de mensajeria,Produccion,Plataformas y Middleware,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-MQ-007,Middleware de mensajeria,Produccion,Plataformas y Middleware,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,PLT-MQ-008,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-MQ-009,Middleware de mensajeria,Produccion,Plataformas y Middleware,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,PLT-MQ-010,Middleware de mensajeria,Produccion,Plataformas y Middleware,4,4,4,4,4,4,80.00,high
+banco-de-prueba,PLT-MQ-011,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-MQ-012,Middleware de mensajeria,Produccion,Plataformas y Middleware,4,5,4,4,5,5,88.21,critical
+banco-de-prueba,PLT-MQ-013,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-MQ-014,Middleware de mensajeria,Produccion,Plataformas y Middleware,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,PLT-MQ-015,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,PLT-MQ-016,Middleware de mensajeria,Produccion,Plataformas y Middleware,4,4,4,4,4,4,80.00,high
+banco-de-prueba,PLT-MQ-017,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-MQ-018,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-MQ-019,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,3,4,5,5,77.44,high
+banco-de-prueba,PLT-MQ-020,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,3,4,5,5,77.44,high
+banco-de-prueba,PLT-MQ-021,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-MQ-022,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-MQ-023,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,3,4,5,5,77.44,high
+banco-de-prueba,PLT-MQ-024,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-MQ-025,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-MQ-026,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,PLT-MQ-027,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-MQ-028,Middleware de mensajeria,Produccion,Plataformas y Middleware,4,4,4,4,4,4,80.00,high
+banco-de-prueba,PLT-MQ-029,Middleware de mensajeria,Produccion,Plataformas y Middleware,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-MQ-030,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,PLT-MQ-031,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-MQ-032,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-MQ-033,Middleware de mensajeria,Produccion,Plataformas y Middleware,2,5,3,4,5,5,71.28,medium
+banco-de-prueba,PLT-MQ-034,Middleware de mensajeria,Produccion,Plataformas y Middleware,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-MQ-035,Middleware de mensajeria,Produccion,Plataformas y Middleware,3,5,3,4,5,5,77.44,high
+banco-de-prueba,PLT-PAM-001,Plataforma PAM,Produccion,Seguridad Informatica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-PAM-002,Plataforma PAM,Produccion,Seguridad Informatica,1,4,4,4,4,4,61.54,low
+banco-de-prueba,PLT-PAM-003,Plataforma PAM,Produccion,Seguridad Informatica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-PAM-004,Plataforma PAM,Produccion,Seguridad Informatica,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-PAM-005,Plataforma PAM,Produccion,Seguridad Informatica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-PAM-006,Plataforma PAM,Produccion,Seguridad Informatica,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,PLT-PAM-007,Plataforma PAM,Produccion,Seguridad Informatica,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-PAM-008,Plataforma PAM,Produccion,Seguridad Informatica,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-PAM-009,Plataforma PAM,Produccion,Seguridad Informatica,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,PLT-PAM-010,Plataforma PAM,Produccion,Seguridad Informatica,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-PAM-011,Plataforma PAM,Produccion,Seguridad Informatica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-PAM-012,Plataforma PAM,Produccion,Seguridad Informatica,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-PAM-013,Plataforma PAM,Produccion,Seguridad Informatica,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,PLT-PAM-014,Plataforma PAM,Produccion,Seguridad Informatica,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-PAM-015,Plataforma PAM,Produccion,Seguridad Informatica,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-PKI-001,Plataforma PKI,Produccion,Seguridad Informatica,1,4,4,4,4,4,61.54,low
+banco-de-prueba,PLT-PKI-002,Plataforma PKI,Produccion,Seguridad Informatica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-PKI-003,Plataforma PKI,Produccion,Seguridad Informatica,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,PLT-PKI-004,Plataforma PKI,Produccion,Seguridad Informatica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-PKI-005,Plataforma PKI,Produccion,Seguridad Informatica,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-PKI-006,Plataforma PKI,Produccion,Seguridad Informatica,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-PKI-007,Plataforma PKI,Produccion,Seguridad Informatica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-PKI-008,Plataforma PKI,Produccion,Seguridad Informatica,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-PKI-009,Plataforma PKI,Produccion,Seguridad Informatica,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,PLT-PKI-010,Plataforma PKI,Produccion,Seguridad Informatica,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,PLT-PKI-011,Plataforma PKI,Produccion,Seguridad Informatica,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-PKI-012,Plataforma PKI,Produccion,Seguridad Informatica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-PKI-013,Plataforma PKI,Produccion,Seguridad Informatica,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,PLT-PKI-014,Plataforma PKI,Produccion,Seguridad Informatica,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,PLT-PKI-015,Plataforma PKI,Produccion,Seguridad Informatica,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-PKI-016,Plataforma PKI,Produccion,Seguridad Informatica,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-PKI-017,Plataforma PKI,Produccion,Seguridad Informatica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-PKI-018,Plataforma PKI,Produccion,Seguridad Informatica,1,5,4,4,5,5,69.74,medium
+banco-de-prueba,PLT-PKI-019,Plataforma PKI,Produccion,Seguridad Informatica,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-PKI-020,Plataforma PKI,Produccion,Seguridad Informatica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-REG-001,Registro de contenedores,Produccion,Plataformas y Middleware,3,3,3,3,3,3,60.00,low
+banco-de-prueba,PLT-REG-002,Registro de contenedores,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,PLT-REG-003,Registro de contenedores,Produccion,Plataformas y Middleware,2,3,3,3,3,3,53.85,low
+banco-de-prueba,PLT-REG-004,Registro de contenedores,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,PLT-REG-005,Registro de contenedores,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,PLT-REG-006,Registro de contenedores,Produccion,Plataformas y Middleware,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,PLT-REG-007,Registro de contenedores,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,PLT-REG-008,Registro de contenedores,Produccion,Plataformas y Middleware,3,3,2,2,3,3,54.36,low
+banco-de-prueba,PLT-REG-009,Registro de contenedores,Produccion,Plataformas y Middleware,3,4,2,3,4,4,63.59,low
+banco-de-prueba,PLT-REG-010,Registro de contenedores,Produccion,Plataformas y Middleware,3,3,2,2,3,3,54.36,low
+banco-de-prueba,PLT-REG-011,Registro de contenedores,Produccion,Plataformas y Middleware,4,4,2,3,4,4,69.74,medium
+banco-de-prueba,PLT-REG-012,Registro de contenedores,Produccion,Plataformas y Middleware,2,4,3,3,4,4,62.05,low
+banco-de-prueba,PLT-REG-013,Registro de contenedores,Produccion,Plataformas y Middleware,3,3,3,3,3,3,60.00,low
+banco-de-prueba,PLT-REG-014,Registro de contenedores,Produccion,Plataformas y Middleware,3,3,3,3,3,3,60.00,low
+banco-de-prueba,PLT-REG-015,Registro de contenedores,Produccion,Plataformas y Middleware,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,PLT-REG-016,Registro de contenedores,Produccion,Plataformas y Middleware,3,4,2,3,4,4,63.59,low
+banco-de-prueba,PLT-REG-017,Registro de contenedores,Produccion,Plataformas y Middleware,3,3,3,3,3,3,60.00,low
+banco-de-prueba,PLT-REG-018,Registro de contenedores,Produccion,Plataformas y Middleware,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,PLT-REG-019,Registro de contenedores,Produccion,Plataformas y Middleware,3,3,3,3,3,3,60.00,low
+banco-de-prueba,PLT-REG-020,Registro de contenedores,Produccion,Plataformas y Middleware,2,4,3,3,4,4,62.05,low
+banco-de-prueba,PLT-SAN-001,Storage SAN/NAS,Produccion,Infraestructura,1,5,4,4,5,5,69.74,medium
+banco-de-prueba,PLT-SAN-002,Storage SAN/NAS,Produccion,Infraestructura,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-SAN-003,Storage SAN/NAS,Produccion,Infraestructura,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-SAN-004,Storage SAN/NAS,Produccion,Infraestructura,1,5,4,4,5,5,69.74,medium
+banco-de-prueba,PLT-SAN-005,Storage SAN/NAS,Produccion,Infraestructura,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-SAN-006,Storage SAN/NAS,Produccion,Infraestructura,1,4,4,4,4,4,61.54,low
+banco-de-prueba,PLT-SAN-007,Storage SAN/NAS,Produccion,Infraestructura,1,4,4,4,4,4,61.54,low
+banco-de-prueba,PLT-SAN-008,Storage SAN/NAS,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-SAN-009,Storage SAN/NAS,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-SAN-010,Storage SAN/NAS,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-SAN-011,Storage SAN/NAS,Produccion,Infraestructura,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-SAN-012,Storage SAN/NAS,Produccion,Infraestructura,1,4,4,4,4,4,61.54,low
+banco-de-prueba,PLT-SAN-013,Storage SAN/NAS,Produccion,Infraestructura,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-SAN-014,Storage SAN/NAS,Produccion,Infraestructura,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-SAN-015,Storage SAN/NAS,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-SAN-016,Storage SAN/NAS,Produccion,Infraestructura,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-SAN-017,Storage SAN/NAS,Produccion,Infraestructura,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-SAN-018,Storage SAN/NAS,Produccion,Infraestructura,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-SAN-019,Storage SAN/NAS,Produccion,Infraestructura,1,4,4,4,4,4,61.54,low
+banco-de-prueba,PLT-SAN-020,Storage SAN/NAS,Produccion,Infraestructura,1,4,4,4,4,4,61.54,low
+banco-de-prueba,PLT-SAN-021,Storage SAN/NAS,Produccion,Infraestructura,1,4,4,4,4,4,61.54,low
+banco-de-prueba,PLT-SAN-022,Storage SAN/NAS,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-SAN-023,Storage SAN/NAS,Produccion,Infraestructura,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-SAN-024,Storage SAN/NAS,Produccion,Infraestructura,1,5,4,4,5,5,69.74,medium
+banco-de-prueba,PLT-SAN-025,Storage SAN/NAS,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-SAN-026,Storage SAN/NAS,Produccion,Infraestructura,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-SAN-027,Storage SAN/NAS,Produccion,Infraestructura,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-SAN-028,Storage SAN/NAS,Produccion,Infraestructura,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-SAN-029,Storage SAN/NAS,Produccion,Infraestructura,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-SAN-030,Storage SAN/NAS,Produccion,Infraestructura,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-SAN-031,Storage SAN/NAS,Produccion,Infraestructura,1,5,4,4,5,5,69.74,medium
+banco-de-prueba,PLT-SAN-032,Storage SAN/NAS,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-SAN-033,Storage SAN/NAS,Produccion,Infraestructura,1,4,4,4,4,4,61.54,low
+banco-de-prueba,PLT-SAN-034,Storage SAN/NAS,Produccion,Infraestructura,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,PLT-SAN-035,Storage SAN/NAS,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-SAN-036,Storage SAN/NAS,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-SAN-037,Storage SAN/NAS,Produccion,Infraestructura,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-SAN-038,Storage SAN/NAS,Produccion,Infraestructura,1,4,4,4,4,4,61.54,low
+banco-de-prueba,PLT-SAN-039,Storage SAN/NAS,Produccion,Infraestructura,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-SAN-040,Storage SAN/NAS,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-SAN-041,Storage SAN/NAS,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-SAN-042,Storage SAN/NAS,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-SAN-043,Storage SAN/NAS,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-SAN-044,Storage SAN/NAS,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-SAN-045,Storage SAN/NAS,Produccion,Infraestructura,1,4,4,4,4,4,61.54,low
+banco-de-prueba,PLT-SAN-046,Storage SAN/NAS,Produccion,Infraestructura,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-SAN-047,Storage SAN/NAS,Produccion,Infraestructura,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-SAN-048,Storage SAN/NAS,Produccion,Infraestructura,1,5,4,4,5,5,69.74,medium
+banco-de-prueba,PLT-SAN-049,Storage SAN/NAS,Produccion,Infraestructura,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-SAN-050,Storage SAN/NAS,Produccion,Infraestructura,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,PLT-SIEM-001,Plataforma SIEM,Produccion,Seguridad Informatica,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,PLT-SIEM-002,Plataforma SIEM,Produccion,Seguridad Informatica,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,PLT-SIEM-003,Plataforma SIEM,Produccion,Seguridad Informatica,3,3,4,4,3,3,65.64,low
+banco-de-prueba,PLT-SIEM-004,Plataforma SIEM,Produccion,Seguridad Informatica,1,4,4,4,4,4,61.54,low
+banco-de-prueba,PLT-SIEM-005,Plataforma SIEM,Produccion,Seguridad Informatica,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-SIEM-006,Plataforma SIEM,Produccion,Seguridad Informatica,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-SIEM-007,Plataforma SIEM,Produccion,Seguridad Informatica,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,PLT-SIEM-008,Plataforma SIEM,Produccion,Seguridad Informatica,1,3,5,5,3,3,58.97,low
+banco-de-prueba,PLT-SIEM-009,Plataforma SIEM,Produccion,Seguridad Informatica,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,PLT-SIEM-010,Plataforma SIEM,Produccion,Seguridad Informatica,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,PLT-SIEM-011,Plataforma SIEM,Produccion,Seguridad Informatica,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,PLT-SIEM-012,Plataforma SIEM,Produccion,Seguridad Informatica,3,4,5,5,4,4,79.49,high
+banco-de-prueba,PLT-SIEM-013,Plataforma SIEM,Produccion,Seguridad Informatica,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,PLT-SIEM-014,Plataforma SIEM,Produccion,Seguridad Informatica,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,PLT-SIEM-015,Plataforma SIEM,Produccion,Seguridad Informatica,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,PLT-SIEM-016,Plataforma SIEM,Produccion,Seguridad Informatica,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,PLT-SIEM-017,Plataforma SIEM,Produccion,Seguridad Informatica,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,PLT-SIEM-018,Plataforma SIEM,Produccion,Seguridad Informatica,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,PLT-SIEM-019,Plataforma SIEM,Produccion,Seguridad Informatica,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,PLT-SIEM-020,Plataforma SIEM,Produccion,Seguridad Informatica,3,3,4,4,3,3,65.64,low
+banco-de-prueba,PLT-SWIFT-001,Gateway financiero,Produccion,Medios de Pago,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-SWIFT-002,Gateway financiero,Produccion,Medios de Pago,1,5,5,5,5,5,75.38,high
+banco-de-prueba,PLT-SWIFT-003,Gateway financiero,Produccion,Medios de Pago,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,PLT-SWIFT-004,Gateway financiero,Produccion,Medios de Pago,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,PLT-SWIFT-005,Gateway financiero,Produccion,Medios de Pago,1,5,4,4,5,5,69.74,medium
+banco-de-prueba,PLT-SWIFT-006,Gateway financiero,Produccion,Medios de Pago,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-SWIFT-007,Gateway financiero,Produccion,Medios de Pago,2,5,5,5,5,5,81.54,high
+banco-de-prueba,PLT-SWIFT-008,Gateway financiero,Produccion,Medios de Pago,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,PLT-SWIFT-009,Gateway financiero,Produccion,Medios de Pago,2,5,4,4,5,5,75.90,high
+banco-de-prueba,PLT-SWIFT-010,Gateway financiero,Produccion,Medios de Pago,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,PLT-WAF-001,WAF,Produccion,Seguridad Informatica,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-WAF-002,WAF,Produccion,Seguridad Informatica,4,4,2,3,4,4,69.74,medium
+banco-de-prueba,PLT-WAF-003,WAF,Produccion,Seguridad Informatica,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-WAF-004,WAF,Produccion,Seguridad Informatica,5,4,2,3,4,4,75.90,high
+banco-de-prueba,PLT-WAF-005,WAF,Produccion,Seguridad Informatica,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-WAF-006,WAF,Produccion,Seguridad Informatica,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-WAF-007,WAF,Produccion,Seguridad Informatica,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-WAF-008,WAF,Produccion,Seguridad Informatica,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-WAF-009,WAF,Produccion,Seguridad Informatica,5,4,2,3,4,4,75.90,high
+banco-de-prueba,PLT-WAF-010,WAF,Produccion,Seguridad Informatica,5,5,2,4,5,5,85.13,critical
+banco-de-prueba,PLT-WAF-011,WAF,Produccion,Seguridad Informatica,5,4,2,3,4,4,75.90,high
+banco-de-prueba,PLT-WAF-012,WAF,Produccion,Seguridad Informatica,4,5,2,4,5,5,78.97,high
+banco-de-prueba,PLT-WAF-013,WAF,Produccion,Seguridad Informatica,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-WAF-014,WAF,Produccion,Seguridad Informatica,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-WAF-015,WAF,Produccion,Seguridad Informatica,5,5,2,4,5,5,85.13,critical
+banco-de-prueba,PLT-WAF-016,WAF,Produccion,Seguridad Informatica,5,4,2,3,4,4,75.90,high
+banco-de-prueba,PLT-WAF-017,WAF,Produccion,Seguridad Informatica,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-WAF-018,WAF,Produccion,Seguridad Informatica,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-WAF-019,WAF,Produccion,Seguridad Informatica,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-WAF-020,WAF,Produccion,Seguridad Informatica,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-WAF-021,WAF,Produccion,Seguridad Informatica,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-WAF-022,WAF,Produccion,Seguridad Informatica,5,5,2,4,5,5,85.13,critical
+banco-de-prueba,PLT-WAF-023,WAF,Produccion,Seguridad Informatica,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-WAF-024,WAF,Produccion,Seguridad Informatica,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-WAF-025,WAF,Produccion,Seguridad Informatica,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-WAF-026,WAF,Produccion,Seguridad Informatica,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-WAF-027,WAF,Produccion,Seguridad Informatica,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-WAF-028,WAF,Produccion,Seguridad Informatica,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,PLT-WAF-029,WAF,Produccion,Seguridad Informatica,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-WAF-030,WAF,Produccion,Seguridad Informatica,4,4,2,3,4,4,69.74,medium
+banco-de-prueba,PLT-WAF-031,WAF,Produccion,Seguridad Informatica,5,4,2,3,4,4,75.90,high
+banco-de-prueba,PLT-WAF-032,WAF,Produccion,Seguridad Informatica,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-WAF-033,WAF,Produccion,Seguridad Informatica,5,4,3,3,4,4,80.51,high
+banco-de-prueba,PLT-WAF-034,WAF,Produccion,Seguridad Informatica,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,PLT-WAF-035,WAF,Produccion,Seguridad Informatica,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,SRV-AIX-0001,Servidor AIX,Produccion,Core Bancario,2,5,5,5,5,4,80.51,high
+banco-de-prueba,SRV-AIX-0002,Servidor AIX,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-AIX-0003,Servidor AIX,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-AIX-0004,Servidor AIX,Produccion,Core Bancario,1,5,5,5,5,5,75.38,high
+banco-de-prueba,SRV-AIX-0005,Servidor AIX,Produccion,Core Bancario,2,5,5,4,4,5,79.49,high
+banco-de-prueba,SRV-AIX-0006,Servidor AIX,Produccion,Core Bancario,2,4,4,3,4,3,65.64,low
+banco-de-prueba,SRV-AIX-0007,Servidor AIX,Produccion,Core Bancario,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,SRV-AIX-0008,Servidor AIX,Produccion,Core Bancario,2,5,5,4,5,5,80.51,high
+banco-de-prueba,SRV-AIX-0009,Servidor AIX,Produccion,Core Bancario,2,5,5,5,5,4,80.51,high
+banco-de-prueba,SRV-AIX-0010,Servidor AIX,Produccion,Core Bancario,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,SRV-AIX-0011,Servidor AIX,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-AIX-0012,Servidor AIX,Produccion,Core Bancario,3,5,5,5,4,5,86.67,critical
+banco-de-prueba,SRV-AIX-0013,Servidor AIX,Produccion,Core Bancario,1,4,5,5,3,4,66.15,low
+banco-de-prueba,SRV-AIX-0014,Servidor AIX,Produccion,Core Bancario,3,5,5,5,5,4,86.67,critical
+banco-de-prueba,SRV-AIX-0015,Servidor AIX,Produccion,Core Bancario,1,4,5,4,3,3,64.10,low
+banco-de-prueba,SRV-AIX-0016,Servidor AIX,Produccion,Core Bancario,1,5,5,5,5,5,75.38,high
+banco-de-prueba,SRV-AIX-0017,Servidor AIX,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-AIX-0018,Servidor AIX,Produccion,Core Bancario,2,5,4,4,5,4,74.87,medium
+banco-de-prueba,SRV-AIX-0019,Servidor AIX,Produccion,Core Bancario,2,4,5,4,3,3,70.26,medium
+banco-de-prueba,SRV-AIX-0020,Servidor AIX,Produccion,Core Bancario,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,SRV-AIX-0021,Servidor AIX,Produccion,Core Bancario,2,5,5,5,4,4,79.49,high
+banco-de-prueba,SRV-AIX-0022,Servidor AIX,Produccion,Core Bancario,2,5,5,5,4,5,80.51,high
+banco-de-prueba,SRV-AIX-0023,Servidor AIX,Produccion,Core Bancario,1,5,5,4,5,4,73.33,medium
+banco-de-prueba,SRV-AIX-0024,Servidor AIX,Produccion,Core Bancario,3,5,4,3,4,4,78.97,high
+banco-de-prueba,SRV-AIX-0025,Servidor AIX,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-AIX-0026,Servidor AIX,Produccion,Core Bancario,1,5,5,5,5,5,75.38,high
+banco-de-prueba,SRV-AIX-0027,Servidor AIX,Produccion,Core Bancario,2,5,4,4,5,5,75.90,high
+banco-de-prueba,SRV-AIX-0028,Servidor AIX,Produccion,Core Bancario,1,5,5,4,4,5,73.33,medium
+banco-de-prueba,SRV-AIX-0029,Servidor AIX,Produccion,Core Bancario,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,SRV-AIX-0030,Servidor AIX,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-AIX-0031,Servidor AIX,Produccion,Core Bancario,1,5,4,4,5,4,68.72,medium
+banco-de-prueba,SRV-AIX-0032,Servidor AIX,Produccion,Core Bancario,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,SRV-AIX-0033,Servidor AIX,Produccion,Core Bancario,2,4,5,5,3,4,72.31,medium
+banco-de-prueba,SRV-AIX-0034,Servidor AIX,Produccion,Core Bancario,2,4,4,3,4,4,66.67,low
+banco-de-prueba,SRV-AIX-0035,Servidor AIX,Produccion,Core Bancario,1,5,5,5,4,4,73.33,medium
+banco-de-prueba,SRV-AIX-0036,Servidor AIX,Produccion,Core Bancario,3,5,4,4,4,5,81.03,high
+banco-de-prueba,SRV-AIX-0037,Servidor AIX,Produccion,Core Bancario,1,5,5,5,4,5,74.36,medium
+banco-de-prueba,SRV-AIX-0038,Servidor AIX,Produccion,Core Bancario,2,5,5,5,5,4,80.51,high
+banco-de-prueba,SRV-AIX-0039,Servidor AIX,Produccion,Core Bancario,2,5,5,5,5,4,80.51,high
+banco-de-prueba,SRV-AIX-0040,Servidor AIX,Produccion,Core Bancario,2,5,5,5,5,4,80.51,high
+banco-de-prueba,SRV-AIX-0041,Servidor AIX,Produccion,Core Bancario,2,5,5,5,4,4,79.49,high
+banco-de-prueba,SRV-AIX-0042,Servidor AIX,Produccion,Core Bancario,2,4,5,5,4,3,72.31,medium
+banco-de-prueba,SRV-AIX-0043,Servidor AIX,Produccion,Core Bancario,2,4,5,4,4,4,72.31,medium
+banco-de-prueba,SRV-AIX-0044,Servidor AIX,Produccion,Core Bancario,2,4,5,4,4,4,72.31,medium
+banco-de-prueba,SRV-AIX-0045,Servidor AIX,Produccion,Core Bancario,2,5,5,5,4,5,80.51,high
+banco-de-prueba,SRV-APP-0001,Servidor Linux,Produccion,Plataformas y Middleware,3,3,4,4,3,3,65.64,low
+banco-de-prueba,SRV-APP-0002,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,SRV-APP-0003,Servidor Linux,Produccion,Plataformas y Middleware,2,4,2,2,4,4,56.41,low
+banco-de-prueba,SRV-APP-0004,Servidor Linux,Produccion,Plataformas y Middleware,3,3,3,3,3,3,60.00,low
+banco-de-prueba,SRV-APP-0005,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,3,4,4,63.59,low
+banco-de-prueba,SRV-APP-0006,Servidor Linux,Produccion,Plataformas y Middleware,4,4,3,2,4,4,73.33,medium
+banco-de-prueba,SRV-APP-0007,Servidor Linux,Produccion,Plataformas y Middleware,3,5,3,4,5,5,77.44,high
+banco-de-prueba,SRV-APP-0008,Servidor Linux,Produccion,Plataformas y Middleware,3,3,3,3,2,3,58.97,low
+banco-de-prueba,SRV-APP-0009,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,3,4,67.18,medium
+banco-de-prueba,SRV-APP-0010,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,4,3,67.18,medium
+banco-de-prueba,SRV-APP-0011,Servidor Linux,Produccion,Plataformas y Middleware,3,3,3,2,2,3,57.95,low
+banco-de-prueba,SRV-APP-0012,Servidor Linux,Produccion,Plataformas y Middleware,2,3,3,3,3,2,52.82,low
+banco-de-prueba,SRV-APP-0013,Servidor Linux,Produccion,Plataformas y Middleware,3,3,3,3,2,3,58.97,low
+banco-de-prueba,SRV-APP-0014,Servidor Linux,Produccion,Plataformas y Middleware,2,4,2,2,4,4,56.41,low
+banco-de-prueba,SRV-APP-0015,Servidor Linux,Produccion,Plataformas y Middleware,3,3,4,4,3,3,65.64,low
+banco-de-prueba,SRV-APP-0016,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,2,4,3,61.54,low
+banco-de-prueba,SRV-APP-0017,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,2,3,4,61.54,low
+banco-de-prueba,SRV-APP-0018,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,SRV-APP-0019,Servidor Linux,Produccion,Plataformas y Middleware,3,3,2,2,3,3,54.36,low
+banco-de-prueba,SRV-APP-0020,Servidor Linux,Produccion,Plataformas y Middleware,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,SRV-APP-0021,Servidor Linux,Produccion,Plataformas y Middleware,2,5,3,3,4,5,69.23,medium
+banco-de-prueba,SRV-APP-0022,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,3,3,4,62.56,low
+banco-de-prueba,SRV-APP-0023,Servidor Linux,Produccion,Plataformas y Middleware,3,5,3,4,5,4,76.41,high
+banco-de-prueba,SRV-APP-0024,Servidor Linux,Produccion,Plataformas y Middleware,2,4,3,2,4,3,60.00,low
+banco-de-prueba,SRV-APP-0025,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,2,3,4,61.54,low
+banco-de-prueba,SRV-APP-0026,Servidor Linux,Produccion,Plataformas y Middleware,2,4,2,2,4,4,56.41,low
+banco-de-prueba,SRV-APP-0027,Servidor Linux,Produccion,Plataformas y Middleware,4,4,3,2,4,4,73.33,medium
+banco-de-prueba,SRV-APP-0028,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,2,4,4,62.56,low
+banco-de-prueba,SRV-APP-0029,Servidor Linux,Produccion,Plataformas y Middleware,3,5,3,4,5,5,77.44,high
+banco-de-prueba,SRV-APP-0030,Servidor Linux,Produccion,Plataformas y Middleware,4,4,2,3,3,4,68.72,medium
+banco-de-prueba,SRV-APP-0031,Servidor Linux,Produccion,Plataformas y Middleware,3,3,3,3,3,3,60.00,low
+banco-de-prueba,SRV-APP-0032,Servidor Linux,Produccion,Plataformas y Middleware,2,3,4,4,2,3,58.46,low
+banco-de-prueba,SRV-APP-0033,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,3,3,4,62.56,low
+banco-de-prueba,SRV-APP-0034,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,2,4,3,61.54,low
+banco-de-prueba,SRV-APP-0035,Servidor Linux,Produccion,Plataformas y Middleware,2,4,3,3,3,4,61.03,low
+banco-de-prueba,SRV-APP-0036,Servidor Linux,Produccion,Plataformas y Middleware,3,4,4,3,3,3,70.77,medium
+banco-de-prueba,SRV-APP-0037,Servidor Linux,Produccion,Plataformas y Middleware,3,3,4,3,3,3,64.62,low
+banco-de-prueba,SRV-APP-0038,Servidor Linux,Produccion,Plataformas y Middleware,4,5,2,3,4,5,76.92,high
+banco-de-prueba,SRV-APP-0039,Servidor Linux,Produccion,Plataformas y Middleware,3,3,4,4,3,2,64.62,low
+banco-de-prueba,SRV-APP-0040,Servidor Linux,Produccion,Plataformas y Middleware,3,5,2,3,4,4,69.74,medium
+banco-de-prueba,SRV-APP-0041,Servidor Linux,Produccion,Plataformas y Middleware,3,3,3,2,3,3,58.97,low
+banco-de-prueba,SRV-APP-0042,Servidor Linux,Produccion,Plataformas y Middleware,4,3,3,3,3,3,66.15,low
+banco-de-prueba,SRV-APP-0043,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,3,4,4,63.59,low
+banco-de-prueba,SRV-APP-0044,Servidor Linux,Produccion,Plataformas y Middleware,2,4,2,3,3,4,56.41,low
+banco-de-prueba,SRV-APP-0045,Servidor Linux,Produccion,Plataformas y Middleware,2,3,2,2,3,3,48.21,low
+banco-de-prueba,SRV-APP-0046,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,4,3,67.18,medium
+banco-de-prueba,SRV-APP-0047,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,SRV-APP-0048,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,SRV-APP-0049,Servidor Linux,Produccion,Plataformas y Middleware,3,5,2,3,4,5,70.77,medium
+banco-de-prueba,SRV-APP-0050,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,4,3,67.18,medium
+banco-de-prueba,SRV-APP-0051,Servidor Linux,Produccion,Plataformas y Middleware,2,5,2,4,5,5,66.67,low
+banco-de-prueba,SRV-APP-0052,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,2,4,3,61.54,low
+banco-de-prueba,SRV-APP-0053,Servidor Linux,Produccion,Plataformas y Middleware,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,SRV-APP-0054,Servidor Linux,Produccion,Plataformas y Middleware,3,5,4,3,5,5,81.03,high
+banco-de-prueba,SRV-APP-0055,Servidor Linux,Produccion,Plataformas y Middleware,2,4,3,3,3,4,61.03,low
+banco-de-prueba,SRV-APP-0056,Servidor Linux,Produccion,Plataformas y Middleware,2,5,2,3,5,5,65.64,low
+banco-de-prueba,SRV-APP-0057,Servidor Linux,Produccion,Plataformas y Middleware,2,5,3,3,5,5,70.26,medium
+banco-de-prueba,SRV-APP-0058,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,SRV-APP-0059,Servidor Linux,Produccion,Plataformas y Middleware,3,3,4,4,3,2,64.62,low
+banco-de-prueba,SRV-APP-0060,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,2,3,4,66.15,low
+banco-de-prueba,SRV-APP-0061,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,2,4,4,67.18,medium
+banco-de-prueba,SRV-APP-0062,Servidor Linux,Produccion,Plataformas y Middleware,3,5,4,3,4,5,80.00,high
+banco-de-prueba,SRV-APP-0063,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,SRV-APP-0064,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,2,3,3,65.13,low
+banco-de-prueba,SRV-APP-0065,Servidor Linux,Produccion,Plataformas y Middleware,3,4,4,4,3,4,72.82,medium
+banco-de-prueba,SRV-APP-0066,Servidor Linux,Produccion,Plataformas y Middleware,3,5,2,3,5,5,71.79,medium
+banco-de-prueba,SRV-APP-0067,Servidor Linux,Produccion,Plataformas y Middleware,2,4,2,3,4,4,57.44,low
+banco-de-prueba,SRV-APP-0068,Servidor Linux,Produccion,Plataformas y Middleware,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,SRV-APP-0069,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,3,4,4,63.59,low
+banco-de-prueba,SRV-APP-0070,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,2,4,4,67.18,medium
+banco-de-prueba,SRV-APP-0071,Servidor Linux,Produccion,Plataformas y Middleware,3,5,3,4,4,5,76.41,high
+banco-de-prueba,SRV-APP-0072,Servidor Linux,Produccion,Plataformas y Middleware,4,5,2,3,4,5,76.92,high
+banco-de-prueba,SRV-APP-0073,Servidor Linux,Produccion,Plataformas y Middleware,4,4,3,3,4,3,73.33,medium
+banco-de-prueba,SRV-APP-0074,Servidor Linux,Produccion,Plataformas y Middleware,4,5,3,3,5,4,81.54,high
+banco-de-prueba,SRV-APP-0075,Servidor Linux,Produccion,Plataformas y Middleware,4,3,3,3,3,3,66.15,low
+banco-de-prueba,SRV-APP-0076,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,3,4,4,63.59,low
+banco-de-prueba,SRV-APP-0077,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,SRV-APP-0078,Servidor Linux,Produccion,Plataformas y Middleware,4,3,4,4,2,2,69.74,medium
+banco-de-prueba,SRV-APP-0079,Servidor Linux,Produccion,Plataformas y Middleware,2,4,4,4,3,4,66.67,low
+banco-de-prueba,SRV-APP-0080,Servidor Linux,Produccion,Plataformas y Middleware,3,5,4,3,4,4,78.97,high
+banco-de-prueba,SRV-APP-0081,Servidor Linux,Produccion,Plataformas y Middleware,4,4,2,2,4,4,68.72,medium
+banco-de-prueba,SRV-APP-0082,Servidor Linux,Produccion,Plataformas y Middleware,2,3,3,3,2,3,52.82,low
+banco-de-prueba,SRV-APP-0083,Servidor Linux,Produccion,Plataformas y Middleware,3,3,2,2,3,3,54.36,low
+banco-de-prueba,SRV-APP-0084,Servidor Linux,Produccion,Plataformas y Middleware,3,5,3,4,5,5,77.44,high
+banco-de-prueba,SRV-APP-0085,Servidor Linux,Produccion,Plataformas y Middleware,2,4,2,3,4,3,56.41,low
+banco-de-prueba,SRV-APP-0086,Servidor Linux,Produccion,Plataformas y Middleware,3,5,3,3,5,5,76.41,high
+banco-de-prueba,SRV-APP-0087,Servidor Linux,Produccion,Plataformas y Middleware,4,5,2,3,5,5,77.95,high
+banco-de-prueba,SRV-APP-0088,Servidor Linux,Produccion,Plataformas y Middleware,4,5,2,4,5,5,78.97,high
+banco-de-prueba,SRV-APP-0089,Servidor Linux,Produccion,Plataformas y Middleware,2,5,2,4,5,4,65.64,low
+banco-de-prueba,SRV-APP-0090,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,3,4,4,63.59,low
+banco-de-prueba,SRV-APP-0091,Servidor Linux,Produccion,Plataformas y Middleware,4,3,2,1,3,3,59.49,low
+banco-de-prueba,SRV-APP-0092,Servidor Linux,Produccion,Plataformas y Middleware,3,3,3,3,3,3,60.00,low
+banco-de-prueba,SRV-APP-0093,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,SRV-APP-0094,Servidor Linux,Produccion,Plataformas y Middleware,4,4,2,3,4,4,69.74,medium
+banco-de-prueba,SRV-APP-0095,Servidor Linux,Produccion,Plataformas y Middleware,2,4,3,3,4,4,62.05,low
+banco-de-prueba,SRV-APP-0096,Servidor Linux,Produccion,Plataformas y Middleware,4,3,3,2,2,3,64.10,low
+banco-de-prueba,SRV-APP-0097,Servidor Linux,Produccion,Plataformas y Middleware,3,3,2,2,3,2,53.33,low
+banco-de-prueba,SRV-APP-0098,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,3,4,4,63.59,low
+banco-de-prueba,SRV-APP-0099,Servidor Linux,Produccion,Plataformas y Middleware,3,3,3,3,3,3,60.00,low
+banco-de-prueba,SRV-APP-0100,Servidor Linux,Produccion,Plataformas y Middleware,3,5,3,4,5,4,76.41,high
+banco-de-prueba,SRV-APP-0101,Servidor Linux,Produccion,Plataformas y Middleware,3,3,2,1,3,3,53.33,low
+banco-de-prueba,SRV-APP-0102,Servidor Linux,Produccion,Plataformas y Middleware,3,5,2,4,5,5,72.82,medium
+banco-de-prueba,SRV-APP-0103,Servidor Linux,Produccion,Plataformas y Middleware,3,3,4,4,2,3,64.62,low
+banco-de-prueba,SRV-APP-0104,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,2,4,3,66.15,low
+banco-de-prueba,SRV-APP-0105,Servidor Linux,Produccion,Plataformas y Middleware,3,4,4,4,4,3,72.82,medium
+banco-de-prueba,SRV-APP-0106,Servidor Linux,Produccion,Plataformas y Middleware,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,SRV-APP-0107,Servidor Linux,Produccion,Plataformas y Middleware,2,3,3,2,3,2,51.79,low
+banco-de-prueba,SRV-APP-0108,Servidor Linux,Produccion,Plataformas y Middleware,3,5,3,3,4,5,75.38,high
+banco-de-prueba,SRV-APP-0109,Servidor Linux,Produccion,Plataformas y Middleware,2,5,3,3,5,5,70.26,medium
+banco-de-prueba,SRV-APP-0110,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,2,4,4,62.56,low
+banco-de-prueba,SRV-APP-0111,Servidor Linux,Produccion,Plataformas y Middleware,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,SRV-APP-0112,Servidor Linux,Produccion,Plataformas y Middleware,2,4,3,2,3,4,60.00,low
+banco-de-prueba,SRV-APP-0113,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,3,4,67.18,medium
+banco-de-prueba,SRV-APP-0114,Servidor Linux,Produccion,Plataformas y Middleware,4,5,2,4,5,5,78.97,high
+banco-de-prueba,SRV-APP-0115,Servidor Linux,Produccion,Plataformas y Middleware,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,SRV-APP-0116,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,3,4,3,62.56,low
+banco-de-prueba,SRV-APP-0117,Servidor Linux,Produccion,Plataformas y Middleware,3,3,3,2,3,3,58.97,low
+banco-de-prueba,SRV-APP-0118,Servidor Linux,Produccion,Plataformas y Middleware,3,5,2,4,5,5,72.82,medium
+banco-de-prueba,SRV-APP-0119,Servidor Linux,Produccion,Plataformas y Middleware,4,5,2,4,4,4,76.92,high
+banco-de-prueba,SRV-APP-0120,Servidor Linux,Produccion,Plataformas y Middleware,3,3,3,3,3,3,60.00,low
+banco-de-prueba,SRV-APP-0121,Servidor Linux,Produccion,Plataformas y Middleware,2,5,3,4,5,5,71.28,medium
+banco-de-prueba,SRV-APP-0122,Servidor Linux,Produccion,Plataformas y Middleware,3,5,2,4,5,5,72.82,medium
+banco-de-prueba,SRV-APP-0123,Servidor Linux,Produccion,Plataformas y Middleware,3,5,3,3,5,5,76.41,high
+banco-de-prueba,SRV-APP-0124,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,2,3,3,65.13,low
+banco-de-prueba,SRV-APP-0125,Servidor Linux,Produccion,Plataformas y Middleware,2,4,3,3,4,4,62.05,low
+banco-de-prueba,SRV-APP-0126,Servidor Linux,Produccion,Plataformas y Middleware,3,4,4,4,3,4,72.82,medium
+banco-de-prueba,SRV-APP-0127,Servidor Linux,Produccion,Plataformas y Middleware,2,4,4,4,4,3,66.67,low
+banco-de-prueba,SRV-APP-0128,Servidor Linux,Produccion,Plataformas y Middleware,4,4,3,2,4,4,73.33,medium
+banco-de-prueba,SRV-APP-0129,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,SRV-APP-0130,Servidor Linux,Produccion,Plataformas y Middleware,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,SRV-APP-0131,Servidor Linux,Produccion,Plataformas y Middleware,3,5,4,4,4,4,80.00,high
+banco-de-prueba,SRV-APP-0132,Servidor Linux,Produccion,Plataformas y Middleware,3,3,3,3,2,2,57.95,low
+banco-de-prueba,SRV-APP-0133,Servidor Linux,Produccion,Plataformas y Middleware,2,4,3,3,4,4,62.05,low
+banco-de-prueba,SRV-APP-0134,Servidor Linux,Produccion,Plataformas y Middleware,2,5,3,4,4,4,69.23,medium
+banco-de-prueba,SRV-APP-0135,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,3,3,3,61.54,low
+banco-de-prueba,SRV-APP-0136,Servidor Linux,Produccion,Plataformas y Middleware,3,5,3,3,5,5,76.41,high
+banco-de-prueba,SRV-APP-0137,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,SRV-APP-0138,Servidor Linux,Produccion,Plataformas y Middleware,3,5,3,4,4,5,76.41,high
+banco-de-prueba,SRV-APP-0139,Servidor Linux,Produccion,Plataformas y Middleware,3,4,4,3,3,3,70.77,medium
+banco-de-prueba,SRV-APP-0140,Servidor Linux,Produccion,Plataformas y Middleware,3,5,2,4,5,5,72.82,medium
+banco-de-prueba,SRV-APP-0141,Servidor Linux,Produccion,Plataformas y Middleware,2,3,3,2,3,3,52.82,low
+banco-de-prueba,SRV-APP-0142,Servidor Linux,Produccion,Plataformas y Middleware,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,SRV-APP-0143,Servidor Linux,Produccion,Plataformas y Middleware,3,5,2,4,4,5,71.79,medium
+banco-de-prueba,SRV-APP-0144,Servidor Linux,Produccion,Plataformas y Middleware,2,5,3,3,5,5,70.26,medium
+banco-de-prueba,SRV-APP-0145,Servidor Linux,Produccion,Plataformas y Middleware,3,5,4,4,4,5,81.03,high
+banco-de-prueba,SRV-APP-0146,Servidor Linux,Produccion,Plataformas y Middleware,4,3,3,3,3,3,66.15,low
+banco-de-prueba,SRV-APP-0147,Servidor Linux,Produccion,Plataformas y Middleware,2,5,3,4,5,5,71.28,medium
+banco-de-prueba,SRV-APP-0148,Servidor Linux,Produccion,Plataformas y Middleware,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,SRV-APP-0149,Servidor Linux,Produccion,Plataformas y Middleware,4,3,4,4,3,3,71.79,medium
+banco-de-prueba,SRV-APP-0150,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,2,3,4,66.15,low
+banco-de-prueba,SRV-APP-0151,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,2,3,4,61.54,low
+banco-de-prueba,SRV-APP-0152,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,3,4,4,63.59,low
+banco-de-prueba,SRV-APP-0153,Servidor Linux,Produccion,Plataformas y Middleware,2,4,3,3,3,4,61.03,low
+banco-de-prueba,SRV-APP-0154,Servidor Linux,Produccion,Plataformas y Middleware,4,4,2,3,3,4,68.72,medium
+banco-de-prueba,SRV-APP-0155,Servidor Linux,Produccion,Plataformas y Middleware,3,3,3,3,2,3,58.97,low
+banco-de-prueba,SRV-APP-0156,Servidor Linux,Produccion,Plataformas y Middleware,3,3,3,2,3,2,57.95,low
+banco-de-prueba,SRV-APP-0157,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,2,4,4,62.56,low
+banco-de-prueba,SRV-APP-0158,Servidor Linux,Produccion,Plataformas y Middleware,4,4,4,3,3,4,77.95,high
+banco-de-prueba,SRV-APP-0159,Servidor Linux,Produccion,Plataformas y Middleware,3,5,3,3,5,5,76.41,high
+banco-de-prueba,SRV-APP-0160,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,3,4,67.18,medium
+banco-de-prueba,SRV-APP-0161,Servidor Linux,Produccion,Plataformas y Middleware,2,3,3,3,3,2,52.82,low
+banco-de-prueba,SRV-APP-0162,Servidor Linux,Produccion,Plataformas y Middleware,3,4,2,2,3,4,61.54,low
+banco-de-prueba,SRV-APP-0163,Servidor Linux,Produccion,Plataformas y Middleware,3,5,2,3,5,4,70.77,medium
+banco-de-prueba,SRV-APP-0164,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,2,4,3,66.15,low
+banco-de-prueba,SRV-APP-0165,Servidor Linux,Produccion,Plataformas y Middleware,4,5,2,4,5,5,78.97,high
+banco-de-prueba,SRV-APP-0166,Servidor Linux,Produccion,Plataformas y Middleware,3,5,2,4,5,5,72.82,medium
+banco-de-prueba,SRV-APP-0167,Servidor Linux,Produccion,Plataformas y Middleware,2,4,4,4,3,3,65.64,low
+banco-de-prueba,SRV-APP-0168,Servidor Linux,Produccion,Plataformas y Middleware,2,5,2,4,5,5,66.67,low
+banco-de-prueba,SRV-APP-0169,Servidor Linux,Produccion,Plataformas y Middleware,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,SRV-APP-0170,Servidor Linux,Produccion,Plataformas y Middleware,3,4,3,3,4,3,67.18,medium
+banco-de-prueba,SRV-BATCH-0001,Servidor Linux,Produccion,Operaciones TI,1,4,4,4,4,4,61.54,low
+banco-de-prueba,SRV-BATCH-0002,Servidor Linux,Produccion,Operaciones TI,2,5,5,4,5,5,80.51,high
+banco-de-prueba,SRV-BATCH-0003,Servidor Linux,Produccion,Operaciones TI,3,3,4,4,3,2,64.62,low
+banco-de-prueba,SRV-BATCH-0004,Servidor Linux,Produccion,Operaciones TI,2,4,4,3,3,4,65.64,low
+banco-de-prueba,SRV-BATCH-0005,Servidor Linux,Produccion,Operaciones TI,1,5,3,3,5,5,64.10,low
+banco-de-prueba,SRV-BATCH-0006,Servidor Linux,Produccion,Operaciones TI,3,4,4,3,3,3,70.77,medium
+banco-de-prueba,SRV-BATCH-0007,Servidor Linux,Produccion,Operaciones TI,2,4,3,3,3,4,61.03,low
+banco-de-prueba,SRV-BATCH-0008,Servidor Linux,Produccion,Operaciones TI,1,4,4,3,4,4,60.51,low
+banco-de-prueba,SRV-BATCH-0009,Servidor Linux,Produccion,Operaciones TI,2,5,4,3,5,5,74.87,medium
+banco-de-prueba,SRV-BATCH-0010,Servidor Linux,Produccion,Operaciones TI,2,4,4,3,4,4,66.67,low
+banco-de-prueba,SRV-BATCH-0011,Servidor Linux,Produccion,Operaciones TI,2,3,3,2,2,3,51.79,low
+banco-de-prueba,SRV-BATCH-0012,Servidor Linux,Produccion,Operaciones TI,3,3,4,4,3,2,64.62,low
+banco-de-prueba,SRV-BATCH-0013,Servidor Linux,Produccion,Operaciones TI,2,3,4,3,3,3,58.46,low
+banco-de-prueba,SRV-BATCH-0014,Servidor Linux,Produccion,Operaciones TI,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,SRV-BATCH-0015,Servidor Linux,Produccion,Operaciones TI,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,SRV-BATCH-0016,Servidor Linux,Produccion,Operaciones TI,2,4,5,5,4,3,72.31,medium
+banco-de-prueba,SRV-BATCH-0017,Servidor Linux,Produccion,Operaciones TI,1,4,5,4,4,3,65.13,low
+banco-de-prueba,SRV-BATCH-0018,Servidor Linux,Produccion,Operaciones TI,2,3,4,4,2,3,58.46,low
+banco-de-prueba,SRV-BATCH-0019,Servidor Linux,Produccion,Operaciones TI,3,4,5,5,3,4,78.46,high
+banco-de-prueba,SRV-BATCH-0020,Servidor Linux,Produccion,Operaciones TI,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,SRV-BATCH-0021,Servidor Linux,Produccion,Operaciones TI,2,5,3,4,5,5,71.28,medium
+banco-de-prueba,SRV-BATCH-0022,Servidor Linux,Produccion,Operaciones TI,1,5,4,4,4,5,68.72,medium
+banco-de-prueba,SRV-BATCH-0023,Servidor Linux,Produccion,Operaciones TI,1,5,5,4,5,5,74.36,medium
+banco-de-prueba,SRV-BATCH-0024,Servidor Linux,Produccion,Operaciones TI,1,4,4,3,4,3,59.49,low
+banco-de-prueba,SRV-BATCH-0025,Servidor Linux,Produccion,Operaciones TI,3,3,5,5,2,3,70.26,medium
+banco-de-prueba,SRV-BATCH-0026,Servidor Linux,Produccion,Operaciones TI,2,5,5,4,5,5,80.51,high
+banco-de-prueba,SRV-BATCH-0027,Servidor Linux,Produccion,Operaciones TI,1,4,4,3,4,4,60.51,low
+banco-de-prueba,SRV-BATCH-0028,Servidor Linux,Produccion,Operaciones TI,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,SRV-BATCH-0029,Servidor Linux,Produccion,Operaciones TI,3,5,4,4,4,5,81.03,high
+banco-de-prueba,SRV-BATCH-0030,Servidor Linux,Produccion,Operaciones TI,2,5,3,3,5,5,70.26,medium
+banco-de-prueba,SRV-BATCH-0031,Servidor Linux,Produccion,Operaciones TI,2,5,4,4,5,4,74.87,medium
+banco-de-prueba,SRV-BATCH-0032,Servidor Linux,Produccion,Operaciones TI,2,4,3,3,4,3,61.03,low
+banco-de-prueba,SRV-BATCH-0033,Servidor Linux,Produccion,Operaciones TI,2,5,4,3,4,4,72.82,medium
+banco-de-prueba,SRV-BATCH-0034,Servidor Linux,Produccion,Operaciones TI,2,4,4,3,4,4,66.67,low
+banco-de-prueba,SRV-BATCH-0035,Servidor Linux,Produccion,Operaciones TI,2,3,5,4,3,2,63.08,low
+banco-de-prueba,SRV-BATCH-0036,Servidor Linux,Produccion,Operaciones TI,1,5,5,4,5,5,74.36,medium
+banco-de-prueba,SRV-BATCH-0037,Servidor Linux,Produccion,Operaciones TI,1,3,5,5,2,3,57.95,low
+banco-de-prueba,SRV-BATCH-0038,Servidor Linux,Produccion,Operaciones TI,1,4,4,3,3,4,59.49,low
+banco-de-prueba,SRV-BATCH-0039,Servidor Linux,Produccion,Operaciones TI,3,5,4,3,4,5,80.00,high
+banco-de-prueba,SRV-BATCH-0040,Servidor Linux,Produccion,Operaciones TI,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-BATCH-0041,Servidor Linux,Produccion,Operaciones TI,2,4,4,4,3,4,66.67,low
+banco-de-prueba,SRV-BATCH-0042,Servidor Linux,Produccion,Operaciones TI,2,5,3,4,4,4,69.23,medium
+banco-de-prueba,SRV-BATCH-0043,Servidor Linux,Produccion,Operaciones TI,2,4,3,3,4,4,62.05,low
+banco-de-prueba,SRV-BATCH-0044,Servidor Linux,Produccion,Operaciones TI,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,SRV-BATCH-0045,Servidor Linux,Produccion,Operaciones TI,2,4,4,3,3,4,65.64,low
+banco-de-prueba,SRV-BATCH-0046,Servidor Linux,Produccion,Operaciones TI,1,3,4,4,3,2,52.31,low
+banco-de-prueba,SRV-BATCH-0047,Servidor Linux,Produccion,Operaciones TI,1,4,4,4,4,4,61.54,low
+banco-de-prueba,SRV-BATCH-0048,Servidor Linux,Produccion,Operaciones TI,3,4,4,4,3,3,71.79,medium
+banco-de-prueba,SRV-BATCH-0049,Servidor Linux,Produccion,Operaciones TI,2,4,5,4,4,4,72.31,medium
+banco-de-prueba,SRV-BATCH-0050,Servidor Linux,Produccion,Operaciones TI,2,5,4,3,5,5,74.87,medium
+banco-de-prueba,SRV-BATCH-0051,Servidor Linux,Produccion,Operaciones TI,2,4,4,4,3,4,66.67,low
+banco-de-prueba,SRV-BATCH-0052,Servidor Linux,Produccion,Operaciones TI,2,4,4,4,3,4,66.67,low
+banco-de-prueba,SRV-BATCH-0053,Servidor Linux,Produccion,Operaciones TI,2,4,4,3,4,4,66.67,low
+banco-de-prueba,SRV-BATCH-0054,Servidor Linux,Produccion,Operaciones TI,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,SRV-BATCH-0055,Servidor Linux,Produccion,Operaciones TI,2,4,3,2,3,4,60.00,low
+banco-de-prueba,SRV-BATCH-0056,Servidor Linux,Produccion,Operaciones TI,2,4,3,3,4,3,61.03,low
+banco-de-prueba,SRV-BATCH-0057,Servidor Linux,Produccion,Operaciones TI,1,4,3,2,4,4,54.87,low
+banco-de-prueba,SRV-BATCH-0058,Servidor Linux,Produccion,Operaciones TI,2,4,4,3,3,4,65.64,low
+banco-de-prueba,SRV-BATCH-0059,Servidor Linux,Produccion,Operaciones TI,2,3,3,3,3,2,52.82,low
+banco-de-prueba,SRV-BATCH-0060,Servidor Linux,Produccion,Operaciones TI,2,5,5,4,5,5,80.51,high
+banco-de-prueba,SRV-BATCH-0061,Servidor Linux,Produccion,Operaciones TI,2,4,3,2,4,3,60.00,low
+banco-de-prueba,SRV-BATCH-0062,Servidor Linux,Produccion,Operaciones TI,2,4,5,5,4,3,72.31,medium
+banco-de-prueba,SRV-BATCH-0063,Servidor Linux,Produccion,Operaciones TI,3,3,4,3,3,3,64.62,low
+banco-de-prueba,SRV-BATCH-0064,Servidor Linux,Produccion,Operaciones TI,3,3,4,4,2,3,64.62,low
+banco-de-prueba,SRV-BATCH-0065,Servidor Linux,Produccion,Operaciones TI,2,4,4,4,4,3,66.67,low
+banco-de-prueba,SRV-BATCH-0066,Servidor Linux,Produccion,Operaciones TI,2,3,5,4,3,3,64.10,low
+banco-de-prueba,SRV-BATCH-0067,Servidor Linux,Produccion,Operaciones TI,3,4,4,3,3,3,70.77,medium
+banco-de-prueba,SRV-BATCH-0068,Servidor Linux,Produccion,Operaciones TI,3,5,3,3,5,5,76.41,high
+banco-de-prueba,SRV-BATCH-0069,Servidor Linux,Produccion,Operaciones TI,1,3,4,3,2,3,51.28,low
+banco-de-prueba,SRV-BATCH-0070,Servidor Linux,Produccion,Operaciones TI,2,4,3,2,4,3,60.00,low
+banco-de-prueba,SRV-CORE-0001,Servidor Linux,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-CORE-0002,Servidor Linux,Produccion,Core Bancario,2,5,5,5,4,5,80.51,high
+banco-de-prueba,SRV-CORE-0003,Servidor Linux,Produccion,Core Bancario,2,5,5,4,5,5,80.51,high
+banco-de-prueba,SRV-CORE-0004,Servidor Linux,Produccion,Core Bancario,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,SRV-CORE-0005,Servidor Linux,Produccion,Core Bancario,1,5,5,4,4,5,73.33,medium
+banco-de-prueba,SRV-CORE-0006,Servidor Linux,Produccion,Core Bancario,2,4,5,5,3,3,71.28,medium
+banco-de-prueba,SRV-CORE-0007,Servidor Linux,Produccion,Core Bancario,1,5,5,5,4,5,74.36,medium
+banco-de-prueba,SRV-CORE-0008,Servidor Linux,Produccion,Core Bancario,2,4,5,4,4,4,72.31,medium
+banco-de-prueba,SRV-CORE-0009,Servidor Linux,Produccion,Core Bancario,2,4,4,3,3,3,64.62,low
+banco-de-prueba,SRV-CORE-0010,Servidor Linux,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-CORE-0011,Servidor Linux,Produccion,Core Bancario,2,5,5,5,4,5,80.51,high
+banco-de-prueba,SRV-CORE-0012,Servidor Linux,Produccion,Core Bancario,1,5,5,4,4,5,73.33,medium
+banco-de-prueba,SRV-CORE-0013,Servidor Linux,Produccion,Core Bancario,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,SRV-CORE-0014,Servidor Linux,Produccion,Core Bancario,2,5,5,5,4,4,79.49,high
+banco-de-prueba,SRV-CORE-0015,Servidor Linux,Produccion,Core Bancario,2,5,5,4,4,5,79.49,high
+banco-de-prueba,SRV-CORE-0016,Servidor Linux,Produccion,Core Bancario,1,5,5,5,4,5,74.36,medium
+banco-de-prueba,SRV-CORE-0017,Servidor Linux,Produccion,Core Bancario,2,5,4,3,5,5,74.87,medium
+banco-de-prueba,SRV-CORE-0018,Servidor Linux,Produccion,Core Bancario,3,4,5,4,3,4,77.44,high
+banco-de-prueba,SRV-CORE-0019,Servidor Linux,Produccion,Core Bancario,2,5,5,5,4,4,79.49,high
+banco-de-prueba,SRV-CORE-0020,Servidor Linux,Produccion,Core Bancario,2,4,5,4,3,4,71.28,medium
+banco-de-prueba,SRV-CORE-0021,Servidor Linux,Produccion,Core Bancario,2,4,4,4,3,4,66.67,low
+banco-de-prueba,SRV-CORE-0022,Servidor Linux,Produccion,Core Bancario,1,4,5,5,3,4,66.15,low
+banco-de-prueba,SRV-CORE-0023,Servidor Linux,Produccion,Core Bancario,3,5,5,5,4,5,86.67,critical
+banco-de-prueba,SRV-CORE-0024,Servidor Linux,Produccion,Core Bancario,3,5,5,5,5,4,86.67,critical
+banco-de-prueba,SRV-CORE-0025,Servidor Linux,Produccion,Core Bancario,2,5,5,4,5,5,80.51,high
+banco-de-prueba,SRV-CORE-0026,Servidor Linux,Produccion,Core Bancario,2,5,4,4,5,5,75.90,high
+banco-de-prueba,SRV-CORE-0027,Servidor Linux,Produccion,Core Bancario,2,4,5,5,3,4,72.31,medium
+banco-de-prueba,SRV-CORE-0028,Servidor Linux,Produccion,Core Bancario,2,4,5,4,4,4,72.31,medium
+banco-de-prueba,SRV-CORE-0029,Servidor Linux,Produccion,Core Bancario,2,5,5,4,4,5,79.49,high
+banco-de-prueba,SRV-CORE-0030,Servidor Linux,Produccion,Core Bancario,2,5,5,4,4,4,78.46,high
+banco-de-prueba,SRV-CORE-0031,Servidor Linux,Produccion,Core Bancario,1,5,5,5,4,4,73.33,medium
+banco-de-prueba,SRV-CORE-0032,Servidor Linux,Produccion,Core Bancario,1,5,5,5,5,5,75.38,high
+banco-de-prueba,SRV-CORE-0033,Servidor Linux,Produccion,Core Bancario,2,5,5,4,4,5,79.49,high
+banco-de-prueba,SRV-CORE-0034,Servidor Linux,Produccion,Core Bancario,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,SRV-CORE-0035,Servidor Linux,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-CORE-0036,Servidor Linux,Produccion,Core Bancario,1,5,4,4,5,4,68.72,medium
+banco-de-prueba,SRV-CORE-0037,Servidor Linux,Produccion,Core Bancario,2,5,5,4,5,5,80.51,high
+banco-de-prueba,SRV-CORE-0038,Servidor Linux,Produccion,Core Bancario,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,SRV-CORE-0039,Servidor Linux,Produccion,Core Bancario,1,5,4,4,5,5,69.74,medium
+banco-de-prueba,SRV-CORE-0040,Servidor Linux,Produccion,Core Bancario,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,SRV-CORE-0041,Servidor Linux,Produccion,Core Bancario,3,5,5,4,5,4,85.64,critical
+banco-de-prueba,SRV-CORE-0042,Servidor Linux,Produccion,Core Bancario,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,SRV-CORE-0043,Servidor Linux,Produccion,Core Bancario,1,5,5,4,5,5,74.36,medium
+banco-de-prueba,SRV-CORE-0044,Servidor Linux,Produccion,Core Bancario,2,5,5,5,4,4,79.49,high
+banco-de-prueba,SRV-CORE-0045,Servidor Linux,Produccion,Core Bancario,2,5,4,3,5,5,74.87,medium
+banco-de-prueba,SRV-CORE-0046,Servidor Linux,Produccion,Core Bancario,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,SRV-CORE-0047,Servidor Linux,Produccion,Core Bancario,2,5,5,5,4,5,80.51,high
+banco-de-prueba,SRV-CORE-0048,Servidor Linux,Produccion,Core Bancario,2,5,4,4,5,5,75.90,high
+banco-de-prueba,SRV-CORE-0049,Servidor Linux,Produccion,Core Bancario,2,4,4,4,3,4,66.67,low
+banco-de-prueba,SRV-CORE-0050,Servidor Linux,Produccion,Core Bancario,3,5,5,5,4,4,85.64,critical
+banco-de-prueba,SRV-CORE-0051,Servidor Linux,Produccion,Core Bancario,2,4,5,5,3,4,72.31,medium
+banco-de-prueba,SRV-CORE-0052,Servidor Linux,Produccion,Core Bancario,2,5,4,4,5,5,75.90,high
+banco-de-prueba,SRV-CORE-0053,Servidor Linux,Produccion,Core Bancario,2,5,4,4,5,5,75.90,high
+banco-de-prueba,SRV-CORE-0054,Servidor Linux,Produccion,Core Bancario,2,5,4,3,5,5,74.87,medium
+banco-de-prueba,SRV-CORE-0055,Servidor Linux,Produccion,Core Bancario,2,4,5,5,4,3,72.31,medium
+banco-de-prueba,SRV-CORE-0056,Servidor Linux,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-CORE-0057,Servidor Linux,Produccion,Core Bancario,2,5,4,4,4,5,74.87,medium
+banco-de-prueba,SRV-CORE-0058,Servidor Linux,Produccion,Core Bancario,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,SRV-CORE-0059,Servidor Linux,Produccion,Core Bancario,2,5,4,4,5,5,75.90,high
+banco-de-prueba,SRV-CORE-0060,Servidor Linux,Produccion,Core Bancario,3,5,5,5,5,4,86.67,critical
+banco-de-prueba,SRV-CORE-0061,Servidor Linux,Produccion,Core Bancario,2,5,5,4,5,5,80.51,high
+banco-de-prueba,SRV-CORE-0062,Servidor Linux,Produccion,Core Bancario,2,5,4,4,5,4,74.87,medium
+banco-de-prueba,SRV-CORE-0063,Servidor Linux,Produccion,Core Bancario,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,SRV-CORE-0064,Servidor Linux,Produccion,Core Bancario,2,5,4,4,5,5,75.90,high
+banco-de-prueba,SRV-CORE-0065,Servidor Linux,Produccion,Core Bancario,3,5,5,4,5,4,85.64,critical
+banco-de-prueba,SRV-CORE-0066,Servidor Linux,Produccion,Core Bancario,2,4,5,4,3,4,71.28,medium
+banco-de-prueba,SRV-CORE-0067,Servidor Linux,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-CORE-0068,Servidor Linux,Produccion,Core Bancario,2,5,5,4,4,5,79.49,high
+banco-de-prueba,SRV-CORE-0069,Servidor Linux,Produccion,Core Bancario,3,5,5,5,5,4,86.67,critical
+banco-de-prueba,SRV-CORE-0070,Servidor Linux,Produccion,Core Bancario,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,SRV-CORE-0071,Servidor Linux,Produccion,Core Bancario,3,5,4,3,5,5,81.03,high
+banco-de-prueba,SRV-CORE-0072,Servidor Linux,Produccion,Core Bancario,2,5,5,4,5,5,80.51,high
+banco-de-prueba,SRV-CORE-0073,Servidor Linux,Produccion,Core Bancario,3,4,5,4,3,4,77.44,high
+banco-de-prueba,SRV-CORE-0074,Servidor Linux,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-CORE-0075,Servidor Linux,Produccion,Core Bancario,2,5,4,3,5,5,74.87,medium
+banco-de-prueba,SRV-CORE-0076,Servidor Linux,Produccion,Core Bancario,2,5,5,4,5,4,79.49,high
+banco-de-prueba,SRV-CORE-0077,Servidor Linux,Produccion,Core Bancario,2,4,4,4,3,4,66.67,low
+banco-de-prueba,SRV-CORE-0078,Servidor Linux,Produccion,Core Bancario,3,5,5,5,5,4,86.67,critical
+banco-de-prueba,SRV-CORE-0079,Servidor Linux,Produccion,Core Bancario,3,5,4,3,4,4,78.97,high
+banco-de-prueba,SRV-CORE-0080,Servidor Linux,Produccion,Core Bancario,1,4,5,4,4,4,66.15,low
+banco-de-prueba,SRV-CORE-0081,Servidor Linux,Produccion,Core Bancario,3,5,5,5,4,5,86.67,critical
+banco-de-prueba,SRV-CORE-0082,Servidor Linux,Produccion,Core Bancario,2,5,4,4,5,5,75.90,high
+banco-de-prueba,SRV-CORE-0083,Servidor Linux,Produccion,Core Bancario,2,5,5,5,4,5,80.51,high
+banco-de-prueba,SRV-CORE-0084,Servidor Linux,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-CORE-0085,Servidor Linux,Produccion,Core Bancario,2,5,5,4,4,5,79.49,high
+banco-de-prueba,SRV-CORE-0086,Servidor Linux,Produccion,Core Bancario,2,5,5,5,4,5,80.51,high
+banco-de-prueba,SRV-CORE-0087,Servidor Linux,Produccion,Core Bancario,2,5,5,5,5,4,80.51,high
+banco-de-prueba,SRV-CORE-0088,Servidor Linux,Produccion,Core Bancario,2,5,4,4,4,5,74.87,medium
+banco-de-prueba,SRV-CORE-0089,Servidor Linux,Produccion,Core Bancario,2,5,5,4,5,5,80.51,high
+banco-de-prueba,SRV-CORE-0090,Servidor Linux,Produccion,Core Bancario,1,5,5,5,4,5,74.36,medium
+banco-de-prueba,SRV-CORE-0091,Servidor Linux,Produccion,Core Bancario,3,4,5,5,3,3,77.44,high
+banco-de-prueba,SRV-CORE-0092,Servidor Linux,Produccion,Core Bancario,3,4,5,5,4,4,79.49,high
+banco-de-prueba,SRV-CORE-0093,Servidor Linux,Produccion,Core Bancario,2,5,5,4,5,4,79.49,high
+banco-de-prueba,SRV-CORE-0094,Servidor Linux,Produccion,Core Bancario,1,4,5,5,3,4,66.15,low
+banco-de-prueba,SRV-CORE-0095,Servidor Linux,Produccion,Core Bancario,2,5,5,4,5,5,80.51,high
+banco-de-prueba,SRV-CORE-0096,Servidor Linux,Produccion,Core Bancario,1,5,5,5,4,5,74.36,medium
+banco-de-prueba,SRV-CORE-0097,Servidor Linux,Produccion,Core Bancario,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,SRV-CORE-0098,Servidor Linux,Produccion,Core Bancario,1,5,5,4,5,4,73.33,medium
+banco-de-prueba,SRV-CORE-0099,Servidor Linux,Produccion,Core Bancario,2,5,4,4,5,5,75.90,high
+banco-de-prueba,SRV-CORE-0100,Servidor Linux,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-CORE-0101,Servidor Linux,Produccion,Core Bancario,2,4,5,5,4,3,72.31,medium
+banco-de-prueba,SRV-CORE-0102,Servidor Linux,Produccion,Core Bancario,2,5,5,4,5,4,79.49,high
+banco-de-prueba,SRV-CORE-0103,Servidor Linux,Produccion,Core Bancario,2,4,5,4,3,4,71.28,medium
+banco-de-prueba,SRV-CORE-0104,Servidor Linux,Produccion,Core Bancario,2,4,5,5,4,3,72.31,medium
+banco-de-prueba,SRV-CORE-0105,Servidor Linux,Produccion,Core Bancario,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,SRV-CORE-0106,Servidor Linux,Produccion,Core Bancario,2,5,4,4,4,5,74.87,medium
+banco-de-prueba,SRV-CORE-0107,Servidor Linux,Produccion,Core Bancario,3,5,4,4,5,4,81.03,high
+banco-de-prueba,SRV-CORE-0108,Servidor Linux,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-CORE-0109,Servidor Linux,Produccion,Core Bancario,1,5,4,3,5,4,67.69,medium
+banco-de-prueba,SRV-CORE-0110,Servidor Linux,Produccion,Core Bancario,2,5,5,4,5,5,80.51,high
+banco-de-prueba,SRV-CORE-0111,Servidor Linux,Produccion,Core Bancario,2,5,5,5,4,4,79.49,high
+banco-de-prueba,SRV-CORE-0112,Servidor Linux,Produccion,Core Bancario,2,5,5,4,4,5,79.49,high
+banco-de-prueba,SRV-CORE-0113,Servidor Linux,Produccion,Core Bancario,3,4,5,5,3,4,78.46,high
+banco-de-prueba,SRV-CORE-0114,Servidor Linux,Produccion,Core Bancario,2,4,5,4,4,4,72.31,medium
+banco-de-prueba,SRV-CORE-0115,Servidor Linux,Produccion,Core Bancario,3,5,4,4,4,5,81.03,high
+banco-de-prueba,SRV-CORE-0116,Servidor Linux,Produccion,Core Bancario,1,5,5,5,5,5,75.38,high
+banco-de-prueba,SRV-CORE-0117,Servidor Linux,Produccion,Core Bancario,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,SRV-CORE-0118,Servidor Linux,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-CORE-0119,Servidor Linux,Produccion,Core Bancario,2,5,5,5,4,5,80.51,high
+banco-de-prueba,SRV-CORE-0120,Servidor Linux,Produccion,Core Bancario,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,SRV-CORE-0121,Servidor Linux,Produccion,Core Bancario,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,SRV-CORE-0122,Servidor Linux,Produccion,Core Bancario,1,5,5,4,5,5,74.36,medium
+banco-de-prueba,SRV-CORE-0123,Servidor Linux,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-CORE-0124,Servidor Linux,Produccion,Core Bancario,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,SRV-CORE-0125,Servidor Linux,Produccion,Core Bancario,2,4,5,5,4,3,72.31,medium
+banco-de-prueba,SRV-CORE-0126,Servidor Linux,Produccion,Core Bancario,2,5,5,4,4,4,78.46,high
+banco-de-prueba,SRV-CORE-0127,Servidor Linux,Produccion,Core Bancario,2,4,5,5,3,4,72.31,medium
+banco-de-prueba,SRV-CORE-0128,Servidor Linux,Produccion,Core Bancario,2,5,5,5,4,5,80.51,high
+banco-de-prueba,SRV-CORE-0129,Servidor Linux,Produccion,Core Bancario,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-CORE-0130,Servidor Linux,Produccion,Core Bancario,1,5,5,5,5,5,75.38,high
+banco-de-prueba,SRV-DATA-0001,Servidor Linux,Produccion,Datos y Analitica,2,4,5,4,4,4,72.31,medium
+banco-de-prueba,SRV-DATA-0002,Servidor Linux,Produccion,Datos y Analitica,2,4,5,4,4,3,71.28,medium
+banco-de-prueba,SRV-DATA-0003,Servidor Linux,Produccion,Datos y Analitica,2,4,4,4,3,4,66.67,low
+banco-de-prueba,SRV-DATA-0004,Servidor Linux,Produccion,Datos y Analitica,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,SRV-DATA-0005,Servidor Linux,Produccion,Datos y Analitica,2,4,5,4,3,4,71.28,medium
+banco-de-prueba,SRV-DATA-0006,Servidor Linux,Produccion,Datos y Analitica,3,5,4,3,5,5,81.03,high
+banco-de-prueba,SRV-DATA-0007,Servidor Linux,Produccion,Datos y Analitica,2,5,4,4,4,4,73.85,medium
+banco-de-prueba,SRV-DATA-0008,Servidor Linux,Produccion,Datos y Analitica,1,3,4,4,2,3,52.31,low
+banco-de-prueba,SRV-DATA-0009,Servidor Linux,Produccion,Datos y Analitica,2,3,5,4,3,3,64.10,low
+banco-de-prueba,SRV-DATA-0010,Servidor Linux,Produccion,Datos y Analitica,3,4,5,5,3,3,77.44,high
+banco-de-prueba,SRV-DATA-0011,Servidor Linux,Produccion,Datos y Analitica,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-DATA-0012,Servidor Linux,Produccion,Datos y Analitica,2,3,5,5,3,2,64.10,low
+banco-de-prueba,SRV-DATA-0013,Servidor Linux,Produccion,Datos y Analitica,2,3,4,4,3,2,58.46,low
+banco-de-prueba,SRV-DATA-0014,Servidor Linux,Produccion,Datos y Analitica,2,3,5,5,2,3,64.10,low
+banco-de-prueba,SRV-DATA-0015,Servidor Linux,Produccion,Datos y Analitica,2,4,5,4,4,4,72.31,medium
+banco-de-prueba,SRV-DATA-0016,Servidor Linux,Produccion,Datos y Analitica,2,5,5,5,4,5,80.51,high
+banco-de-prueba,SRV-DATA-0017,Servidor Linux,Produccion,Datos y Analitica,2,5,4,4,5,5,75.90,high
+banco-de-prueba,SRV-DATA-0018,Servidor Linux,Produccion,Datos y Analitica,2,5,4,3,5,4,73.85,medium
+banco-de-prueba,SRV-DATA-0019,Servidor Linux,Produccion,Datos y Analitica,3,3,5,5,3,3,71.28,medium
+banco-de-prueba,SRV-DATA-0020,Servidor Linux,Produccion,Datos y Analitica,2,3,5,5,2,2,63.08,low
+banco-de-prueba,SRV-DATA-0021,Servidor Linux,Produccion,Datos y Analitica,2,3,5,5,3,3,65.13,low
+banco-de-prueba,SRV-DATA-0022,Servidor Linux,Produccion,Datos y Analitica,3,4,5,5,4,4,79.49,high
+banco-de-prueba,SRV-DATA-0023,Servidor Linux,Produccion,Datos y Analitica,2,4,5,5,4,3,72.31,medium
+banco-de-prueba,SRV-DATA-0024,Servidor Linux,Produccion,Datos y Analitica,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,SRV-DATA-0025,Servidor Linux,Produccion,Datos y Analitica,2,3,5,5,3,3,65.13,low
+banco-de-prueba,SRV-DATA-0026,Servidor Linux,Produccion,Datos y Analitica,2,3,5,5,2,2,63.08,low
+banco-de-prueba,SRV-DATA-0027,Servidor Linux,Produccion,Datos y Analitica,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,SRV-DATA-0028,Servidor Linux,Produccion,Datos y Analitica,3,4,5,5,4,4,79.49,high
+banco-de-prueba,SRV-DATA-0029,Servidor Linux,Produccion,Datos y Analitica,2,4,5,4,4,4,72.31,medium
+banco-de-prueba,SRV-DATA-0030,Servidor Linux,Produccion,Datos y Analitica,2,5,4,4,5,5,75.90,high
+banco-de-prueba,SRV-MF-0001,Servidor Mainframe,Produccion,Core Bancario,1,5,5,4,5,5,74.36,medium
+banco-de-prueba,SRV-MF-0002,Servidor Mainframe,Produccion,Core Bancario,1,5,4,3,4,5,67.69,medium
+banco-de-prueba,SRV-MF-0003,Servidor Mainframe,Produccion,Core Bancario,1,5,5,5,5,4,74.36,medium
+banco-de-prueba,SRV-MF-0004,Servidor Mainframe,Produccion,Core Bancario,1,5,4,3,5,5,68.72,medium
+banco-de-prueba,SRV-MF-0005,Servidor Mainframe,Produccion,Core Bancario,1,5,4,4,4,5,68.72,medium
+banco-de-prueba,SRV-MF-0006,Servidor Mainframe,Produccion,Core Bancario,1,5,5,4,5,4,73.33,medium
+banco-de-prueba,SRV-MF-0007,Servidor Mainframe,Produccion,Core Bancario,1,4,4,3,4,4,60.51,low
+banco-de-prueba,SRV-MF-0008,Servidor Mainframe,Produccion,Core Bancario,1,4,5,5,3,4,66.15,low
+banco-de-prueba,SRV-MF-0009,Servidor Mainframe,Produccion,Core Bancario,1,5,5,5,5,5,75.38,high
+banco-de-prueba,SRV-MF-0010,Servidor Mainframe,Produccion,Core Bancario,1,5,4,3,5,5,68.72,medium
+banco-de-prueba,SRV-PAY-0001,Servidor Linux,Produccion,Medios de Pago,3,5,4,4,4,4,80.00,high
+banco-de-prueba,SRV-PAY-0002,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,4,4,85.64,critical
+banco-de-prueba,SRV-PAY-0003,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,SRV-PAY-0004,Servidor Linux,Produccion,Medios de Pago,4,5,5,5,4,5,92.82,critical
+banco-de-prueba,SRV-PAY-0005,Servidor Linux,Produccion,Medios de Pago,2,5,5,4,5,5,80.51,high
+banco-de-prueba,SRV-PAY-0006,Servidor Linux,Produccion,Medios de Pago,4,5,5,5,4,5,92.82,critical
+banco-de-prueba,SRV-PAY-0007,Servidor Linux,Produccion,Medios de Pago,3,4,5,4,3,4,77.44,high
+banco-de-prueba,SRV-PAY-0008,Servidor Linux,Produccion,Medios de Pago,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,SRV-PAY-0009,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,SRV-PAY-0010,Servidor Linux,Produccion,Medios de Pago,4,5,5,4,5,4,91.79,critical
+banco-de-prueba,SRV-PAY-0011,Servidor Linux,Produccion,Medios de Pago,4,5,5,5,5,5,93.85,critical
+banco-de-prueba,SRV-PAY-0012,Servidor Linux,Produccion,Medios de Pago,3,4,5,5,4,4,79.49,high
+banco-de-prueba,SRV-PAY-0013,Servidor Linux,Produccion,Medios de Pago,3,5,4,4,4,5,81.03,high
+banco-de-prueba,SRV-PAY-0014,Servidor Linux,Produccion,Medios de Pago,3,4,5,5,4,4,79.49,high
+banco-de-prueba,SRV-PAY-0015,Servidor Linux,Produccion,Medios de Pago,4,5,5,5,4,4,91.79,critical
+banco-de-prueba,SRV-PAY-0016,Servidor Linux,Produccion,Medios de Pago,4,4,5,4,4,4,84.62,critical
+banco-de-prueba,SRV-PAY-0017,Servidor Linux,Produccion,Medios de Pago,2,5,5,4,5,5,80.51,high
+banco-de-prueba,SRV-PAY-0018,Servidor Linux,Produccion,Medios de Pago,4,5,4,3,5,5,87.18,critical
+banco-de-prueba,SRV-PAY-0019,Servidor Linux,Produccion,Medios de Pago,4,4,5,5,3,4,84.62,critical
+banco-de-prueba,SRV-PAY-0020,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,4,5,86.67,critical
+banco-de-prueba,SRV-PAY-0021,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,4,5,86.67,critical
+banco-de-prueba,SRV-PAY-0022,Servidor Linux,Produccion,Medios de Pago,3,4,5,5,4,4,79.49,high
+banco-de-prueba,SRV-PAY-0023,Servidor Linux,Produccion,Medios de Pago,2,4,5,5,3,4,72.31,medium
+banco-de-prueba,SRV-PAY-0024,Servidor Linux,Produccion,Medios de Pago,4,5,5,5,4,5,92.82,critical
+banco-de-prueba,SRV-PAY-0025,Servidor Linux,Produccion,Medios de Pago,3,5,5,4,5,5,86.67,critical
+banco-de-prueba,SRV-PAY-0026,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,4,4,85.64,critical
+banco-de-prueba,SRV-PAY-0027,Servidor Linux,Produccion,Medios de Pago,3,5,4,4,5,4,81.03,high
+banco-de-prueba,SRV-PAY-0028,Servidor Linux,Produccion,Medios de Pago,3,5,4,3,5,5,81.03,high
+banco-de-prueba,SRV-PAY-0029,Servidor Linux,Produccion,Medios de Pago,4,5,5,4,4,5,91.79,critical
+banco-de-prueba,SRV-PAY-0030,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,SRV-PAY-0031,Servidor Linux,Produccion,Medios de Pago,3,5,4,4,5,4,81.03,high
+banco-de-prueba,SRV-PAY-0032,Servidor Linux,Produccion,Medios de Pago,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-PAY-0033,Servidor Linux,Produccion,Medios de Pago,4,5,5,4,4,5,91.79,critical
+banco-de-prueba,SRV-PAY-0034,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,5,4,86.67,critical
+banco-de-prueba,SRV-PAY-0035,Servidor Linux,Produccion,Medios de Pago,4,4,5,5,4,3,84.62,critical
+banco-de-prueba,SRV-PAY-0036,Servidor Linux,Produccion,Medios de Pago,3,4,5,5,4,3,78.46,high
+banco-de-prueba,SRV-PAY-0037,Servidor Linux,Produccion,Medios de Pago,2,5,5,5,5,4,80.51,high
+banco-de-prueba,SRV-PAY-0038,Servidor Linux,Produccion,Medios de Pago,3,5,5,4,5,5,86.67,critical
+banco-de-prueba,SRV-PAY-0039,Servidor Linux,Produccion,Medios de Pago,4,5,5,5,5,5,93.85,critical
+banco-de-prueba,SRV-PAY-0040,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,SRV-PAY-0041,Servidor Linux,Produccion,Medios de Pago,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,SRV-PAY-0042,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,5,4,86.67,critical
+banco-de-prueba,SRV-PAY-0043,Servidor Linux,Produccion,Medios de Pago,4,5,5,4,5,5,92.82,critical
+banco-de-prueba,SRV-PAY-0044,Servidor Linux,Produccion,Medios de Pago,3,5,4,3,4,5,80.00,high
+banco-de-prueba,SRV-PAY-0045,Servidor Linux,Produccion,Medios de Pago,3,4,5,5,4,4,79.49,high
+banco-de-prueba,SRV-PAY-0046,Servidor Linux,Produccion,Medios de Pago,4,4,5,5,4,4,85.64,critical
+banco-de-prueba,SRV-PAY-0047,Servidor Linux,Produccion,Medios de Pago,2,5,5,4,5,4,79.49,high
+banco-de-prueba,SRV-PAY-0048,Servidor Linux,Produccion,Medios de Pago,4,5,5,5,5,5,93.85,critical
+banco-de-prueba,SRV-PAY-0049,Servidor Linux,Produccion,Medios de Pago,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-PAY-0050,Servidor Linux,Produccion,Medios de Pago,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,SRV-PAY-0051,Servidor Linux,Produccion,Medios de Pago,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,SRV-PAY-0052,Servidor Linux,Produccion,Medios de Pago,4,5,5,4,5,5,92.82,critical
+banco-de-prueba,SRV-PAY-0053,Servidor Linux,Produccion,Medios de Pago,4,4,5,4,4,4,84.62,critical
+banco-de-prueba,SRV-PAY-0054,Servidor Linux,Produccion,Medios de Pago,2,5,5,4,5,5,80.51,high
+banco-de-prueba,SRV-PAY-0055,Servidor Linux,Produccion,Medios de Pago,2,4,5,5,3,3,71.28,medium
+banco-de-prueba,SRV-PAY-0056,Servidor Linux,Produccion,Medios de Pago,4,5,5,5,5,5,93.85,critical
+banco-de-prueba,SRV-PAY-0057,Servidor Linux,Produccion,Medios de Pago,2,5,5,5,4,5,80.51,high
+banco-de-prueba,SRV-PAY-0058,Servidor Linux,Produccion,Medios de Pago,2,5,5,5,5,5,81.54,high
+banco-de-prueba,SRV-PAY-0059,Servidor Linux,Produccion,Medios de Pago,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,SRV-PAY-0060,Servidor Linux,Produccion,Medios de Pago,2,5,5,4,5,5,80.51,high
+banco-de-prueba,SRV-PAY-0061,Servidor Linux,Produccion,Medios de Pago,2,5,5,4,4,5,79.49,high
+banco-de-prueba,SRV-PAY-0062,Servidor Linux,Produccion,Medios de Pago,4,5,5,5,5,5,93.85,critical
+banco-de-prueba,SRV-PAY-0063,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,4,5,86.67,critical
+banco-de-prueba,SRV-PAY-0064,Servidor Linux,Produccion,Medios de Pago,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,SRV-PAY-0065,Servidor Linux,Produccion,Medios de Pago,3,5,4,4,5,4,81.03,high
+banco-de-prueba,SRV-PAY-0066,Servidor Linux,Produccion,Medios de Pago,4,5,5,4,4,5,91.79,critical
+banco-de-prueba,SRV-PAY-0067,Servidor Linux,Produccion,Medios de Pago,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,SRV-PAY-0068,Servidor Linux,Produccion,Medios de Pago,3,5,5,4,4,5,85.64,critical
+banco-de-prueba,SRV-PAY-0069,Servidor Linux,Produccion,Medios de Pago,3,5,5,4,4,5,85.64,critical
+banco-de-prueba,SRV-PAY-0070,Servidor Linux,Produccion,Medios de Pago,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,SRV-PAY-0071,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,4,4,85.64,critical
+banco-de-prueba,SRV-PAY-0072,Servidor Linux,Produccion,Medios de Pago,3,4,5,5,3,4,78.46,high
+banco-de-prueba,SRV-PAY-0073,Servidor Linux,Produccion,Medios de Pago,3,4,5,5,4,4,79.49,high
+banco-de-prueba,SRV-PAY-0074,Servidor Linux,Produccion,Medios de Pago,2,4,4,3,4,4,66.67,low
+banco-de-prueba,SRV-PAY-0075,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,4,5,86.67,critical
+banco-de-prueba,SRV-PAY-0076,Servidor Linux,Produccion,Medios de Pago,3,4,5,4,4,4,78.46,high
+banco-de-prueba,SRV-PAY-0077,Servidor Linux,Produccion,Medios de Pago,3,5,4,3,4,5,80.00,high
+banco-de-prueba,SRV-PAY-0078,Servidor Linux,Produccion,Medios de Pago,3,5,4,3,5,4,80.00,high
+banco-de-prueba,SRV-PAY-0079,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,5,4,86.67,critical
+banco-de-prueba,SRV-PAY-0080,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,4,5,86.67,critical
+banco-de-prueba,SRV-PAY-0081,Servidor Linux,Produccion,Medios de Pago,4,5,5,5,5,5,93.85,critical
+banco-de-prueba,SRV-PAY-0082,Servidor Linux,Produccion,Medios de Pago,3,5,5,4,5,5,86.67,critical
+banco-de-prueba,SRV-PAY-0083,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,5,4,86.67,critical
+banco-de-prueba,SRV-PAY-0084,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,SRV-PAY-0085,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,4,5,86.67,critical
+banco-de-prueba,SRV-PAY-0086,Servidor Linux,Produccion,Medios de Pago,3,4,4,4,3,4,72.82,medium
+banco-de-prueba,SRV-PAY-0087,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,5,5,87.69,critical
+banco-de-prueba,SRV-PAY-0088,Servidor Linux,Produccion,Medios de Pago,4,5,4,4,4,5,87.18,critical
+banco-de-prueba,SRV-PAY-0089,Servidor Linux,Produccion,Medios de Pago,3,5,5,5,5,4,86.67,critical
+banco-de-prueba,SRV-PAY-0090,Servidor Linux,Produccion,Medios de Pago,3,5,4,3,5,5,81.03,high
+banco-de-prueba,SRV-SEC-0001,Servidor Linux,Produccion,Seguridad Informatica,2,3,5,5,2,3,64.10,low
+banco-de-prueba,SRV-SEC-0002,Servidor Linux,Produccion,Seguridad Informatica,2,4,3,3,4,4,62.05,low
+banco-de-prueba,SRV-SEC-0003,Servidor Linux,Produccion,Seguridad Informatica,2,4,3,2,4,4,61.03,low
+banco-de-prueba,SRV-SEC-0004,Servidor Linux,Produccion,Seguridad Informatica,1,4,5,5,4,4,67.18,medium
+banco-de-prueba,SRV-SEC-0005,Servidor Linux,Produccion,Seguridad Informatica,1,4,4,3,4,4,60.51,low
+banco-de-prueba,SRV-SEC-0006,Servidor Linux,Produccion,Seguridad Informatica,1,5,5,4,5,5,74.36,medium
+banco-de-prueba,SRV-SEC-0007,Servidor Linux,Produccion,Seguridad Informatica,2,4,4,4,3,3,65.64,low
+banco-de-prueba,SRV-SEC-0008,Servidor Linux,Produccion,Seguridad Informatica,3,5,4,4,4,5,81.03,high
+banco-de-prueba,SRV-SEC-0009,Servidor Linux,Produccion,Seguridad Informatica,2,3,3,3,3,3,53.85,low
+banco-de-prueba,SRV-SEC-0010,Servidor Linux,Produccion,Seguridad Informatica,2,3,3,3,3,2,52.82,low
+banco-de-prueba,SRV-SEC-0011,Servidor Linux,Produccion,Seguridad Informatica,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,SRV-SEC-0012,Servidor Linux,Produccion,Seguridad Informatica,3,5,4,4,5,5,82.05,critical
+banco-de-prueba,SRV-SEC-0013,Servidor Linux,Produccion,Seguridad Informatica,2,4,5,5,4,4,73.33,medium
+banco-de-prueba,SRV-SEC-0014,Servidor Linux,Produccion,Seguridad Informatica,2,4,4,4,3,4,66.67,low
+banco-de-prueba,SRV-SEC-0015,Servidor Linux,Produccion,Seguridad Informatica,2,3,4,3,3,3,58.46,low
+banco-de-prueba,SRV-SEC-0016,Servidor Linux,Produccion,Seguridad Informatica,2,5,3,3,5,5,70.26,medium
+banco-de-prueba,SRV-SEC-0017,Servidor Linux,Produccion,Seguridad Informatica,2,4,4,3,4,4,66.67,low
+banco-de-prueba,SRV-SEC-0018,Servidor Linux,Produccion,Seguridad Informatica,2,3,4,3,3,3,58.46,low
+banco-de-prueba,SRV-SEC-0019,Servidor Linux,Produccion,Seguridad Informatica,3,4,3,2,4,4,67.18,medium
+banco-de-prueba,SRV-SEC-0020,Servidor Linux,Produccion,Seguridad Informatica,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,SRV-WEB-0001,Servidor Windows,Produccion,Canales Digitales,3,5,3,4,5,5,77.44,high
+banco-de-prueba,SRV-WEB-0002,Servidor Windows,Produccion,Canales Digitales,4,5,3,3,4,4,80.51,high
+banco-de-prueba,SRV-WEB-0003,Servidor Windows,Produccion,Canales Digitales,4,5,2,4,5,5,78.97,high
+banco-de-prueba,SRV-WEB-0004,Servidor Windows,Produccion,Canales Digitales,5,4,4,3,4,4,85.13,critical
+banco-de-prueba,SRV-WEB-0005,Servidor Windows,Produccion,Canales Digitales,3,4,2,3,4,4,63.59,low
+banco-de-prueba,SRV-WEB-0006,Servidor Windows,Produccion,Canales Digitales,5,3,2,2,2,2,64.62,low
+banco-de-prueba,SRV-WEB-0007,Servidor Windows,Produccion,Canales Digitales,5,3,4,4,3,2,76.92,high
+banco-de-prueba,SRV-WEB-0008,Servidor Windows,Produccion,Canales Digitales,5,4,2,3,4,4,75.90,high
+banco-de-prueba,SRV-WEB-0009,Servidor Windows,Produccion,Canales Digitales,4,3,4,4,3,3,71.79,medium
+banco-de-prueba,SRV-WEB-0010,Servidor Windows,Produccion,Canales Digitales,5,4,4,4,4,3,85.13,critical
+banco-de-prueba,SRV-WEB-0011,Servidor Windows,Produccion,Canales Digitales,5,3,3,2,3,2,70.26,medium
+banco-de-prueba,SRV-WEB-0012,Servidor Windows,Produccion,Canales Digitales,5,4,3,3,4,4,80.51,high
+banco-de-prueba,SRV-WEB-0013,Servidor Windows,Produccion,Canales Digitales,4,5,4,4,4,5,87.18,critical
+banco-de-prueba,SRV-WEB-0014,Servidor Windows,Produccion,Canales Digitales,4,3,3,2,3,3,65.13,low
+banco-de-prueba,SRV-WEB-0015,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,4,4,69.74,medium
+banco-de-prueba,SRV-WEB-0016,Servidor Windows,Produccion,Canales Digitales,4,4,3,2,3,4,72.31,medium
+banco-de-prueba,SRV-WEB-0017,Servidor Windows,Produccion,Canales Digitales,3,4,4,3,4,4,72.82,medium
+banco-de-prueba,SRV-WEB-0018,Servidor Windows,Produccion,Canales Digitales,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,SRV-WEB-0019,Servidor Windows,Produccion,Canales Digitales,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,SRV-WEB-0020,Servidor Windows,Produccion,Canales Digitales,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,SRV-WEB-0021,Servidor Windows,Produccion,Canales Digitales,4,5,2,3,4,5,76.92,high
+banco-de-prueba,SRV-WEB-0022,Servidor Windows,Produccion,Canales Digitales,4,4,3,2,4,4,73.33,medium
+banco-de-prueba,SRV-WEB-0023,Servidor Windows,Produccion,Canales Digitales,4,3,3,3,3,3,66.15,low
+banco-de-prueba,SRV-WEB-0024,Servidor Windows,Produccion,Canales Digitales,5,4,3,3,4,4,80.51,high
+banco-de-prueba,SRV-WEB-0025,Servidor Windows,Produccion,Canales Digitales,5,4,4,3,4,4,85.13,critical
+banco-de-prueba,SRV-WEB-0026,Servidor Windows,Produccion,Canales Digitales,4,5,3,3,4,5,81.54,high
+banco-de-prueba,SRV-WEB-0027,Servidor Windows,Produccion,Canales Digitales,4,3,4,4,2,3,70.77,medium
+banco-de-prueba,SRV-WEB-0028,Servidor Windows,Produccion,Canales Digitales,3,3,4,4,2,3,64.62,low
+banco-de-prueba,SRV-WEB-0029,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,4,4,69.74,medium
+banco-de-prueba,SRV-WEB-0030,Servidor Windows,Produccion,Canales Digitales,5,4,2,3,4,4,75.90,high
+banco-de-prueba,SRV-WEB-0031,Servidor Windows,Produccion,Canales Digitales,4,3,3,3,3,3,66.15,low
+banco-de-prueba,SRV-WEB-0032,Servidor Windows,Produccion,Canales Digitales,3,5,4,4,5,4,81.03,high
+banco-de-prueba,SRV-WEB-0033,Servidor Windows,Produccion,Canales Digitales,5,3,3,3,3,3,72.31,medium
+banco-de-prueba,SRV-WEB-0034,Servidor Windows,Produccion,Canales Digitales,4,3,2,2,3,3,60.51,low
+banco-de-prueba,SRV-WEB-0035,Servidor Windows,Produccion,Canales Digitales,4,5,3,3,4,5,81.54,high
+banco-de-prueba,SRV-WEB-0036,Servidor Windows,Produccion,Canales Digitales,4,4,4,4,3,4,78.97,high
+banco-de-prueba,SRV-WEB-0037,Servidor Windows,Produccion,Canales Digitales,4,3,3,2,3,3,65.13,low
+banco-de-prueba,SRV-WEB-0038,Servidor Windows,Produccion,Canales Digitales,4,5,3,4,5,4,82.56,critical
+banco-de-prueba,SRV-WEB-0039,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,3,3,67.69,medium
+banco-de-prueba,SRV-WEB-0040,Servidor Windows,Produccion,Canales Digitales,4,5,3,3,5,5,82.56,critical
+banco-de-prueba,SRV-WEB-0041,Servidor Windows,Produccion,Canales Digitales,5,3,2,2,3,3,66.67,low
+banco-de-prueba,SRV-WEB-0042,Servidor Windows,Produccion,Canales Digitales,5,4,2,3,3,4,74.87,medium
+banco-de-prueba,SRV-WEB-0043,Servidor Windows,Produccion,Canales Digitales,4,4,4,3,3,4,77.95,high
+banco-de-prueba,SRV-WEB-0044,Servidor Windows,Produccion,Canales Digitales,4,5,3,4,4,5,82.56,critical
+banco-de-prueba,SRV-WEB-0045,Servidor Windows,Produccion,Canales Digitales,4,3,3,3,3,3,66.15,low
+banco-de-prueba,SRV-WEB-0046,Servidor Windows,Produccion,Canales Digitales,4,3,3,3,3,3,66.15,low
+banco-de-prueba,SRV-WEB-0047,Servidor Windows,Produccion,Canales Digitales,3,4,2,2,4,4,62.56,low
+banco-de-prueba,SRV-WEB-0048,Servidor Windows,Produccion,Canales Digitales,3,5,3,3,4,5,75.38,high
+banco-de-prueba,SRV-WEB-0049,Servidor Windows,Produccion,Canales Digitales,3,4,2,2,3,4,61.54,low
+banco-de-prueba,SRV-WEB-0050,Servidor Windows,Produccion,Canales Digitales,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,SRV-WEB-0051,Servidor Windows,Produccion,Canales Digitales,5,5,3,4,5,4,88.72,critical
+banco-de-prueba,SRV-WEB-0052,Servidor Windows,Produccion,Canales Digitales,5,4,2,3,4,4,75.90,high
+banco-de-prueba,SRV-WEB-0053,Servidor Windows,Produccion,Canales Digitales,3,5,4,4,4,5,81.03,high
+banco-de-prueba,SRV-WEB-0054,Servidor Windows,Produccion,Canales Digitales,4,5,3,4,4,5,82.56,critical
+banco-de-prueba,SRV-WEB-0055,Servidor Windows,Produccion,Canales Digitales,4,3,2,1,3,3,59.49,low
+banco-de-prueba,SRV-WEB-0056,Servidor Windows,Produccion,Canales Digitales,5,3,4,3,3,2,75.90,high
+banco-de-prueba,SRV-WEB-0057,Servidor Windows,Produccion,Canales Digitales,4,3,2,1,3,3,59.49,low
+banco-de-prueba,SRV-WEB-0058,Servidor Windows,Produccion,Canales Digitales,4,4,4,4,4,4,80.00,high
+banco-de-prueba,SRV-WEB-0059,Servidor Windows,Produccion,Canales Digitales,4,4,3,2,4,4,73.33,medium
+banco-de-prueba,SRV-WEB-0060,Servidor Windows,Produccion,Canales Digitales,3,5,2,3,4,4,69.74,medium
+banco-de-prueba,SRV-WEB-0061,Servidor Windows,Produccion,Canales Digitales,4,5,2,4,4,4,76.92,high
+banco-de-prueba,SRV-WEB-0062,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,4,4,69.74,medium
+banco-de-prueba,SRV-WEB-0063,Servidor Windows,Produccion,Canales Digitales,4,4,4,3,4,3,77.95,high
+banco-de-prueba,SRV-WEB-0064,Servidor Windows,Produccion,Canales Digitales,4,3,4,4,2,2,69.74,medium
+banco-de-prueba,SRV-WEB-0065,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,4,4,69.74,medium
+banco-de-prueba,SRV-WEB-0066,Servidor Windows,Produccion,Canales Digitales,4,3,2,1,3,3,59.49,low
+banco-de-prueba,SRV-WEB-0067,Servidor Windows,Produccion,Canales Digitales,4,5,4,4,4,5,87.18,critical
+banco-de-prueba,SRV-WEB-0068,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,3,3,67.69,medium
+banco-de-prueba,SRV-WEB-0069,Servidor Windows,Produccion,Canales Digitales,5,4,4,3,4,4,85.13,critical
+banco-de-prueba,SRV-WEB-0070,Servidor Windows,Produccion,Canales Digitales,3,4,3,3,3,3,66.15,low
+banco-de-prueba,SRV-WEB-0071,Servidor Windows,Produccion,Canales Digitales,4,3,3,3,3,3,66.15,low
+banco-de-prueba,SRV-WEB-0072,Servidor Windows,Produccion,Canales Digitales,4,3,4,4,3,2,70.77,medium
+banco-de-prueba,SRV-WEB-0073,Servidor Windows,Produccion,Canales Digitales,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,SRV-WEB-0074,Servidor Windows,Produccion,Canales Digitales,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,SRV-WEB-0075,Servidor Windows,Produccion,Canales Digitales,5,4,3,3,3,4,79.49,high
+banco-de-prueba,SRV-WEB-0076,Servidor Windows,Produccion,Canales Digitales,3,5,2,3,5,5,71.79,medium
+banco-de-prueba,SRV-WEB-0077,Servidor Windows,Produccion,Canales Digitales,5,5,3,3,4,5,87.69,critical
+banco-de-prueba,SRV-WEB-0078,Servidor Windows,Produccion,Canales Digitales,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,SRV-WEB-0079,Servidor Windows,Produccion,Canales Digitales,5,4,3,2,4,4,79.49,high
+banco-de-prueba,SRV-WEB-0080,Servidor Windows,Produccion,Canales Digitales,5,5,3,4,5,4,88.72,critical
+banco-de-prueba,SRV-WEB-0081,Servidor Windows,Produccion,Canales Digitales,3,5,3,4,5,4,76.41,high
+banco-de-prueba,SRV-WEB-0082,Servidor Windows,Produccion,Canales Digitales,3,4,2,3,4,4,63.59,low
+banco-de-prueba,SRV-WEB-0083,Servidor Windows,Produccion,Canales Digitales,5,3,3,3,3,3,72.31,medium
+banco-de-prueba,SRV-WEB-0084,Servidor Windows,Produccion,Canales Digitales,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,SRV-WEB-0085,Servidor Windows,Produccion,Canales Digitales,5,3,3,3,2,3,71.28,medium
+banco-de-prueba,SRV-WEB-0086,Servidor Windows,Produccion,Canales Digitales,4,4,3,2,4,4,73.33,medium
+banco-de-prueba,SRV-WEB-0087,Servidor Windows,Produccion,Canales Digitales,3,4,4,4,3,4,72.82,medium
+banco-de-prueba,SRV-WEB-0088,Servidor Windows,Produccion,Canales Digitales,4,5,2,3,4,5,76.92,high
+banco-de-prueba,SRV-WEB-0089,Servidor Windows,Produccion,Canales Digitales,3,3,3,3,3,3,60.00,low
+banco-de-prueba,SRV-WEB-0090,Servidor Windows,Produccion,Canales Digitales,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,SRV-WEB-0091,Servidor Windows,Produccion,Canales Digitales,4,3,3,2,2,3,64.10,low
+banco-de-prueba,SRV-WEB-0092,Servidor Windows,Produccion,Canales Digitales,5,3,2,2,3,3,66.67,low
+banco-de-prueba,SRV-WEB-0093,Servidor Windows,Produccion,Canales Digitales,4,4,3,2,3,4,72.31,medium
+banco-de-prueba,SRV-WEB-0094,Servidor Windows,Produccion,Canales Digitales,4,4,3,3,3,4,73.33,medium
+banco-de-prueba,SRV-WEB-0095,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,4,4,69.74,medium
+banco-de-prueba,SRV-WEB-0096,Servidor Windows,Produccion,Canales Digitales,4,5,4,3,5,5,87.18,critical
+banco-de-prueba,SRV-WEB-0097,Servidor Windows,Produccion,Canales Digitales,4,5,3,3,5,5,82.56,critical
+banco-de-prueba,SRV-WEB-0098,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,4,4,69.74,medium
+banco-de-prueba,SRV-WEB-0099,Servidor Windows,Produccion,Canales Digitales,5,3,2,2,2,3,65.64,low
+banco-de-prueba,SRV-WEB-0100,Servidor Windows,Produccion,Canales Digitales,4,5,3,4,4,5,82.56,critical
+banco-de-prueba,SRV-WEB-0101,Servidor Windows,Produccion,Canales Digitales,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,SRV-WEB-0102,Servidor Windows,Produccion,Canales Digitales,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,SRV-WEB-0103,Servidor Windows,Produccion,Canales Digitales,3,4,2,2,3,4,61.54,low
+banco-de-prueba,SRV-WEB-0104,Servidor Windows,Produccion,Canales Digitales,4,4,3,3,4,3,73.33,medium
+banco-de-prueba,SRV-WEB-0105,Servidor Windows,Produccion,Canales Digitales,5,3,3,3,2,3,71.28,medium
+banco-de-prueba,SRV-WEB-0106,Servidor Windows,Produccion,Canales Digitales,4,3,3,3,3,3,66.15,low
+banco-de-prueba,SRV-WEB-0107,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,4,4,69.74,medium
+banco-de-prueba,SRV-WEB-0108,Servidor Windows,Produccion,Canales Digitales,4,5,3,4,5,4,82.56,critical
+banco-de-prueba,SRV-WEB-0109,Servidor Windows,Produccion,Canales Digitales,3,5,2,3,5,5,71.79,medium
+banco-de-prueba,SRV-WEB-0110,Servidor Windows,Produccion,Canales Digitales,4,3,3,2,2,2,63.08,low
+banco-de-prueba,SRV-WEB-0111,Servidor Windows,Produccion,Canales Digitales,4,5,4,3,5,5,87.18,critical
+banco-de-prueba,SRV-WEB-0112,Servidor Windows,Produccion,Canales Digitales,4,5,2,3,4,5,76.92,high
+banco-de-prueba,SRV-WEB-0113,Servidor Windows,Produccion,Canales Digitales,4,3,4,4,3,3,71.79,medium
+banco-de-prueba,SRV-WEB-0114,Servidor Windows,Produccion,Canales Digitales,4,4,3,3,3,4,73.33,medium
+banco-de-prueba,SRV-WEB-0115,Servidor Windows,Produccion,Canales Digitales,5,3,4,4,3,3,77.95,high
+banco-de-prueba,SRV-WEB-0116,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,4,3,68.72,medium
+banco-de-prueba,SRV-WEB-0117,Servidor Windows,Produccion,Canales Digitales,4,4,4,4,4,3,78.97,high
+banco-de-prueba,SRV-WEB-0118,Servidor Windows,Produccion,Canales Digitales,3,4,2,3,4,3,62.56,low
+banco-de-prueba,SRV-WEB-0119,Servidor Windows,Produccion,Canales Digitales,4,3,4,4,3,2,70.77,medium
+banco-de-prueba,SRV-WEB-0120,Servidor Windows,Produccion,Canales Digitales,4,4,4,3,4,3,77.95,high
+banco-de-prueba,SRV-WEB-0121,Servidor Windows,Produccion,Canales Digitales,5,3,3,2,3,3,71.28,medium
+banco-de-prueba,SRV-WEB-0122,Servidor Windows,Produccion,Canales Digitales,4,5,3,4,5,4,82.56,critical
+banco-de-prueba,SRV-WEB-0123,Servidor Windows,Produccion,Canales Digitales,4,5,2,4,4,5,77.95,high
+banco-de-prueba,SRV-WEB-0124,Servidor Windows,Produccion,Canales Digitales,4,4,3,3,4,4,74.36,medium
+banco-de-prueba,SRV-WEB-0125,Servidor Windows,Produccion,Canales Digitales,5,4,4,4,4,4,86.15,critical
+banco-de-prueba,SRV-WEB-0126,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,3,4,68.72,medium
+banco-de-prueba,SRV-WEB-0127,Servidor Windows,Produccion,Canales Digitales,4,4,2,2,3,4,67.69,medium
+banco-de-prueba,SRV-WEB-0128,Servidor Windows,Produccion,Canales Digitales,4,5,2,4,5,4,77.95,high
+banco-de-prueba,SRV-WEB-0129,Servidor Windows,Produccion,Canales Digitales,5,4,3,3,4,4,80.51,high
+banco-de-prueba,SRV-WEB-0130,Servidor Windows,Produccion,Canales Digitales,3,4,3,2,3,4,66.15,low
+banco-de-prueba,SRV-WEB-0131,Servidor Windows,Produccion,Canales Digitales,4,3,2,2,2,3,59.49,low
+banco-de-prueba,SRV-WEB-0132,Servidor Windows,Produccion,Canales Digitales,4,5,3,4,5,5,83.59,critical
+banco-de-prueba,SRV-WEB-0133,Servidor Windows,Produccion,Canales Digitales,5,4,3,2,4,4,79.49,high
+banco-de-prueba,SRV-WEB-0134,Servidor Windows,Produccion,Canales Digitales,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,SRV-WEB-0135,Servidor Windows,Produccion,Canales Digitales,4,5,3,3,4,4,80.51,high
+banco-de-prueba,SRV-WEB-0136,Servidor Windows,Produccion,Canales Digitales,4,5,3,4,4,5,82.56,critical
+banco-de-prueba,SRV-WEB-0137,Servidor Windows,Produccion,Canales Digitales,4,5,2,4,4,5,77.95,high
+banco-de-prueba,SRV-WEB-0138,Servidor Windows,Produccion,Canales Digitales,3,4,2,3,4,4,63.59,low
+banco-de-prueba,SRV-WEB-0139,Servidor Windows,Produccion,Canales Digitales,4,3,3,2,3,3,65.13,low
+banco-de-prueba,SRV-WEB-0140,Servidor Windows,Produccion,Canales Digitales,4,4,3,3,3,4,73.33,medium
+banco-de-prueba,SRV-WEB-0141,Servidor Windows,Produccion,Canales Digitales,4,5,2,3,4,5,76.92,high
+banco-de-prueba,SRV-WEB-0142,Servidor Windows,Produccion,Canales Digitales,3,4,4,4,4,4,73.85,medium
+banco-de-prueba,SRV-WEB-0143,Servidor Windows,Produccion,Canales Digitales,4,3,3,3,3,3,66.15,low
+banco-de-prueba,SRV-WEB-0144,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,4,4,69.74,medium
+banco-de-prueba,SRV-WEB-0145,Servidor Windows,Produccion,Canales Digitales,3,4,4,3,4,3,71.79,medium
+banco-de-prueba,SRV-WEB-0146,Servidor Windows,Produccion,Canales Digitales,5,3,2,2,3,3,66.67,low
+banco-de-prueba,SRV-WEB-0147,Servidor Windows,Produccion,Canales Digitales,5,5,2,3,4,5,83.08,critical
+banco-de-prueba,SRV-WEB-0148,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,3,4,68.72,medium
+banco-de-prueba,SRV-WEB-0149,Servidor Windows,Produccion,Canales Digitales,3,4,3,3,4,3,67.18,medium
+banco-de-prueba,SRV-WEB-0150,Servidor Windows,Produccion,Canales Digitales,4,3,3,3,2,2,64.10,low
+banco-de-prueba,SRV-WEB-0151,Servidor Windows,Produccion,Canales Digitales,5,4,4,4,4,4,86.15,critical
+banco-de-prueba,SRV-WEB-0152,Servidor Windows,Produccion,Canales Digitales,5,4,3,3,4,4,80.51,high
+banco-de-prueba,SRV-WEB-0153,Servidor Windows,Produccion,Canales Digitales,5,4,3,3,4,4,80.51,high
+banco-de-prueba,SRV-WEB-0154,Servidor Windows,Produccion,Canales Digitales,4,5,4,3,5,4,86.15,critical
+banco-de-prueba,SRV-WEB-0155,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,4,4,69.74,medium
+banco-de-prueba,SRV-WEB-0156,Servidor Windows,Produccion,Canales Digitales,4,3,2,2,3,3,60.51,low
+banco-de-prueba,SRV-WEB-0157,Servidor Windows,Produccion,Canales Digitales,4,5,4,4,4,4,86.15,critical
+banco-de-prueba,SRV-WEB-0158,Servidor Windows,Produccion,Canales Digitales,5,3,2,2,2,2,64.62,low
+banco-de-prueba,SRV-WEB-0159,Servidor Windows,Produccion,Canales Digitales,3,3,3,3,2,3,58.97,low
+banco-de-prueba,SRV-WEB-0160,Servidor Windows,Produccion,Canales Digitales,4,3,2,2,2,2,58.46,low
+banco-de-prueba,SRV-WEB-0161,Servidor Windows,Produccion,Canales Digitales,5,4,3,2,3,4,78.46,high
+banco-de-prueba,SRV-WEB-0162,Servidor Windows,Produccion,Canales Digitales,4,3,4,3,2,3,69.74,medium
+banco-de-prueba,SRV-WEB-0163,Servidor Windows,Produccion,Canales Digitales,4,4,4,3,3,4,77.95,high
+banco-de-prueba,SRV-WEB-0164,Servidor Windows,Produccion,Canales Digitales,3,4,3,3,4,4,68.21,medium
+banco-de-prueba,SRV-WEB-0165,Servidor Windows,Produccion,Canales Digitales,4,5,3,3,4,5,81.54,high
+banco-de-prueba,SRV-WEB-0166,Servidor Windows,Produccion,Canales Digitales,4,4,3,2,4,4,73.33,medium
+banco-de-prueba,SRV-WEB-0167,Servidor Windows,Produccion,Canales Digitales,4,3,2,2,2,3,59.49,low
+banco-de-prueba,SRV-WEB-0168,Servidor Windows,Produccion,Canales Digitales,4,5,2,3,5,4,76.92,high
+banco-de-prueba,SRV-WEB-0169,Servidor Windows,Produccion,Canales Digitales,4,4,2,3,4,4,69.74,medium
+banco-de-prueba,SRV-WEB-0170,Servidor Windows,Produccion,Canales Digitales,5,4,3,3,4,4,80.51,high
+banco-de-prueba,SRV-WEB-0171,Servidor Windows,Produccion,Canales Digitales,4,4,4,4,4,4,80.00,high
+banco-de-prueba,SRV-WEB-0172,Servidor Windows,Produccion,Canales Digitales,5,5,3,4,5,5,89.74,critical
+banco-de-prueba,SRV-WEB-0173,Servidor Windows,Produccion,Canales Digitales,3,3,3,3,3,3,60.00,low
+banco-de-prueba,SRV-WEB-0174,Servidor Windows,Produccion,Canales Digitales,5,4,2,3,4,4,75.90,high
+banco-de-prueba,SRV-WEB-0175,Servidor Windows,Produccion,Canales Digitales,4,5,3,3,5,5,82.56,critical
+banco-de-prueba,SRV-WEB-0176,Servidor Windows,Produccion,Canales Digitales,4,3,3,3,3,3,66.15,low
+banco-de-prueba,SRV-WEB-0177,Servidor Windows,Produccion,Canales Digitales,5,4,2,3,3,4,74.87,medium
+banco-de-prueba,SRV-WEB-0178,Servidor Windows,Produccion,Canales Digitales,4,4,3,2,4,4,73.33,medium
+banco-de-prueba,SRV-WEB-0179,Servidor Windows,Produccion,Canales Digitales,4,3,3,2,3,3,65.13,low
+banco-de-prueba,SRV-WEB-0180,Servidor Windows,Produccion,Canales Digitales,4,4,4,3,3,4,77.95,high
+banco-de-prueba,SRV-WIN-0001,Servidor Windows,Produccion,Infraestructura,2,2,3,2,1,2,43.59,low
+banco-de-prueba,SRV-WIN-0002,Servidor Windows,Produccion,Infraestructura,1,3,3,2,3,3,46.67,low
+banco-de-prueba,SRV-WIN-0003,Servidor Windows,Produccion,Infraestructura,3,2,3,3,2,2,51.79,low
+banco-de-prueba,SRV-WIN-0004,Servidor Windows,Produccion,Infraestructura,1,2,4,3,2,2,44.10,low
+banco-de-prueba,SRV-WIN-0005,Servidor Windows,Produccion,Infraestructura,2,3,2,2,3,3,48.21,low
+banco-de-prueba,SRV-WIN-0006,Servidor Windows,Produccion,Infraestructura,2,4,3,3,4,4,62.05,low
+banco-de-prueba,SRV-WIN-0007,Servidor Windows,Produccion,Infraestructura,3,4,2,3,3,3,61.54,low
+banco-de-prueba,SRV-WIN-0008,Servidor Windows,Produccion,Infraestructura,3,3,4,4,2,3,64.62,low
+banco-de-prueba,SRV-WIN-0009,Servidor Windows,Produccion,Infraestructura,3,3,3,3,2,3,58.97,low
+banco-de-prueba,SRV-WIN-0010,Servidor Windows,Produccion,Infraestructura,3,3,2,2,3,2,53.33,low
+banco-de-prueba,SRV-WIN-0011,Servidor Windows,Produccion,Infraestructura,2,3,2,2,3,3,48.21,low
+banco-de-prueba,SRV-WIN-0012,Servidor Windows,Produccion,Infraestructura,2,3,4,4,3,2,58.46,low
+banco-de-prueba,SRV-WIN-0013,Servidor Windows,Produccion,Infraestructura,2,3,2,2,2,2,46.15,low
+banco-de-prueba,SRV-WIN-0014,Servidor Windows,Produccion,Infraestructura,3,4,3,2,3,4,66.15,low
+banco-de-prueba,SRV-WIN-0015,Servidor Windows,Produccion,Infraestructura,2,2,4,3,2,2,50.26,low
+banco-de-prueba,SRV-WIN-0016,Servidor Windows,Produccion,Infraestructura,2,2,3,3,2,1,44.62,low
+banco-de-prueba,SRV-WIN-0017,Servidor Windows,Produccion,Infraestructura,2,4,4,4,4,4,67.69,medium
+banco-de-prueba,SRV-WIN-0018,Servidor Windows,Produccion,Infraestructura,2,2,2,1,2,2,38.97,low
+banco-de-prueba,SRV-WIN-0019,Servidor Windows,Produccion,Infraestructura,2,4,3,2,4,4,61.03,low
+banco-de-prueba,SRV-WIN-0020,Servidor Windows,Produccion,Infraestructura,2,4,2,3,4,4,57.44,low
+banco-de-prueba,SRV-WIN-0021,Servidor Windows,Produccion,Infraestructura,3,2,4,4,2,2,57.44,low
+banco-de-prueba,SRV-WIN-0022,Servidor Windows,Produccion,Infraestructura,2,3,2,1,2,3,46.15,low
+banco-de-prueba,SRV-WIN-0023,Servidor Windows,Produccion,Infraestructura,2,3,2,2,3,3,48.21,low
+banco-de-prueba,SRV-WIN-0024,Servidor Windows,Produccion,Infraestructura,3,3,3,2,2,3,57.95,low
+banco-de-prueba,SRV-WIN-0025,Servidor Windows,Produccion,Infraestructura,2,4,3,2,4,4,61.03,low
+banco-de-prueba,SRV-WIN-0026,Servidor Windows,Produccion,Infraestructura,2,2,2,1,2,2,38.97,low
+banco-de-prueba,SRV-WIN-0027,Servidor Windows,Produccion,Infraestructura,2,4,3,2,4,3,60.00,low
+banco-de-prueba,SRV-WIN-0028,Servidor Windows,Produccion,Infraestructura,2,2,4,4,1,2,50.26,low
+banco-de-prueba,SRV-WIN-0029,Servidor Windows,Produccion,Infraestructura,1,3,3,3,3,2,46.67,low
+banco-de-prueba,SRV-WIN-0030,Servidor Windows,Produccion,Infraestructura,3,3,3,2,3,3,58.97,low
+banco-de-prueba,SRV-WIN-0031,Servidor Windows,Produccion,Infraestructura,2,2,3,2,2,1,43.59,low
+banco-de-prueba,SRV-WIN-0032,Servidor Windows,Produccion,Infraestructura,2,3,4,4,3,3,59.49,low
+banco-de-prueba,SRV-WIN-0033,Servidor Windows,Produccion,Infraestructura,1,4,4,4,3,4,60.51,low
+banco-de-prueba,SRV-WIN-0034,Servidor Windows,Produccion,Infraestructura,2,3,3,3,3,2,52.82,low
+banco-de-prueba,SRV-WIN-0035,Servidor Windows,Produccion,Infraestructura,2,3,3,3,2,3,52.82,low
+banco-de-prueba,SRV-WIN-0036,Servidor Windows,Produccion,Infraestructura,3,2,4,3,1,2,55.38,low
+banco-de-prueba,SRV-WIN-0037,Servidor Windows,Produccion,Infraestructura,3,2,3,3,1,2,50.77,low
+banco-de-prueba,SRV-WIN-0038,Servidor Windows,Produccion,Infraestructura,2,2,4,4,2,1,50.26,low
+banco-de-prueba,SRV-WIN-0039,Servidor Windows,Produccion,Infraestructura,2,2,2,2,2,2,40.00,low
+banco-de-prueba,SRV-WIN-0040,Servidor Windows,Produccion,Infraestructura,1,2,3,2,1,2,37.44,low
+banco-de-prueba,SRV-WIN-0041,Servidor Windows,Produccion,Infraestructura,2,3,3,3,3,3,53.85,low
+banco-de-prueba,SRV-WIN-0042,Servidor Windows,Produccion,Infraestructura,2,3,4,4,2,3,58.46,low
+banco-de-prueba,SRV-WIN-0043,Servidor Windows,Produccion,Infraestructura,2,4,3,2,3,3,58.97,low
+banco-de-prueba,SRV-WIN-0044,Servidor Windows,Produccion,Infraestructura,2,2,3,3,2,1,44.62,low
+banco-de-prueba,SRV-WIN-0045,Servidor Windows,Produccion,Infraestructura,2,4,3,2,4,4,61.03,low
+banco-de-prueba,SRV-WIN-0046,Servidor Windows,Produccion,Infraestructura,2,3,3,2,3,3,52.82,low
+banco-de-prueba,SRV-WIN-0047,Servidor Windows,Produccion,Infraestructura,1,3,2,2,3,2,41.03,low
+banco-de-prueba,SRV-WIN-0048,Servidor Windows,Produccion,Infraestructura,2,4,3,3,4,4,62.05,low
+banco-de-prueba,SRV-WIN-0049,Servidor Windows,Produccion,Infraestructura,2,4,4,4,4,3,66.67,low
+banco-de-prueba,SRV-WIN-0050,Servidor Windows,Produccion,Infraestructura,2,3,3,3,3,3,53.85,low
+banco-de-prueba,SRV-WIN-0051,Servidor Windows,Produccion,Infraestructura,1,3,2,2,3,3,42.05,low
+banco-de-prueba,SRV-WIN-0052,Servidor Windows,Produccion,Infraestructura,3,3,2,2,2,3,53.33,low
+banco-de-prueba,SRV-WIN-0053,Servidor Windows,Produccion,Infraestructura,2,4,2,3,4,4,57.44,low
+banco-de-prueba,SRV-WIN-0054,Servidor Windows,Produccion,Infraestructura,2,4,4,4,4,3,66.67,low
+banco-de-prueba,SRV-WIN-0055,Servidor Windows,Produccion,Infraestructura,2,4,4,4,4,3,66.67,low
+segundo-banco,FW-1,Firewall,Produccion,Canales Digitales,4,5,3,3,4,4,80.51,high
+segundo-banco,R-1,Router,Produccion,Canales Digitales,4,5,2,4,5,5,78.97,high
+segundo-banco,SRV-WEB-0001,Servidor Windows,Produccion,Canales Digitales,3,5,3,4,5,5,77.44,high
+segundo-banco,SW-1,Switch,Produccion,Canales Digitales,5,4,4,3,4,4,85.13,critical
